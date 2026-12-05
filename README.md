@@ -27,4 +27,9 @@ The official Tinkers' Construct documentation describes the 1.20.1 version. This
 
 ## Credits and licensing
 
-See [NOTICE.md](NOTICE.md) for upstream credits and source details. The upstream MIT license is retained in [LICENSE](LICENSE). This project is an unofficial derivative and is not affiliated with or endorsed by the original authors or port maintainer.
+- Tinkers' Construct was originally created by [mDiyo](https://github.com/SlimeKnights/TinkersConstruct) and is continued by [SlimeKnights and contributors](https://github.com/SlimeKnights/TinkersConstruct).
+- The Minecraft 1.21.1 NeoForge port is by [kipawepro](https://github.com/kipawepro/TinkersConstruct-port-1.21.1).
+- The port also incorporates work from [Modern Foundry by MajorBonghits](https://www.curseforge.com/minecraft/mc-mods/modern-foundry).
+- Development was assisted by AI (OpenAI Codex); the icon was assembled manually as pixel art.
+
+The upstream MIT license is retained in [LICENSE](LICENSE). This project is an unofficial derivative and is not affiliated with or endorsed by the credited authors or port maintainer.
