@@ -1,6 +1,6 @@
 # Spacekuh realistic Smithing
 
-An unofficial NeoForge fork for Minecraft 1.21.1, focused on smelting metals and casting ingots before crafting familiar equipment. Development was assisted by AI (OpenAI Codex); the project icon was assembled manually as pixel art.
+An unofficial NeoForge fork for Minecraft 1.21.1, focused on smelting metals and casting ingots before crafting familiar equipment. Development was assisted by AI (OpenAI Codex). The icon uses the existing gold Ingot Mold pixel texture, built at 64×64 and nearest-neighbor scaled to 512×512.
 
 **Status:** early test build, version 0.1.5. It has not been released on Modrinth.
 
@@ -30,6 +30,6 @@ The official Tinkers' Construct documentation describes the 1.20.1 version. This
 - Tinkers' Construct was originally created by [mDiyo](https://github.com/SlimeKnights/TinkersConstruct) and is continued by [SlimeKnights and contributors](https://github.com/SlimeKnights/TinkersConstruct).
 - The Minecraft 1.21.1 NeoForge port is by [kipawepro](https://github.com/kipawepro/TinkersConstruct-port-1.21.1).
 - The port also incorporates work from [Modern Foundry by MajorBonghits](https://www.curseforge.com/minecraft/mc-mods/modern-foundry).
-- Development was assisted by AI (OpenAI Codex); the icon was assembled manually as pixel art.
+- Development was assisted by AI (OpenAI Codex); the icon is a nearest-neighbor upscale of the existing gold Ingot Mold pixel texture.
 
 The upstream MIT license is retained in [LICENSE](LICENSE). This project is an unofficial derivative and is not affiliated with or endorsed by the credited authors or port maintainer.
