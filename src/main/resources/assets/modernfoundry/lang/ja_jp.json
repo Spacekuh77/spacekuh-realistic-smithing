@@ -662,10 +662,6 @@
   "item.modernfoundry.molten_ender_bucket": "溶融したエンダー入りバケツ",
   "fluid.modernfoundry.molten_ender.fluid_effect": "ブロックを置くと、スライム杖が杖に変わる",
 
-  "block.modernfoundry.molten_porcelain_fluid": "溶融したポーセレン",
-  "fluid.modernfoundry.molten_porcelain": "溶融したポーセレン",
-  "fluid.modernfoundry.flowing_molten_porcelain": "流れる溶融したポーセレン",
-  "item.modernfoundry.molten_porcelain_bucket": "溶融したポーセレン入りバケツ",
 
   "_comment": "Ores",
 
@@ -772,115 +768,25 @@
 
   "_comment": "Compat Ores",
 
-  "block.modernfoundry.molten_tin_fluid": "溶融した錫",
-  "fluid.modernfoundry.molten_tin": "溶融した錫",
-  "fluid.modernfoundry.flowing_molten_tin": "流れる溶融した錫",
-  "item.modernfoundry.molten_tin_bucket": "溶融した錫入りバケツ",
-  "fluid.modernfoundry.molten_tin.fluid_effect": "ニンジンは目にいいというが、溶融した錫の方がもっといい",
 
-  "block.modernfoundry.molten_aluminum_fluid": "溶融したアルミニウム",
-  "fluid.modernfoundry.molten_aluminum": "溶融したアルミニウム",
-  "fluid.modernfoundry.flowing_molten_aluminum": "流れる溶融したアルミニウム",
-  "item.modernfoundry.molten_aluminum_bucket": "溶融したアルミニウム入りバケツ",
-  "fluid.modernfoundry.molten_aluminum.fluid_effect": "溶融したアルミニウムはミルクのようだが、攻撃的だ。相手の効果が多すぎる場合の戦闘に最適",
 
-  "block.modernfoundry.molten_lead_fluid": "溶融した鉛",
-  "fluid.modernfoundry.molten_lead": "溶融した鉛",
-  "fluid.modernfoundry.flowing_molten_lead": "流れる溶融した鉛",
-  "item.modernfoundry.molten_lead_bucket": "溶融した鉛入りバケツ",
-  "fluid.modernfoundry.molten_lead.fluid_effect": "溶融した鉛は、待つことさえ厭わなければ、攻撃を少し後押ししてくれる",
 
-  "block.modernfoundry.molten_silver_fluid": "溶融した銀",
-  "fluid.modernfoundry.molten_silver": "溶融した銀",
-  "fluid.modernfoundry.flowing_molten_silver": "流れる溶融した銀",
-  "item.modernfoundry.molten_silver_bucket": "溶融した銀入りバケツ",
-  "fluid.modernfoundry.molten_silver.fluid_effect": "溶融した銀は、有用な効果を除去することなく毒素を除去する",
 
-  "block.modernfoundry.molten_nickel_fluid": "溶融したニッケル",
-  "fluid.modernfoundry.molten_nickel": "溶融したニッケル",
-  "fluid.modernfoundry.flowing_molten_nickel": "流れる溶融したニッケル",
-  "item.modernfoundry.molten_nickel_bucket": "溶融したニッケル入りバケツ",
-  "fluid.modernfoundry.molten_nickel.fluid_effect": "溶融したニッケルは敵を傷つけ、報復のリスクを減らす。気に入らない？",
 
-  "block.modernfoundry.molten_zinc_fluid": "溶融した亜鉛",
-  "fluid.modernfoundry.molten_zinc": "溶融した亜鉛",
-  "fluid.modernfoundry.flowing_molten_zinc": "流れる溶融した亜鉛",
-  "item.modernfoundry.molten_zinc_bucket": "溶融した亜鉛入りバケツ",
-  "fluid.modernfoundry.molten_zinc.fluid_effect": "溶融した亜鉛はスピードを上げるための最良の選択ではないかもしれないが、そのスピードによって相手を混乱させることができるかもしれない",
 
-  "block.modernfoundry.molten_platinum_fluid": "溶融したプラチナ",
-  "fluid.modernfoundry.molten_platinum": "溶融したプラチナ",
-  "fluid.modernfoundry.flowing_molten_platinum": "流れる溶融したプラチナ",
-  "item.modernfoundry.molten_platinum_bucket": "溶融したプラチナ入りバケツ",
-  "fluid.modernfoundry.molten_platinum.fluid_effect": "敵の採掘速度を遅くすることの使い道はわからないが、おそらく何かは考え付くだろう",
 
-  "block.modernfoundry.molten_tungsten_fluid": "溶融したタングステン",
-  "fluid.modernfoundry.molten_tungsten": "溶融したタングステン",
-  "fluid.modernfoundry.flowing_molten_tungsten": "流れる溶融したタングステン",
-  "item.modernfoundry.molten_tungsten_bucket": "溶融したタングステン入りバケツ",
-  "fluid.modernfoundry.molten_tungsten.fluid_effect": "溶融したタングステンは最も重い金属の一つであり、うまくいけば敵を動けなくすることができる",
 
-  "block.modernfoundry.molten_osmium_fluid": "溶融したオスミウム",
-  "fluid.modernfoundry.molten_osmium": "溶融したオスミウム",
-  "fluid.modernfoundry.flowing_molten_osmium": "流れる溶融したオスミウム",
-  "item.modernfoundry.molten_osmium_bucket": "溶融したオスミウム入りバケツ",
-  "fluid.modernfoundry.molten_osmium.fluid_effect": "溶融したオスミウムは敵を将来の攻撃に備えて動かないようにする",
 
-  "block.modernfoundry.molten_uranium_fluid": "溶融したウラン",
-  "fluid.modernfoundry.molten_uranium": "溶融したウラン",
-  "fluid.modernfoundry.flowing_molten_uranium": "流れる溶融したウラン",
-  "item.modernfoundry.molten_uranium_bucket": "溶融したウラン入りバケツ",
-  "fluid.modernfoundry.molten_uranium.fluid_effect": "溶融したウランの放射性崩壊の近くは安全ではない。なので、敵に投下すると良い",
 
-  "block.modernfoundry.molten_chromium_fluid": "溶融したクロミウム",
-  "fluid.modernfoundry.molten_chromium": "溶融したクロミウム",
-  "fluid.modernfoundry.flowing_molten_chromium": "流れる溶融したクロミウム",
-  "item.modernfoundry.molten_chromium_bucket": "溶融したクロミウム入りバケツ",
-  "fluid.modernfoundry.molten_chromium.fluid_effect": "運が本当に役立つのなら、この飲み物は最高だ！",
 
-  "block.modernfoundry.molten_cadmium_fluid": "溶融したカドミウム",
-  "fluid.modernfoundry.molten_cadmium": "溶融したカドミウム",
-  "fluid.modernfoundry.flowing_molten_cadmium": "流れる溶融したカドミウム",
-  "item.modernfoundry.molten_cadmium_bucket": "溶融したカドミウム入りバケツ",
-  "fluid.modernfoundry.molten_cadmium.fluid_effect": "水中戦闘に最適",
 
   "_comment": "Compat Alloys",
 
-  "block.modernfoundry.molten_bronze_fluid": "溶融した青銅",
-  "fluid.modernfoundry.molten_bronze": "溶融した青銅",
-  "fluid.modernfoundry.flowing_molten_bronze": "流れる溶融した青銅",
-  "item.modernfoundry.molten_bronze_bucket": "溶融した青銅入りバケツ",
-  "fluid.modernfoundry.molten_bronze.fluid_effect": "溶融した青銅は、ファントムから身を遠ざけ、追い払う必要があるときに最適な濃い茶色の飲み物",
 
-  "block.modernfoundry.molten_brass_fluid": "溶融した黄銅",
-  "fluid.modernfoundry.molten_brass": "溶融した黄銅",
-  "fluid.modernfoundry.flowing_molten_brass": "流れる溶融した黄銅",
-  "item.modernfoundry.molten_brass_bucket": "溶融した黄銅入りバケツ",
-  "fluid.modernfoundry.molten_brass.fluid_effect": "溶融した黄銅は熱に耐えるのに役立ち、タイミングが合えば2杯目はタダだ",
 
-  "block.modernfoundry.molten_electrum_fluid": "溶融したエレクトラム",
-  "fluid.modernfoundry.molten_electrum": "溶融したエレクトラム",
-  "fluid.modernfoundry.flowing_molten_electrum": "流れる溶融したエレクトラム",
-  "item.modernfoundry.molten_electrum_bucket": "溶融したエレクトラム入りバケツ",
-  "fluid.modernfoundry.molten_electrum.fluid_effect": "溶融したエレクトラムは、予算内で素早く採掘したいときに最適だ",
 
-  "block.modernfoundry.molten_invar_fluid": "溶融したインバー",
-  "fluid.modernfoundry.molten_invar": "溶融したインバー",
-  "fluid.modernfoundry.flowing_molten_invar": "流れる溶融したインバー",
-  "item.modernfoundry.molten_invar_bucket": "溶融したインバー入りバケツ",
-  "fluid.modernfoundry.molten_invar.fluid_effect": "溶融したインバーは、あの強力なケーキを食べようとしている場合には役に立つかもしれないが、そうでない場合は奇妙な液体だ",
 
-  "block.modernfoundry.molten_constantan_fluid": "溶融したコンスタンタン",
-  "fluid.modernfoundry.molten_constantan": "溶融したコンスタンタン",
-  "fluid.modernfoundry.flowing_molten_constantan": "流れる溶融したコンスタンタン",
-  "item.modernfoundry.molten_constantan_bucket": "溶融したコンスタンタン入りバケツ",
-  "fluid.modernfoundry.molten_constantan.fluid_effect": "溶融したコンスタンタンは人間相手には有効かもしれないが、モンスター相手にはそうでもない",
 
-  "block.modernfoundry.molten_pewter_fluid": "溶融したピューター",
-  "fluid.modernfoundry.molten_pewter": "溶融したピューター",
-  "fluid.modernfoundry.flowing_molten_pewter": "流れる溶融したピューター",
-  "item.modernfoundry.molten_pewter_bucket": "溶融したピューター入りバケツ",
-  "fluid.modernfoundry.molten_pewter.fluid_effect": "溶融したピューターは、体力を高めるには毒よりもリスクが低いだろうが、それほどの差はない",
 
   "block.modernfoundry.molten_steel_fluid": "溶融した鋼鉄",
   "fluid.modernfoundry.molten_steel": "溶融した鋼鉄",
@@ -890,70 +796,21 @@
 
   "_comment": "Thermal Alloys",
 
-  "block.modernfoundry.molten_enderium_fluid": "溶融したエンダリウム",
-  "fluid.modernfoundry.molten_enderium": "溶融したエンダリウム",
-  "fluid.modernfoundry.flowing_molten_enderium": "流れる溶融したエンダリウム",
-  "item.modernfoundry.molten_enderium_bucket": "溶融したエンダリウム入りバケツ",
-  "fluid.modernfoundry.molten_enderium.fluid_effect": "溶融したエンダリウムは武器として理想的で、戦いながら敵のテレポートを防ぐことができる",
 
-  "block.modernfoundry.molten_lumium_fluid": "溶融したルミウム",
-  "fluid.modernfoundry.molten_lumium": "溶融したルミウム",
-  "fluid.modernfoundry.flowing_molten_lumium": "流れる溶融したルミウム",
-  "item.modernfoundry.molten_lumium_bucket": "溶融したルミウム入りバケツ",
-  "fluid.modernfoundry.molten_lumium.fluid_effect": "溶融したルミウムは標的から目を離さないか、素早く、しかし明白に逃げるために使われる",
 
-  "block.modernfoundry.molten_signalum_fluid": "溶融したシグナルム",
-  "fluid.modernfoundry.molten_signalum": "溶融したシグナルム",
-  "fluid.modernfoundry.flowing_molten_signalum": "流れる溶融したシグナルム",
-  "item.modernfoundry.molten_signalum_bucket": "溶融したシグナルム入りバケツ",
 
   "_comment": "Mekanism Alloys",
 
-  "block.modernfoundry.molten_refined_glowstone_fluid": "溶融した精製グロウストーン",
-  "fluid.modernfoundry.molten_refined_glowstone": "溶融した精製グロウストーン",
-  "fluid.modernfoundry.flowing_molten_refined_glowstone": "流れる溶融した精製グロウストーン",
-  "item.modernfoundry.molten_refined_glowstone_bucket": "溶融した精製グロウストーン入りバケツ",
-  "fluid.modernfoundry.molten_refined_glowstone.fluid_effect": "溶融した精製グロウストーンは、ダメージをあまり犠牲にすることなくターゲットを追跡するのに適している",
 
-  "block.modernfoundry.molten_refined_obsidian_fluid": "溶融した精製黒曜石",
-  "fluid.modernfoundry.molten_refined_obsidian": "溶融した精製黒曜石",
-  "fluid.modernfoundry.flowing_molten_refined_obsidian": "流れる溶融した精製黒曜石",
-  "item.modernfoundry.molten_refined_obsidian_bucket": "溶融した精製黒曜石入りバケツ",
-  "fluid.modernfoundry.molten_refined_obsidian.fluid_effect": "溶融した精製黒曜石は、防御を持つ標的に対して最大限のダメージを与える",
 
   "_comment": "Cosmere Alloys",
 
-  "block.modernfoundry.molten_nicrosil_fluid": "溶融したニクロシル",
-  "fluid.modernfoundry.molten_nicrosil": "溶融したニクロシル",
-  "fluid.modernfoundry.flowing_molten_nicrosil": "流れる溶融したニクロシル",
-  "item.modernfoundry.molten_nicrosil_bucket": "溶融したニクロシル入りバケツ",
-  "fluid.modernfoundry.molten_nicrosil.fluid_effect": "ニクロシルには魔法を引き寄せる力があるのに、こんな風に使うのはもったいない気がする",
 
-  "block.modernfoundry.molten_duralumin_fluid": "溶融したデュラルミン",
-  "fluid.modernfoundry.molten_duralumin": "溶融したデュラルミン",
-  "fluid.modernfoundry.flowing_molten_duralumin": "流れる溶融したデュラルミン",
-  "item.modernfoundry.molten_duralumin_bucket": "溶融したデュラルミン入りバケツ",
-  "fluid.modernfoundry.molten_duralumin.fluid_effect": "外界とのつながりを断ち切る",
 
-  "block.modernfoundry.molten_bendalloy_fluid": "溶融したベンダロイ",
-  "fluid.modernfoundry.molten_bendalloy": "溶融したベンダロイ",
-  "fluid.modernfoundry.flowing_molten_bendalloy": "流れる溶融したベンダロイ",
-  "item.modernfoundry.molten_bendalloy_bucket": "溶融したベンダロイ入りバケツ",
-  "fluid.modernfoundry.molten_bendalloy.fluid_effect": "戦闘中にピッタリのお菓子だ",
 
   "_comment": "Twilight Forest Alloys",
 
-  "block.modernfoundry.molten_steeleaf": "溶融した葉鋼",
-  "fluid.modernfoundry.molten_steeleaf": "溶融した葉鋼",
-  "fluid.modernfoundry.flowing_molten_steeleaf": "流れる溶融した葉鋼",
-  "item.modernfoundry.molten_steeleaf_bucket": "溶融した葉鋼入りバケツ",
-  "fluid.modernfoundry.molten_steeleaf.fluid_effect": "自分も相手も、得られる経験値を最大化できる",
 
-  "block.modernfoundry.fiery_liquid": "灼熱の液体",
-  "fluid.modernfoundry.fiery_liquid": "灼熱の液体",
-  "fluid.modernfoundry.flowing_fiery_liquid": "流れる灼熱の液体",
-  "item.modernfoundry.fiery_liquid_bucket": "灼熱の液体入りバケツ",
-  "fluid.modernfoundry.fiery_liquid.fluid_effect": "インゴットがこんなに手に入るなんて！と思うかもしれない。ただし、灼熱は手に入りにくいことを忘れずに",
 
   "_comment": "Fluid effect contents",
   "fluid_effect.modernfoundry.separator": "%s、%s",

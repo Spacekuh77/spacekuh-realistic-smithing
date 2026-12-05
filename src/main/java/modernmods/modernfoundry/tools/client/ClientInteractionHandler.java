@@ -26,7 +26,6 @@ import modernmods.modernfoundry.tools.network.InteractWithAirPacket;
 /**
  * Client side interaction hooks
  */
-@EventBusSubscriber(modid = TConstruct.MOD_ID, bus = Bus.GAME, value = Dist.CLIENT)
 public class ClientInteractionHandler {
   /** If true, next offhand interaction should be canceled, used since we cannot tell Forge to break the hand loop from the main hand */
   private static boolean cancelNextOffhand = false;

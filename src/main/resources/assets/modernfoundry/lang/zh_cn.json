@@ -679,10 +679,6 @@
   "item.modernfoundry.molten_ender_bucket": "熔融末影珍珠桶",
   "fluid.modernfoundry.molten_ender.fluid_effect": "让黏液手杖和建筑手杖一样，能够放置方块。",
 
-  "block.modernfoundry.molten_porcelain_fluid": "熔融陶瓷",
-  "fluid.modernfoundry.molten_porcelain": "熔融陶瓷",
-  "fluid.modernfoundry.flowing_molten_porcelain": "流动的熔融陶瓷",
-  "item.modernfoundry.molten_porcelain_bucket": "熔融陶瓷桶",
 
   "_comment": "Ores",
 
@@ -789,116 +785,26 @@
 
   "_comment": "Compat Ores",
 
-  "block.modernfoundry.molten_tin_fluid": "熔融锡",
-  "fluid.modernfoundry.molten_tin": "熔融锡",
-  "fluid.modernfoundry.flowing_molten_tin": "流动的熔融锡",
-  "item.modernfoundry.molten_tin_bucket": "熔融锡桶",
-  "fluid.modernfoundry.molten_tin.fluid_effect": "他们说多吃胡萝卜对眼睛好，但熔融锡对眼睛更好。",
 
-  "block.modernfoundry.molten_aluminum_fluid": "熔融铝",
-  "fluid.modernfoundry.molten_aluminum": "熔融铝",
-  "fluid.modernfoundry.flowing_molten_aluminum": "流动的熔融铝",
-  "item.modernfoundry.molten_aluminum_bucket": "熔融铝桶",
-  "fluid.modernfoundry.molten_aluminum.fluid_effect": "熔融铝像奶一样，但更具刺激性。适合应对那些有太多增益的对手。",
 
-  "block.modernfoundry.molten_lead_fluid": "熔融铅",
-  "fluid.modernfoundry.molten_lead": "熔融铅",
-  "fluid.modernfoundry.flowing_molten_lead": "流动的熔融铅",
-  "item.modernfoundry.molten_lead_bucket": "熔融铅桶",
-  "fluid.modernfoundry.molten_lead.fluid_effect": "如果你愿意等，熔融铅会给你的攻击带来一点额外的提升。",
 
-  "block.modernfoundry.molten_silver_fluid": "熔融银",
-  "fluid.modernfoundry.molten_silver": "熔融银",
-  "fluid.modernfoundry.flowing_molten_silver": "流动的熔融银",
-  "item.modernfoundry.molten_silver_bucket": "熔融银桶",
-  "fluid.modernfoundry.molten_silver.fluid_effect": "熔融银可以做到只排出毒素，而不影响正面效果。",
 
-  "block.modernfoundry.molten_nickel_fluid": "熔融镍",
-  "fluid.modernfoundry.molten_nickel": "熔融镍",
-  "fluid.modernfoundry.flowing_molten_nickel": "流动的熔融镍",
-  "item.modernfoundry.molten_nickel_bucket": "熔融镍桶",
-  "fluid.modernfoundry.molten_nickel.fluid_effect": "熔融镍，可以打击敌人，还不用担心被打回来，有什么理由不爱呢？",
 
-  "block.modernfoundry.molten_zinc_fluid": "熔融锌",
-  "fluid.modernfoundry.molten_zinc": "熔融锌",
-  "fluid.modernfoundry.flowing_molten_zinc": "流动的熔融锌",
-  "item.modernfoundry.molten_zinc_bucket": "熔融锌桶",
-  "fluid.modernfoundry.molten_zinc.fluid_effect": "熔融锌也许并不是提升速度的最佳选择，但至少能让敌人眼花缭乱。",
 
-  "block.modernfoundry.molten_platinum_fluid": "熔融铂",
-  "fluid.modernfoundry.molten_platinum": "熔融铂",
-  "fluid.modernfoundry.flowing_molten_platinum": "流动的熔融铂",
-  "item.modernfoundry.molten_platinum_bucket": "熔融铂桶",
-  "fluid.modernfoundry.molten_platinum.fluid_effect": "熔融铂能降低敌人的挖掘速度，不确定有什么用，但你可以试试看。",
 
-  "block.modernfoundry.molten_tungsten_fluid": "熔融钨",
-  "fluid.modernfoundry.molten_tungsten": "熔融钨",
-  "fluid.modernfoundry.flowing_molten_tungsten": "流动的熔融钨",
-  "item.modernfoundry.molten_tungsten_bucket": "熔融钨桶",
-  "fluid.modernfoundry.molten_tungsten.fluid_effect": "熔融钨是最“重”的重金属之一，希望它能让敌人定在那里。",
 
-  "block.modernfoundry.molten_osmium_fluid": "熔融锇",
-  "fluid.modernfoundry.molten_osmium": "熔融锇",
-  "fluid.modernfoundry.flowing_molten_osmium": "流动的熔融锇",
-  "item.modernfoundry.molten_osmium_bucket": "熔融锇桶",
-  "fluid.modernfoundry.molten_osmium.fluid_effect": "熔融锇可以定住敌人，任你处置。",
 
-  "block.modernfoundry.molten_uranium_fluid": "熔融铀",
-  "fluid.modernfoundry.molten_uranium": "熔融铀",
-  "fluid.modernfoundry.flowing_molten_uranium": "流动的熔融铀",
-  "item.modernfoundry.molten_uranium_bucket": "熔融铀桶",
-  "fluid.modernfoundry.molten_uranium.fluid_effect": "熔融铀产生的放射性衰变对人有害，不宜在附近逗留，最好还是浇到你的 敌人头上。",
 
-  "block.modernfoundry.molten_chromium_fluid": "熔融铬",
-  "fluid.modernfoundry.molten_chromium": "熔融铬",
-  "fluid.modernfoundry.flowing_molten_chromium": "流动的熔融铬",
-  "item.modernfoundry.molten_chromium_bucket": "熔融铬桶",
-  "fluid.modernfoundry.molten_chromium.fluid_effect": "要是幸运效果有用的话，这种流体便是最棒的饮料！",
 
-  "block.modernfoundry.molten_cadmium_fluid": "熔融镉",
-  "fluid.modernfoundry.molten_cadmium": "熔融镉",
-  "fluid.modernfoundry.flowing_molten_cadmium": "流动的熔融镉",
-  "item.modernfoundry.molten_cadmium_bucket": "熔融镉桶",
-  "fluid.modernfoundry.molten_cadmium.fluid_effect": "深水作战的最好选择。",
 
 
   "_comment": "Compat Alloys",
 
-  "block.modernfoundry.molten_bronze_fluid": "熔融青铜",
-  "fluid.modernfoundry.molten_bronze": "熔融青铜",
-  "fluid.modernfoundry.flowing_molten_bronze": "流动的熔融青铜",
-  "item.modernfoundry.molten_bronze_bucket": "熔融青铜桶",
-  "fluid.modernfoundry.molten_bronze.fluid_effect": "当你躲避幻翼的追踪时，熔融青铜便是最佳的深棕色饮料。",
 
-  "block.modernfoundry.molten_brass_fluid": "熔融黄铜",
-  "fluid.modernfoundry.molten_brass": "熔融黄铜",
-  "fluid.modernfoundry.flowing_molten_brass": "流动的熔融黄铜",
-  "item.modernfoundry.molten_brass_bucket": "熔融黄铜桶",
-  "fluid.modernfoundry.molten_brass.fluid_effect": "熔融黄铜能帮你抵御高温；如果时机得当，第二口流体将不需要付出代价。",
 
-  "block.modernfoundry.molten_electrum_fluid": "熔融琥珀金",
-  "fluid.modernfoundry.molten_electrum": "熔融琥珀金",
-  "fluid.modernfoundry.flowing_molten_electrum": "流动的熔融琥珀金",
-  "item.modernfoundry.molten_electrum_bucket": "熔融琥珀金桶",
-  "fluid.modernfoundry.molten_electrum.fluid_effect": "要想更节约地获得高速采掘效果，那么熔融琥珀金绝对是不二之选。",
 
-  "block.modernfoundry.molten_invar_fluid": "熔融殷钢",
-  "fluid.modernfoundry.molten_invar": "熔融殷钢",
-  "fluid.modernfoundry.flowing_molten_invar": "流动的熔融殷钢",
-  "item.modernfoundry.molten_invar_bucket": "熔融殷钢桶",
-  "fluid.modernfoundry.molten_invar.fluid_effect": "想立即吃掉美味蛋糕的话，熔融殷钢也许派的上用场。除此之外，它只是 一种古怪的流体。",
 
-  "block.modernfoundry.molten_constantan_fluid": "熔融康铜",
-  "fluid.modernfoundry.molten_constantan": "熔融康铜",
-  "fluid.modernfoundry.flowing_molten_constantan": "流动的熔融康铜",
-  "item.modernfoundry.molten_constantan_bucket": "熔融康铜桶",
-  "fluid.modernfoundry.molten_constantan.fluid_effect": "熔融康铜也许对真人对手还有点用，对怪物就说不准了。",
 
-  "block.modernfoundry.molten_pewter_fluid": "熔融白镴",
-  "fluid.modernfoundry.molten_pewter": "熔融白镴",
-  "fluid.modernfoundry.flowing_molten_pewter": "流动的熔融白镴",
-  "item.modernfoundry.molten_pewter_bucket": "熔融白镴桶",
-  "fluid.modernfoundry.molten_pewter.fluid_effect": "相比于毒液，熔融白镴在获取力量这件事上风险更低，当然没低到哪去。",
 
   "block.modernfoundry.molten_steel_fluid": "熔融钢",
   "fluid.modernfoundry.molten_steel": "熔融钢",
@@ -908,70 +814,21 @@
 
   "_comment": "Thermal Alloys",
 
-  "block.modernfoundry.molten_enderium_fluid": "熔融末影",
-  "fluid.modernfoundry.molten_enderium": "熔融末影",
-  "fluid.modernfoundry.flowing_molten_enderium": "流动的熔融末影",
-  "item.modernfoundry.molten_enderium_bucket": "熔融末影桶",
-  "fluid.modernfoundry.molten_enderium.fluid_effect": "熔融末影很适合当作武器使用，有效防止敌人一攻击就传送的状况。",
 
-  "block.modernfoundry.molten_lumium_fluid": "熔融流明",
-  "fluid.modernfoundry.molten_lumium": "熔融流明",
-  "fluid.modernfoundry.flowing_molten_lumium": "流动的熔融流明",
-  "item.modernfoundry.molten_lumium_bucket": "熔融流明桶",
-  "fluid.modernfoundry.molten_lumium.fluid_effect": "熔融流明，上可用于追踪目标，下可用于迅速但显眼地撤离。",
 
-  "block.modernfoundry.molten_signalum_fluid": "熔融信素",
-  "fluid.modernfoundry.molten_signalum": "熔融信素",
-  "fluid.modernfoundry.flowing_molten_signalum": "流动的熔融信素",
-  "item.modernfoundry.molten_signalum_bucket": "熔融信素桶",
 
   "_comment": "Mekanism Alloys",
 
-  "block.modernfoundry.molten_refined_glowstone_fluid": "熔融强化荧石",
-  "fluid.modernfoundry.molten_refined_glowstone": "熔融强化荧石",
-  "fluid.modernfoundry.flowing_molten_refined_glowstone": "流动的熔融强化荧石",
-  "item.modernfoundry.molten_refined_glowstone_bucket": "熔融强化荧石桶",
-  "fluid.modernfoundry.molten_refined_glowstone.fluid_effect": "熔融强化荧石十分适合追踪目标，并且不会丢伤害。",
 
-  "block.modernfoundry.molten_refined_obsidian_fluid": "熔融强化黑曜石",
-  "fluid.modernfoundry.molten_refined_obsidian": "熔融强化黑曜石",
-  "fluid.modernfoundry.flowing_molten_refined_obsidian": "流动的熔融强化黑曜石",
-  "item.modernfoundry.molten_refined_obsidian_bucket": "熔融强化黑曜石桶",
-  "fluid.modernfoundry.molten_refined_obsidian.fluid_effect": "熔融强化黑曜石能最大程度地打击那些有盔甲的目标。",
 
   "_comment": "Cosmere Alloys",
 
-  "block.modernfoundry.molten_nicrosil_fluid": "熔融镍铬合金",
-  "fluid.modernfoundry.molten_nicrosil": "熔融镍铬合金",
-  "fluid.modernfoundry.flowing_molten_nicrosil": "流动的熔融镍铬合金",
-  "item.modernfoundry.molten_nicrosil_bucket": "熔融镍铬合金桶",
-  "fluid.modernfoundry.molten_nicrosil.fluid_effect": "镍铬合金对魔法有天然的亲和力，这么做实属有些浪费。",
 
-  "block.modernfoundry.molten_duralumin_fluid": "熔融硬铝",
-  "fluid.modernfoundry.molten_duralumin": "熔融硬铝",
-  "fluid.modernfoundry.flowing_molten_duralumin": "流动的熔融硬铝",
-  "item.modernfoundry.molten_duralumin_bucket": "熔融硬铝桶",
-  "fluid.modernfoundry.molten_duralumin.fluid_effect": "让你断开与世界的连接。",
 
-  "block.modernfoundry.molten_bendalloy_fluid": "熔融弯管合金",
-  "fluid.modernfoundry.molten_bendalloy": "熔融弯管合金",
-  "fluid.modernfoundry.flowing_molten_bendalloy": "流动的熔融弯管合金",
-  "item.modernfoundry.molten_bendalloy_bucket": "熔融弯管合金桶",
-  "fluid.modernfoundry.molten_bendalloy.fluid_effect": "事已至此，先吃饭吧。",
 
   "_comment": "Twilight Forest Alloys",
 
-  "block.modernfoundry.molten_steeleaf": "熔融钢叶",
-  "fluid.modernfoundry.molten_steeleaf": "熔融钢叶",
-  "fluid.modernfoundry.flowing_molten_steeleaf": "流动的熔融钢叶",
-  "item.modernfoundry.molten_steeleaf_bucket": "熔融钢叶桶",
-  "fluid.modernfoundry.molten_steeleaf.fluid_effect": "你与对手都能获得尽可能多的经验。",
 
-  "block.modernfoundry.fiery_liquid": "炽热的液体",
-  "fluid.modernfoundry.fiery_liquid": "炽热的液体",
-  "fluid.modernfoundry.flowing_fiery_liquid": "流动的炽热的液体",
-  "item.modernfoundry.fiery_liquid_bucket": "炽热的液体桶",
-  "fluid.modernfoundry.fiery_liquid.fluid_effect": "超多额外金属！你可能觉得赚翻了。但别忘了，炽热的液体同样很稀缺。",
 
 
   "_comment": "Fluid effect contents",

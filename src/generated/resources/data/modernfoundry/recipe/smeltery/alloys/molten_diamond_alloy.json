@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:alloy",
+  "id": "modernfoundry:smeltery/alloys/molten_diamond_alloy",
+  "inputs": [
+    {
+      "amount": 90,
+      "tag": "c:molten_iron"
+    },
+    {
+      "amount": 100,
+      "fluid": "modernfoundry:molten_diamond"
+    }
+  ],
+  "result": {
+    "amount": 90,
+    "tag": "c:molten_diamond_alloy"
+  },
+  "temperature": 1538
+}

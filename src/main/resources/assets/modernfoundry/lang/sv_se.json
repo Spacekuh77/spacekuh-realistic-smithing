@@ -1,6 +1,6 @@
 {
   "_comment": "Modern Foundry Common",
-  
+
   "block.modernfoundry.sky_slime": "Himmelslemsblock",
   "block.modernfoundry.sky_slime.tooltip": "Kletar fast sig till både slem och honung",
   "block.modernfoundry.ichor_slime": "Ichorblock",
@@ -16,24 +16,24 @@
   "block.modernfoundry.ender_congealed_slime.tooltip": "Låter dig hoppa riktigt högt",
   "block.modernfoundry.ichor_congealed_slime": "Stelnad ichor",
   "block.modernfoundry.ichor_congealed_slime.tooltip": "Låter dig hoppa riktigt högt",
-  
+
   "block.modernfoundry.mud_bricks": "Gyttjetegel",
   "block.modernfoundry.mud_bricks_slab": "Gyttjetegelplatta",
   "block.modernfoundry.mud_bricks_stairs": "Gyttjetegeltrappa",
-  
+
   "block.modernfoundry.blazewood": "Brännarträ",
   "block.modernfoundry.blazewood_slab": "Brännarträplatta",
   "block.modernfoundry.blazewood_stairs": "Brännarträtrappa",
-  
+
   "block.modernfoundry.nahuatl": "Nahuatlplankor",
   "block.modernfoundry.nahuatl_slab": "Nahuatlplatta",
   "block.modernfoundry.nahuatl_stairs": "Nahuatltrappa",
   "block.modernfoundry.nahuatl_fence": "Nahuatlstaket",
-  
+
   "block.modernfoundry.clear_glass": "Genomskinligt glas",
   "block.modernfoundry.clear_glass_pane": "Genomskinlig glasruta",
   "block.modernfoundry.clear_tinted_glass": "Genomskinligt tonat glas",
-  
+
   "block.modernfoundry.obsidian_pane": "Obsidianruta",
   "block.modernfoundry.gold_bars": "Guldtackor",
   "block.modernfoundry.gold_bars.tooltip": "Fungerar som en tom avgjutning i avgjutningsbänkar",
@@ -47,12 +47,12 @@
   "block.modernfoundry.exposed_copper_platform":   "Exponerad kopparplattform",
   "block.modernfoundry.weathered_copper_platform": "Väderbiten kopparplattform",
   "block.modernfoundry.oxidized_copper_platform":  "Ärgad kopparplattform",
-  
+
   "block.modernfoundry.waxed_copper_platform":           "Vaxad kopparplattform",
   "block.modernfoundry.waxed_exposed_copper_platform":   "Vaxad exponerad kopparplattform",
   "block.modernfoundry.waxed_weathered_copper_platform": "Vaxad väderbiten kopparplattform",
   "block.modernfoundry.waxed_oxidized_copper_platform":  "Vaxad ärgad kopparplattform",
-  
+
   "block.modernfoundry.white_clear_stained_glass": "Genomskinligt vitfärgat glas",
   "block.modernfoundry.orange_clear_stained_glass": "Genomskinligt orangefärgat glas",
   "block.modernfoundry.magenta_clear_stained_glass": "Genomskinligt ljuslilafärgat glas",
@@ -69,7 +69,7 @@
   "block.modernfoundry.green_clear_stained_glass": "Genomskinligt grönfärgat glas",
   "block.modernfoundry.red_clear_stained_glass": "Genomskinligt rödfärgat glas",
   "block.modernfoundry.black_clear_stained_glass": "Genomskinligt svartfärgat glas",
-  
+
   "block.modernfoundry.white_clear_stained_glass_pane": "Genomskinlig vitfärgad glasruta",
   "block.modernfoundry.orange_clear_stained_glass_pane": "Genomskinlig orangefärgad glasruta",
   "block.modernfoundry.magenta_clear_stained_glass_pane": "Genomskinlig ljuslilafärgad glasruta",
@@ -86,17 +86,17 @@
   "block.modernfoundry.green_clear_stained_glass_pane": "Genomskinlig grönfärgad glasruta",
   "block.modernfoundry.red_clear_stained_glass_pane": "Genomskinlig rödfärgad glasruta",
   "block.modernfoundry.black_clear_stained_glass_pane": "Genomskinlig svartfärgad glasruta",
-  
+
   "block.modernfoundry.soul_glass": "Själglas",
   "block.modernfoundry.soul_glass_pane": "Själglasruta",
-  
+
   "block.modernfoundry.glow": "Glöd",
 
-  
+
   "__comment": "Ore Metals",
-  
+
   "item.modernfoundry.copper_nugget": "Kopparklimp",
-  
+
   "block.modernfoundry.cobalt_ore": "Netherkobaltmalm",
   "item.modernfoundry.raw_cobalt": "Råkobolt",
   "block.modernfoundry.raw_cobalt_block": "Råkoboltsblock",
@@ -105,82 +105,82 @@
   "block.modernfoundry.cobalt_block.tooltip": "Kan användas som grund till en fyr",
   "item.modernfoundry.cobalt_ingot": "Kobolttacka",
   "item.modernfoundry.cobalt_nugget": "Koboltklimp",
-  
-  
+
+
   "__comment": "Tier 3 Metals",
-  
+
   "block.modernfoundry.slimesteel_block": "Slemstålsblock",
   "item.modernfoundry.slimesteel_ingot": "Slemstålstacka",
   "item.modernfoundry.slimesteel_nugget": "Slemstålsklimp",
-  
+
   "block.modernfoundry.amethyst_bronze_block": "Ametistbronsblock",
   "item.modernfoundry.amethyst_bronze_ingot": "Ametistbronstacka",
   "item.modernfoundry.amethyst_bronze_nugget": "Ametistbronsklimp",
-  
+
   "block.modernfoundry.rose_gold_block": "Rosguldsblock",
   "item.modernfoundry.rose_gold_ingot": "Rosguldstacka",
   "item.modernfoundry.rose_gold_nugget": "Rosguldsklimp",
-  
+
   "block.modernfoundry.pig_iron_block": "Grisjärnsblock",
   "item.modernfoundry.pig_iron_ingot": "Grisjärnstacka",
   "item.modernfoundry.pig_iron_nugget": "Grisjärnsklimp",
-  
-  
+
+
   "__comment": "Tier 4 Metals",
-  
+
   "block.modernfoundry.manyullyn_block": "Manyullynblock",
   "block.modernfoundry.manyullyn_block.tooltip": "Kan användas som grund till en fyr",
   "item.modernfoundry.manyullyn_ingot": "Manyullyntacka",
   "item.modernfoundry.manyullyn_nugget": "Manyullynklimp",
-  
+
   "block.modernfoundry.hepatizon_block": "Hepatizonblock",
   "block.modernfoundry.hepatizon_block.tooltip": "Kan användas som grund till en fyr",
   "item.modernfoundry.hepatizon_ingot": "Hepatizontacka",
   "item.modernfoundry.hepatizon_nugget": "Hepatizonklimp",
-  
+
   "block.modernfoundry.queens_slime_block": "Drottningsslemblock",
   "block.modernfoundry.queens_slime_block.tooltip": "Kan användas som grund till en fyr",
   "item.modernfoundry.queens_slime_ingot": "Drottningsslemtacka",
   "item.modernfoundry.queens_slime_nugget": "Drottningsslemklimp",
-  
+
   "block.modernfoundry.soulsteel_block": "Själstålsblock",
   "block.modernfoundry.soulsteel_block.tooltip": "Kan användas som grund till en fyr",
   "item.modernfoundry.soulsteel_ingot": "Själstålstacka",
   "item.modernfoundry.soulsteel_nugget": "Själstålklimp",
-  
+
   "item.modernfoundry.netherite_nugget": "Netheritklimp",
   "item.modernfoundry.debris_nugget": "Spillrastycke",
   "item.modernfoundry.debris_nugget.tooltip": "Liten skärva av uråldrig netherit, som möjligtvis kan smältas ned för att utvinnas",
-  
-  
+
+
   "__comment": "Tier 5 Metals",
-  
+
   "block.modernfoundry.knightslime_block": "Riddarslemsblock",
   "item.modernfoundry.knightslime_ingot": "Riddarslemstacka",
   "item.modernfoundry.knightslime_nugget": "Riddarslemsklimp",
-  
+
   "item.modernfoundry.materials_and_you": "Materialen och dig",
   "item.modernfoundry.materials_and_you.tooltip": "Introduktion för verktyg och material\nav Selena",
   "item.modernfoundry.encyclopedia": "Modern Foundry",
   "item.modernfoundry.encyclopedia.tooltip": "Referensguiden som alla Modern Foundry-spelare behöver\nav Selena",
-  
+
   "item.modernfoundry.tinkers_gadgetry": "Modern Foundry manicker",
   "item.modernfoundry.tinkers_gadgetry.tooltip": "Hur man använder slem i vardagliga sysslor\nav Melvin",
-  
+
   "item.modernfoundry.puny_smelting": "Pjunkig smältning",
   "item.modernfoundry.puny_smelting.tooltip": "Nybörjarguide om smältning och avgjutning\nav Thruul M'Gon",
   "item.modernfoundry.mighty_smelting": "Mäktig smältning",
   "item.modernfoundry.mighty_smelting.tooltip": "Boken om hur man bemästrar nedsmältning, avgjutning och legering\nav Thruul M'Gon",
-  
+
   "item.modernfoundry.fantastic_foundry": "Fantastiskt gjuteri",
   "item.modernfoundry.fantastic_foundry.tooltip": "Boken om den hetaste nya teknologin inom nedsmälta metaller\nav Nemea",
-  
+
   "item.modernfoundry.sky_slime_ball": "Himmelslemsboll",
   "item.modernfoundry.ender_slime_ball": "Enderslemsboll",
   "item.modernfoundry.ichor_slime_ball": "Ichorboll",
-  
+
   "item.modernfoundry.bacon": "Bacon",
-  
+
   "item.modernfoundry.earth_slime_crystal": "Jordslemskristall",
   "block.modernfoundry.earth_slime_crystal_block": "Jordslemskristallblock",
   "block.modernfoundry.small_earth_slime_crystal_bud": "Liten jordslemskristallknopp",
@@ -212,7 +212,7 @@
   "block.modernfoundry.large_ender_slime_crystal_bud": "Stor enderslemskristallknopp",
   "block.modernfoundry.ender_slime_crystal_cluster": "Enderslem kristallkluster",
   "block.modernfoundry.budding_ender_slime_crystal": "Knoppande enderslemskristall",
-  
+
   "item.modernfoundry.iron_reinforcement": "Järnförstärkning",
   "item.modernfoundry.iron_reinforcement.tooltip": "Ökar rustningsresistans mot projektiler",
   "item.modernfoundry.slimesteel_reinforcement": "Slemstålsförstärkning",
@@ -235,7 +235,7 @@
   "item.modernfoundry.blazing_bone": "Brännben",
   "item.modernfoundry.dragon_scale": "Drakfjäll",
   "item.modernfoundry.dragon_scale.tooltip": "Har sprängts bort från en enderdrake",
-  
+
   "item.modernfoundry.creative_slot": "Kreativ plats",
   "item.modernfoundry.creative_slot.upgrades": "Kreativ uppgradering",
   "item.modernfoundry.creative_slot.abilities": "Kreativ förmåga",
@@ -243,228 +243,228 @@
   "item.modernfoundry.creative_slot.defense": "Kreativ försvarsplats",
   "item.modernfoundry.creative_slot.missing": "NBT som definierar platstypen saknas eller är ogiltig",
   "item.modernfoundry.creative_slot.tooltip": "Lägger till en ytterligare %splats på ett verktyg",
-  
+
   "item.modernfoundry.copper_can": "Kopparburk",
   "item.modernfoundry.copper_can.tooltip": "Gruppereringsbar behållare som kan hålla 1 tacka med vätska",
   "item.modernfoundry.copper_can.contents": "Innehåller: 1 tacka %s",
-  
-  
+
+
   "_comment": "Modern Foundry Patterns",
-  
+
   "pattern.modernfoundry.repair_kit": "Reparationssats",
-  
+
   "_comment": "Small Head Gold Casts",
-  
+
   "pattern.modernfoundry.pick_head": "Hackhuvud",
   "pattern.modernfoundry.small_axe_head": "Litet yxhuvud",
   "pattern.modernfoundry.small_blade": "Liten klinga",
   "pattern.modernfoundry.bow_limb": "Pilbågsstock",
-  
+
   "_comment": "Large Head Gold Casts",
-  
+
   "pattern.modernfoundry.hammer_head": "Hammarhuvud",
   "pattern.modernfoundry.broad_axe_head": "Bredyxhuvud",
   "pattern.modernfoundry.broad_blade": "Bred klinga",
-  
+
   "_comment": "Binding Gold Casts",
-  
+
   "pattern.modernfoundry.tool_binding": "Verktygsbindning",
   "pattern.modernfoundry.large_plate": "Stor plåt",
-  
+
   "_comment": "Tool Handle Gold Casts",
-  
+
   "pattern.modernfoundry.tool_handle": "Verktygshandtag",
   "pattern.modernfoundry.tough_handle": "Robust handtag",
-  
-  
+
+
   "_comment": "Modern Foundry Gold Casts",
-  
+
   "item.modernfoundry.blank_cast": "Blank guldavgjutning",
   "item.modernfoundry.ingot_cast": "Guldavgjutning för tacka",
   "item.modernfoundry.nugget_cast": "Guldavgjutning för klimp",
   "item.modernfoundry.gem_cast": "Guldavgjutning för ädelsten",
   "item.modernfoundry.rod_cast": "Guldavgjutning för stav",
-  
+
   "item.modernfoundry.gear_cast": "Guldavgjutning för kugghjul",
   "item.modernfoundry.plate_cast": "Guldavgjutning för liten plåt",
   "item.modernfoundry.coin_cast": "Guldavgjutning för mynt",
   "item.modernfoundry.wire_cast": "Guldavgjutning för tråd",
-  
+
   "item.modernfoundry.repair_kit_cast": "Guldavgjutning för reparationssats",
-  
+
   "_comment": "Small Head Gold Casts",
-  
+
   "item.modernfoundry.pick_head_cast": "Guldavgjutning för hackhuvud",
   "item.modernfoundry.small_axe_head_cast": "Guldavgjutning för litet yxhuvud",
   "item.modernfoundry.small_blade_cast": "Guldavgjutning för liten klinga",
   "item.modernfoundry.bow_limb_cast": "Guldavgjutning för pilbågsstock",
-  
+
   "_comment": "Large Head Gold Casts",
-  
+
   "item.modernfoundry.hammer_head_cast": "Guldavgjutning för hammarhuvud",
   "item.modernfoundry.broad_axe_head_cast": "Guldavgjutning för bredyxhuvud",
   "item.modernfoundry.broad_blade_cast": "Guldavgjutning för bred klinga",
-  
+
   "_comment": "Binding Gold Casts",
-  
+
   "item.modernfoundry.tool_binding_cast": "Guldavgjutning för verktygsbindning",
   "item.modernfoundry.large_plate_cast": "Guldavgjutning för stor plåt",
-  
+
   "_comment": "Tool Handle Gold Casts",
-  
+
   "item.modernfoundry.tool_handle_cast": "Guldavgjutning för verktygshandtag",
   "item.modernfoundry.tough_handle_cast": "Guldavgjutning för robust handtag",
-  
-  
+
+
   "_comment": "Modern Foundry Sand Casts",
-  
+
   "item.modernfoundry.blank_sand_cast": "Blank sandavgjutning",
   "item.modernfoundry.ingot_sand_cast": "Sandavgjutning för tacka",
   "item.modernfoundry.nugget_sand_cast": "Sandavgjutning för klimp",
   "item.modernfoundry.gem_sand_cast": "Sandavgjutning för ädelsten",
   "item.modernfoundry.rod_sand_cast": "Sandavgjutning för stav",
-  
+
   "item.modernfoundry.gear_sand_cast": "Sandavgjutning för kugghjul",
   "item.modernfoundry.plate_sand_cast": "Sandavgjutning för liten plåt",
   "item.modernfoundry.coin_sand_cast": "Sandavgjutning för mynt",
   "item.modernfoundry.wire_sand_cast": "Sandavgjutning för tråd",
-  
+
   "item.modernfoundry.repair_kit_sand_cast": "Sandavgjutning för reparationssats",
-  
+
   "_comment": "Small Head Sand Casts",
-  
+
   "item.modernfoundry.pick_head_sand_cast": "Sandavgjutning för hackhuvud",
   "item.modernfoundry.small_axe_head_sand_cast": "Sandavgjutning för litet yxhuvud",
   "item.modernfoundry.small_blade_sand_cast": "Sandavgjutning för liten klinga",
   "item.modernfoundry.bow_limb_sand_cast": "Sandavgjutning för pilbågsstock",
-  
+
   "_comment": "Large Head Sand Casts",
-  
+
   "item.modernfoundry.hammer_head_sand_cast": "Sandavgjutning för hammarhuvud",
   "item.modernfoundry.broad_axe_head_sand_cast": "Sandavgjutning för bredyxhuvud",
   "item.modernfoundry.broad_blade_sand_cast": "Sandavgjutning för bred klinga",
-  
+
   "_comment": "Binding Sand Casts",
-  
+
   "item.modernfoundry.tool_binding_sand_cast": "Sandavgjutning för bindning",
   "item.modernfoundry.large_plate_sand_cast": "Sandavgjutning för stor plåt",
-  
+
   "_comment": "Tool Handle Sand Casts",
-  
+
   "item.modernfoundry.tool_handle_sand_cast": "Sandavgjutning för verktygshandtag",
   "item.modernfoundry.tough_handle_sand_cast": "Sandavgjutning för robust handtag",
-  
-  
+
+
   "_comment": "Modern Foundry Red Sand Casts",
-  
+
   "item.modernfoundry.blank_red_sand_cast": "Blank rödsandsavgjutning",
   "item.modernfoundry.ingot_red_sand_cast": "Rödsandsavgjutning för tacka",
   "item.modernfoundry.nugget_red_sand_cast": "Rödsandsavgjutning för klimp",
   "item.modernfoundry.gem_red_sand_cast": "Rödsandsavgjutning för ädelsten",
   "item.modernfoundry.rod_red_sand_cast": "Rödsandsavgjutning för stav",
-  
+
   "item.modernfoundry.gear_red_sand_cast": "Rödsandsavgjutning för kugghjul",
   "item.modernfoundry.plate_red_sand_cast": "Rödsandsavgjutning för liten plåt",
   "item.modernfoundry.coin_red_sand_cast": "Rödsandsavgjutning för mynt",
   "item.modernfoundry.wire_red_sand_cast": "Rödsandsavgjutning för tråd",
-  
+
   "item.modernfoundry.repair_kit_red_sand_cast": "Rödsandsavgjutning för reparationssats",
-  
+
   "_comment": "Small Head Red Sand Casts",
-  
+
   "item.modernfoundry.pick_head_red_sand_cast": "Rödsandsavgjutning för hackhuvud",
   "item.modernfoundry.small_axe_head_red_sand_cast": "Rödsandsavgjutning för litet yxhuvud",
   "item.modernfoundry.small_blade_red_sand_cast": "Rödsandsavgjutning för liten klinga",
   "item.modernfoundry.bow_limb_red_sand_cast": "Rödsandsavgjutning för pilbågsstock",
-  
+
   "_comment": "Large Head Red Sand Casts",
-  
+
   "item.modernfoundry.hammer_head_red_sand_cast": "Rödsandsavgjutning för hammarhuvud",
   "item.modernfoundry.broad_axe_head_red_sand_cast": "Rödsandsavgjutning för bredyxhuvud",
   "item.modernfoundry.broad_blade_red_sand_cast": "Rödsandsavgjutning för bred klinga",
-  
+
   "_comment": "Binding Red Sand Casts",
-  
+
   "item.modernfoundry.tool_binding_red_sand_cast": "Rödsandsavgjutning för verktygsbindning",
   "item.modernfoundry.large_plate_red_sand_cast": "Rödsandsavgjutning för stor plåt",
-  
+
   "_comment": "Tool Handle Red Sand Casts",
-  
+
   "item.modernfoundry.tool_handle_red_sand_cast": "Rödsandsavgjutning för verktygshandtag",
   "item.modernfoundry.tough_handle_red_sand_cast": "Rödsandsavgjutning för robust handtag",
-  
-  
+
+
   "_comment": "Modern Foundry Fluids",
-  
+
   "block.modernfoundry.blazing_blood_fluid": "Brännarblod",
   "fluid.modernfoundry.blazing_blood": "Brännarblod",
   "fluid.modernfoundry.flowing_blazing_blood": "Flödande brännarblod",
   "item.modernfoundry.blazing_blood_bucket": "Hink med brännarblod",
-  
+
   "_comment": "Slime",
-  
+
   "block.modernfoundry.earth_slime_fluid": "Slem",
   "fluid.modernfoundry.earth_slime": "Slem",
   "fluid.modernfoundry.flowing_earth_slime": "Flödande slem",
   "item.modernfoundry.earth_slime_bucket": "Slemhink",
-  
+
   "block.modernfoundry.sky_slime_fluid": "Himmelslem",
   "fluid.modernfoundry.sky_slime": "Himmelslem",
   "fluid.modernfoundry.flowing_sky_slime": "Flödande himmelslem",
   "item.modernfoundry.sky_slime_bucket": "Himmelslemshink",
-  
+
   "block.modernfoundry.magma_fluid": "Magmakräm",
   "fluid.modernfoundry.magma": "Magmakräm",
   "fluid.modernfoundry.flowing_magma": "Flödande magmakräm",
   "item.modernfoundry.magma_bucket": "Magmakrämshink",
-  
+
   "block.modernfoundry.ender_slime_fluid": "Enderslem",
   "fluid.modernfoundry.ender_slime": "Enderslem",
   "fluid.modernfoundry.flowing_ender_slime": "Flödande enderslem",
   "item.modernfoundry.ender_slime_bucket": "Enderslemshink",
-  
+
   "block.modernfoundry.venom_fluid": "Gift",
   "fluid.modernfoundry.venom": "Gift",
   "fluid.modernfoundry.flowing_venom": "Flödande gift",
   "item.modernfoundry.venom_bucket": "Gifthink",
-  
+
   "_comment": "Rock",
-  
+
   "block.modernfoundry.seared_stone_fluid": "Bränd sten",
   "fluid.modernfoundry.seared_stone": "Bränd sten",
   "fluid.modernfoundry.flowing_seared_stone": "Flödande bränd sten",
   "item.modernfoundry.seared_stone_bucket": "Hink med bränd sten",
-  
+
   "block.modernfoundry.scorched_stone_fluid": "Eldad sten",
   "fluid.modernfoundry.scorched_stone": "Eldad sten",
   "fluid.modernfoundry.flowing_scorched_stone": "Flödande eldad sten",
   "item.modernfoundry.scorched_stone_bucket": "Hink med eldad sten",
-  
+
   "block.modernfoundry.molten_clay_fluid": "Nedsmält gyttja",
   "fluid.modernfoundry.molten_clay": "Nedsmält gyttja",
   "fluid.modernfoundry.flowing_molten_clay": "Flödande nedsmält lera",
   "item.modernfoundry.molten_clay_bucket": "Hink med nedsmält lera",
-  
+
   "block.modernfoundry.molten_glass_fluid": "Nedsmält glas",
   "fluid.modernfoundry.molten_glass": "Nedsmält glas",
   "fluid.modernfoundry.flowing_molten_glass": "Flödande nedsmält glas",
   "item.modernfoundry.molten_glass_bucket": "Hink med nedsmält glas",
-  
+
   "block.modernfoundry.liquid_soul_fluid": "Flytande själ",
   "fluid.modernfoundry.liquid_soul": "Flytande själ",
   "fluid.modernfoundry.flowing_liquid_soul": "Flödande flytande själ",
   "item.modernfoundry.liquid_soul_bucket": "Hink med flytande själ",
-  
+
   "block.modernfoundry.molten_obsidian_fluid": "Nedsmält obsidian",
   "fluid.modernfoundry.molten_obsidian": "Nedsmält obsidian",
   "fluid.modernfoundry.flowing_molten_obsidian": "Flödande nedsmält obsidian",
   "item.modernfoundry.molten_obsidian_bucket": "Hink med nedsmält obsidian",
-  
+
   "block.modernfoundry.molten_emerald_fluid": "Nedsmält smaragd",
   "fluid.modernfoundry.molten_emerald": "Nedsmält smaragd",
   "fluid.modernfoundry.flowing_molten_emerald": "Flödande nedsmält smaragd",
   "item.modernfoundry.molten_emerald_bucket": "Hink med nedsmält smaragd",
-  
+
   "block.modernfoundry.molten_quartz_fluid": "Nedsmält kvarts",
   "fluid.modernfoundry.molten_quartz": "Nedsmält kvarts",
   "fluid.modernfoundry.flowing_molten_quartz": "Flödande nedsmält kvarts",
@@ -474,255 +474,167 @@
   "fluid.modernfoundry.molten_amethyst": "Nedsmält ametist",
   "fluid.modernfoundry.flowing_molten_amethyst": "Flödande nedsmält ametist",
   "item.modernfoundry.molten_amethyst_bucket": "Hink med nedsmält ametist",
-  
+
   "block.modernfoundry.molten_diamond_fluid": "Nedsmält diamant",
   "fluid.modernfoundry.molten_diamond": "Nedsmält diamant",
   "fluid.modernfoundry.flowing_molten_diamond": "Flödande nedsmält diamant",
   "item.modernfoundry.molten_diamond_bucket": "Hink med nedsmält diamant",
-  
+
   "block.modernfoundry.molten_ender_fluid": "Nedsmält ender",
   "fluid.modernfoundry.molten_ender": "Nedsmält ender",
   "fluid.modernfoundry.flowing_molten_ender": "Flödande nedsmält ender",
   "item.modernfoundry.molten_ender_bucket": "Hink med nedsmält ender",
-  
-  "block.modernfoundry.molten_porcelain_fluid": "Nedsmält porslin",
-  "fluid.modernfoundry.molten_porcelain": "Nedsmält porslin",
-  "fluid.modernfoundry.flowing_molten_porcelain": "Flödande nedsmält porslin",
-  "item.modernfoundry.molten_porcelain_bucket": "Hink med nedsmält porslin",
-  
+
+
   "_comment": "Ores",
-  
+
   "block.modernfoundry.molten_iron_fluid": "Nedsmält järn",
   "fluid.modernfoundry.molten_iron": "Nedsmält järn",
   "fluid.modernfoundry.flowing_molten_iron": "Flödande nedsmält järn",
   "item.modernfoundry.molten_iron_bucket": "Hink med nedsmält järn",
-  
+
   "block.modernfoundry.molten_gold_fluid": "Nedsmält guld",
   "fluid.modernfoundry.molten_gold": "Nedsmält guld",
   "fluid.modernfoundry.flowing_molten_gold": "Flödande nedsmält guld",
   "item.modernfoundry.molten_gold_bucket": "Hink med nedsmält guld",
-  
+
   "block.modernfoundry.molten_copper_fluid": "Nedsmält koppar",
   "fluid.modernfoundry.molten_copper": "Nedsmält koppar",
   "fluid.modernfoundry.flowing_molten_copper": "Flödande nedsmält koppar",
   "item.modernfoundry.molten_copper_bucket": "Hink med nedsmält koppar",
-  
+
   "block.modernfoundry.molten_cobalt_fluid": "Nedsmält kobolt",
   "fluid.modernfoundry.molten_cobalt": "Nedsmält kobolt",
   "fluid.modernfoundry.flowing_molten_cobalt": "Flödande nedsmält kobolt",
   "item.modernfoundry.molten_cobalt_bucket": "Hink med nedsmält kobolt",
-  
+
   "block.modernfoundry.molten_debris_fluid": "Nedsmälta spillror",
   "fluid.modernfoundry.molten_debris": "Nedsmälta spillror",
   "fluid.modernfoundry.flowing_molten_debris": "Flödande nedsmälta spillror",
   "item.modernfoundry.molten_debris_bucket": "Hink med nedsmälta spillror",
-  
+
   "_comment": "Tier 3 Alloys",
-  
+
   "block.modernfoundry.molten_slimesteel_fluid": "Nedsmält slemstål",
   "fluid.modernfoundry.molten_slimesteel": "Nedsmält slemstål",
   "fluid.modernfoundry.flowing_molten_slimesteel": "Flödande nedsmält slemstål",
   "item.modernfoundry.molten_slimesteel_bucket": "Hink med nedsmält slemstål",
-  
+
   "block.modernfoundry.molten_amethyst_bronze_fluid": "Nedsmält ametistbrons",
   "fluid.modernfoundry.molten_amethyst_bronze": "Nedsmält ametistbrons",
   "fluid.modernfoundry.flowing_molten_amethyst_bronze": "Flödande nedsmält ametistbrons",
   "item.modernfoundry.molten_amethyst_bronze_bucket": "Hink med nedsmält ametistbrons",
-  
+
   "block.modernfoundry.molten_rose_gold_fluid": "Nedsmält rosguld",
   "fluid.modernfoundry.molten_rose_gold": "Nedsmält rosguld",
   "fluid.modernfoundry.flowing_molten_rose_gold": "Flödande nedsmält rosguld",
   "item.modernfoundry.molten_rose_gold_bucket": "Hink med nedsmält rosguld",
-  
+
   "block.modernfoundry.molten_pig_iron_fluid": "Nedsmält grisjärn",
   "fluid.modernfoundry.molten_pig_iron": "Nedsmält grisjärn",
   "fluid.modernfoundry.flowing_molten_pig_iron": "Flödande nedsmält grisjärn",
   "item.modernfoundry.molten_pig_iron_bucket": "Hink med nedsmält grisjärn",
-  
+
   "_comment": "Tier 4 Alloys",
-  
+
   "block.modernfoundry.molten_manyullyn_fluid": "Nedsmält manyullyn",
   "fluid.modernfoundry.molten_manyullyn": "Nedsmält manyullyn",
   "fluid.modernfoundry.flowing_molten_manyullyn": "Flödande nedsmält manyullyn",
   "item.modernfoundry.molten_manyullyn_bucket": "Hink med nedsmält manyullyn",
-  
+
   "block.modernfoundry.molten_hepatizon_fluid": "Nedsmält hepatizon",
   "fluid.modernfoundry.molten_hepatizon": "Nedsmält hepatizon",
   "fluid.modernfoundry.flowing_molten_hepatizon": "Flödande nedsmält hepatizon",
   "item.modernfoundry.molten_hepatizon_bucket": "Hink med nedsmält hepatizon",
-  
+
   "block.modernfoundry.molten_queens_slime_fluid": "Nedsmält drottningsslem",
   "fluid.modernfoundry.molten_queens_slime": "Nedsmält drottningsslem",
   "fluid.modernfoundry.flowing_molten_queens_slime": "Flödande nedsmält drottningsslem",
   "item.modernfoundry.molten_queens_slime_bucket": "Hink med nedsmält drottningsslem",
-  
+
   "block.modernfoundry.molten_soulsteel_fluid": "Nedsmält själstål",
   "fluid.modernfoundry.molten_soulsteel": "Nedsmält själstål",
   "fluid.modernfoundry.flowing_molten_soulsteel": "Flödande nedsmält själstål",
   "item.modernfoundry.molten_soulsteel_bucket": "Hink med nedsmält själstål",
-  
+
   "block.modernfoundry.molten_netherite_fluid": "Nedsmält netherit",
   "fluid.modernfoundry.molten_netherite": "Nedsmält netherit",
   "fluid.modernfoundry.flowing_molten_netherite": "Flödande nedsmält netherit",
   "item.modernfoundry.molten_netherite_bucket": "Hink med nedsmält netherit",
-  
+
   "block.modernfoundry.molten_knightslime_fluid": "Nedsmält riddarslem",
   "fluid.modernfoundry.molten_knightslime": "Nedsmält riddarslem",
   "fluid.modernfoundry.flowing_molten_knightslime": "Flödande nedsmält riddarslem",
   "item.modernfoundry.molten_knightslime_bucket": "Hink med nedsmält riddarslem",
-  
+
   "_comment": "Compat Ores",
-  
-  "block.modernfoundry.molten_tin_fluid": "Nedsmält tenn",
-  "fluid.modernfoundry.molten_tin": "Nedsmält tenn",
-  "fluid.modernfoundry.flowing_molten_tin": "Flödande nedsmält tenn",
-  "item.modernfoundry.molten_tin_bucket": "Hink med nedsmält tenn",
-  
-  "block.modernfoundry.molten_aluminum_fluid": "Nedsmält aluminium",
-  "fluid.modernfoundry.molten_aluminum": "Nedsmält aluminium",
-  "fluid.modernfoundry.flowing_molten_aluminum": "Flödande nedsmält aluminium",
-  "item.modernfoundry.molten_aluminum_bucket": "Hink med nedsmält aluminium",
-  
-  "block.modernfoundry.molten_lead_fluid": "Nedsmält bly",
-  "fluid.modernfoundry.molten_lead": "Nedsmält bly",
-  "fluid.modernfoundry.flowing_molten_lead": "Flödande nedsmält bly",
-  "item.modernfoundry.molten_lead_bucket": "Hink med nedsmält bly",
-  
-  "block.modernfoundry.molten_silver_fluid": "Nedsmält silver",
-  "fluid.modernfoundry.molten_silver": "Nedsmält silver",
-  "fluid.modernfoundry.flowing_molten_silver": "Flödande nedsmält silver",
-  "item.modernfoundry.molten_silver_bucket": "Hink med nedsmält silver",
-  
-  "block.modernfoundry.molten_nickel_fluid": "Nedsmält nickel",
-  "fluid.modernfoundry.molten_nickel": "Nedsmält nickel",
-  "fluid.modernfoundry.flowing_molten_nickel": "Flödande nedsmält nickel",
-  "item.modernfoundry.molten_nickel_bucket": "Hink med nedsmält nickel",
-  
-  "block.modernfoundry.molten_zinc_fluid": "Nedsmält zink",
-  "fluid.modernfoundry.molten_zinc": "Nedsmält zink",
-  "fluid.modernfoundry.flowing_molten_zinc": "Flödande nedsmält zink",
-  "item.modernfoundry.molten_zinc_bucket": "Hink med nedsmält zink",
-  
-  "block.modernfoundry.molten_platinum_fluid": "Nedsmält platina",
-  "fluid.modernfoundry.molten_platinum": "Nedsmält platina",
-  "fluid.modernfoundry.flowing_molten_platinum": "Flödande nedsmält platina",
-  "item.modernfoundry.molten_platinum_bucket": "Hink med nedsmält platina",
-  
-  "block.modernfoundry.molten_tungsten_fluid": "Nedsmält volfram",
-  "fluid.modernfoundry.molten_tungsten": "Nedsmält volfram",
-  "fluid.modernfoundry.flowing_molten_tungsten": "Flödande nedsmält volfram",
-  "item.modernfoundry.molten_tungsten_bucket": "Hink med nedsmält volfram",
-  
-  "block.modernfoundry.molten_osmium_fluid": "Nedsmält osmium",
-  "fluid.modernfoundry.molten_osmium": "Nedsmält osmium",
-  "fluid.modernfoundry.flowing_molten_osmium": "Flödande nedsmält osmium",
-  "item.modernfoundry.molten_osmium_bucket": "Hink med nedsmält osmium",
-  
-  "block.modernfoundry.molten_uranium_fluid": "Nedsmält uran",
-  "fluid.modernfoundry.molten_uranium": "Nedsmält uran",
-  "fluid.modernfoundry.flowing_molten_uranium": "Flödande nedsmält uran",
-  "item.modernfoundry.molten_uranium_bucket": "Hink med nedsmält uran",
-  
+
+
+
+
+
+
+
+
+
+
+
   "_comment": "Compat Alloys",
-  
-  "block.modernfoundry.molten_bronze_fluid": "Nedsmält brons",
-  "fluid.modernfoundry.molten_bronze": "Nedsmält brons",
-  "fluid.modernfoundry.flowing_molten_bronze": "Flödande nedsmält brons",
-  "item.modernfoundry.molten_bronze_bucket": "Hink med nedsmält brons",
-  
-  "block.modernfoundry.molten_brass_fluid": "Nedsmält mässing",
-  "fluid.modernfoundry.molten_brass": "Nedsmält mässing",
-  "fluid.modernfoundry.flowing_molten_brass": "Flödande nedsmält mässing",
-  "item.modernfoundry.molten_brass_bucket": "Hink med nedsmält mässing",
-  
-  "block.modernfoundry.molten_electrum_fluid": "Nedsmält elektrum",
-  "fluid.modernfoundry.molten_electrum": "Nedsmält elektrum",
-  "fluid.modernfoundry.flowing_molten_electrum": "Flödande nedsmält elektrum",
-  "item.modernfoundry.molten_electrum_bucket": "Hink med nedsmält elektrum",
-  
-  "block.modernfoundry.molten_invar_fluid": "Nedsmält invar",
-  "fluid.modernfoundry.molten_invar": "Nedsmält invar",
-  "fluid.modernfoundry.flowing_molten_invar": "Flödande nedsmält invar",
-  "item.modernfoundry.molten_invar_bucket": "Hink med nedsmält invar",
-  
-  "block.modernfoundry.molten_constantan_fluid": "Nedsmält konstantan",
-  "fluid.modernfoundry.molten_constantan": "Nedsmält konstantan",
-  "fluid.modernfoundry.flowing_molten_constantan": "Flödande nedsmält konstantan",
-  "item.modernfoundry.molten_constantan_bucket": "Hink med nedsmält konstantan",
-  
-  "block.modernfoundry.molten_pewter_fluid": "Nedsmält hårdtenn",
-  "fluid.modernfoundry.molten_pewter": "Nedsmält hårdtenn",
-  "fluid.modernfoundry.flowing_molten_pewter": "Flödande nedsmält hårdtenn",
-  "item.modernfoundry.molten_pewter_bucket": "Hink med nedsmält hårdtenn",
-  
+
+
+
+
+
+
+
   "block.modernfoundry.molten_steel_fluid": "Nedsmält stål",
   "fluid.modernfoundry.molten_steel": "Nedsmält stål",
   "fluid.modernfoundry.flowing_molten_steel": "Flödande nedsmält stål",
   "item.modernfoundry.molten_steel_bucket": "Hink med nedsmält stål",
-  
+
   "_comment": "Thermal Alloys",
-  
-  "block.modernfoundry.molten_enderium_fluid": "Nedsmält enderium",
-  "fluid.modernfoundry.molten_enderium": "Nedsmält enderium",
-  "fluid.modernfoundry.flowing_molten_enderium": "Flödande nedsmält enderium",
-  "item.modernfoundry.molten_enderium_bucket": "Hink med nedsmält enderium",
-  
-  "block.modernfoundry.molten_lumium_fluid": "Nedsmält lumium",
-  "fluid.modernfoundry.molten_lumium": "Nedsmält lumium",
-  "fluid.modernfoundry.flowing_molten_lumium": "Flödande nedsmält lumium",
-  "item.modernfoundry.molten_lumium_bucket": "Hink med nedsmält lumium",
-  
-  "block.modernfoundry.molten_signalum_fluid": "Nedsmält signalum",
-  "fluid.modernfoundry.molten_signalum": "Nedsmält signalum",
-  "fluid.modernfoundry.flowing_molten_signalum": "Flödande nedsmält signalum",
-  "item.modernfoundry.molten_signalum_bucket": "Hink med nedsmält signalum",
-  
+
+
+
+
   "_comment": "Mekanism Alloys",
-  
-  "block.modernfoundry.molten_refined_glowstone_fluid": "Nedsmält raffinerad glödsten",
-  "fluid.modernfoundry.molten_refined_glowstone": "Nedsmält raffinerad glödsten",
-  "fluid.modernfoundry.flowing_molten_refined_glowstone": "Flödande nedsmält raffinerad glödsten",
-  "item.modernfoundry.molten_refined_glowstone_bucket": "Hink med nedsmält raffinerad glödsten",
-  
-  "block.modernfoundry.molten_refined_obsidian_fluid": "Nedsmält raffinerad obsidian",
-  "fluid.modernfoundry.molten_refined_obsidian": "Nedsmält raffinerad obsidian",
-  "fluid.modernfoundry.flowing_molten_refined_obsidian": "Flödande nedsmält raffinerad obsidian",
-  "item.modernfoundry.molten_refined_obsidian_bucket": "Hink med nedsmält raffinerad obsidian",
-  
-  
+
+
+
+
   "_comment": "Modern Foundry Gadgets",
-  
+
   "block.modernfoundry.punji": "Punjipinnar",
   "block.modernfoundry.punji.tooltip": "Vassa! Kan även fästas på väggar.",
-  
+
   "item.modernfoundry.clear_item_frame": "Genomskinlig föremålsram",
   "item.modernfoundry.gold_item_frame": "Föremålsram av guld",
   "item.modernfoundry.reversed_gold_item_frame": "Inverterad föremålsram av guld",
   "item.modernfoundry.diamond_item_frame": "Föremålsram av diamant",
   "item.modernfoundry.manyullyn_item_frame": "Föremålsram av manyullyn",
   "item.modernfoundry.netherite_item_frame": "Föremålsram av netherit",
-  
+
   "item.modernfoundry.glow_ball": "Glödboll",
   "item.modernfoundry.glow_ball.tooltip": "Inte lämplig att förtäras.",
   "item.modernfoundry.efln_ball": "EFLN",
   "item.modernfoundry.efln_ball.tooltip": "Exploderar! Kan används för att bryta block",
-  
+
   "item.modernfoundry.quartz_shuriken": "Kaststjärna av kvarts",
   "item.modernfoundry.quartz_shuriken.tooltip": "Ett kastbart vapen med högre skada",
   "item.modernfoundry.flint_shuriken": "Kaststjärna av flinta",
   "item.modernfoundry.flint_shuriken.tooltip": "Ett kastbart vapen med stark knuff",
-  
+
   "block.modernfoundry.earth_cake": "Jordslemstårta",
   "block.modernfoundry.sky_cake": "Himmelslemstårta",
   "block.modernfoundry.ichor_cake": "Ichortårta",
   "block.modernfoundry.ender_cake": "Enderslemstårta",
   "block.modernfoundry.blood_cake": "Blodstårta",
   "block.modernfoundry.magma_cake": "Magmatårta",
-  
+
   "item.modernfoundry.piggy_backpack": "Bärsele",
   "item.modernfoundry.piggy_backpack.tooltip": "Använd på en varelse för att plocka upp den",
   "effect.modernfoundry.carry": "Bärsele",
-  
+
   "block.modernfoundry.blaze_head": "Brännarhuvud",
   "block.modernfoundry.enderman_head": "Endermanshuvud",
   "block.modernfoundry.stray_head": "Strövarskalle",
@@ -732,145 +644,145 @@
   "block.modernfoundry.cave_spider_head": "Grottspindelhuvud",
   "block.modernfoundry.piglin_brute_head": "Piglinbarbarshuvud",
   "block.modernfoundry.zombified_piglin_head": "Zombifierad piglin-huvud",
-  
-  
+
+
   "_comment": "Modern Foundry Tables",
-  
+
   "block.modernfoundry.crafting_station": "Tillverkningsstation",
-  
+
   "block.modernfoundry.tinker_station": "Modern Foundry",
   "block.modernfoundry.tinkers_anvil": "Modern Foundry",
   "block.modernfoundry.scorched_anvil": "Modern Foundry",
-  
+
   "block.modernfoundry.part_builder": "Delbyggare",
-  
+
   "block.modernfoundry.part_chest": "Delkista",
   "block.modernfoundry.part_chest.tooltip": "Håller upp till 256 olika verktygsdelar",
-  
+
   "block.modernfoundry.tinkers_chest": "Modern Foundry",
   "block.modernfoundry.tinkers_chest.tooltip": "Håller upp till 64 föremålsgrupper med 16 föremål",
-  
+
   "block.modernfoundry.cast_chest": "Avgjutningskista",
   "block.modernfoundry.cast_chest.tooltip": "Håller alla relevanta avgjutningar",
-  
+
   "item.modernfoundry.pattern": "Mönster",
-  
+
   "_comment": "Tinkers Tools",
 
   "item.modernfoundry.tool.format": "%2$s av %1$s",
   "item.modernfoundry.tool.material_separator": "-",
-  
+
   "item.modernfoundry.pickaxe": "Hacka",
   "item.modernfoundry.sledge_hammer": "Slägga",
   "item.modernfoundry.vein_hammer": "Åderhammare",
-  
+
   "item.modernfoundry.mattock": "Jordhacka",
   "item.modernfoundry.pickadze": "Spadhacka",
   "item.modernfoundry.excavator": "Utgrävare",
-  
+
   "item.modernfoundry.hand_axe": "Handyxa",
   "item.modernfoundry.broad_axe": "Bila",
-  
+
   "item.modernfoundry.kama": "Kama",
   "item.modernfoundry.scythe": "Lie",
-  
+
   "item.modernfoundry.dagger": "Dolk",
   "item.modernfoundry.sword": "Svärd",
   "item.modernfoundry.cleaver": "Bredsvärd",
-  
+
   "item.modernfoundry.flint_and_brick": "Tegeltändstål",
-  
+
   "item.modernfoundry.travelers_helmet": "Resenärsglasögon",
   "item.modernfoundry.travelers_chestplate": "Resenärsväst",
   "item.modernfoundry.travelers_leggings": "Resenärsbyxor",
   "item.modernfoundry.travelers_boots": "Resenärsstövlar",
-  
+
   "item.modernfoundry.plate_helmet": "Plåthjälm",
   "item.modernfoundry.plate_chestplate": "Plåtharnesk",
   "item.modernfoundry.plate_leggings": "Plåtbyxor",
   "item.modernfoundry.plate_boots": "Plåtstövlar",
-  
+
   "item.modernfoundry.slime_helmet": "Slemskalle",
   "item.modernfoundry.slime_leggings": "Slemskal",
   "item.modernfoundry.slime_boots": "Slemstövlar",
   "item.modernfoundry.slime_wings": "Slemelytra",
 
-  
+
   "_comment": "Modern Foundry Tool Parts",
-  
+
   "item.modernfoundry.repair_kit": "Reparationssats",
-  
+
   "item.modernfoundry.pick_head": "Hackhuvud",
   "item.modernfoundry.hammer_head": "Hammarhuvud",
-  
+
   "item.modernfoundry.small_axe_head": "Litet yxhuvud",
   "item.modernfoundry.broad_axe_head": "Bredyxhuvud",
-  
+
   "item.modernfoundry.small_blade": "Liten klinga",
   "item.modernfoundry.broad_blade": "Bred klinga",
-  
+
   "item.modernfoundry.tool_handle": "Verktygshandtag",
   "item.modernfoundry.tough_handle": "Robust handtag",
   "item.modernfoundry.tool_binding": "Verktygsbindning",
   "item.modernfoundry.large_plate": "Stor plåt",
-  
-  
+
+
   "_conment": "Tool Descriptions",
-  
+
   "item.modernfoundry.pickaxe.description": "Hackan är ett ensidigt grävverktyg. Den är effektiv på sten och malm.\nDen bryter block, hajar du?",
   "item.modernfoundry.sledge_hammer.description": "Släggan är ett mångsidigt grävverktyg. Den skördar block i ett brett område.\nDen är även effektiv mot odöda.",
   "item.modernfoundry.vein_hammer.description": "Åderhammaren är ett mångsidigt grävverktyg. Den skördar många block av samma typ som ligger intill varandra, vilket gör den perfekt för malmer.",
-  
+
   "item.modernfoundry.mattock.description": "Jordhackan är ett mångsidigt jordbruksverktyg. Den är effektiv på stammar, jord och plantor.\nGräv bara inte din egen grav!",
   "item.modernfoundry.pickadze.description": "Spadhackan är ett mångsidigt grävverktyg. Den är effektiv på sten, jord, sand och grus, men är inte vass nog på starkare stenblock som de flesta malmblocken.",
   "item.modernfoundry.excavator.description": "Utgrävaren är ett mångsidigt grävverktyg. Den gräver upp större områden av jord och snö i ett brett område.\nTerraformering!",
-  
+
   "item.modernfoundry.hand_axe.description": "Handyxan hugger trä och tar hand om löv. Den fungerar också som ett effektivt vapen.\nHugg, hugg!",
   "item.modernfoundry.broad_axe.description": "Bilan hugger ned små träd i ett enda slag och tar hand om stora träd. Den fungerar också som ett kraftfullt vapen.\nSe upp för fallande träd!",
-  
+
   "item.modernfoundry.kama.description": "Kaman är ett ensidigt skördeverktyg som klipper ned plantor och klipper djur.\nHögerklick: Skörda och plantera grödor",
   "item.modernfoundry.scythe.description": "Lien är ett mångsidigt skördeverktyg som slår ned plantor inom ett bredd område.\nHögerklick: Skördar och planterar grödor",
-  
+
   "item.modernfoundry.dagger.description": "Dolken är ett fjäderlätt vapen som att kapabel till att utdela snabba slag från en valfri hand.",
   "item.modernfoundry.sword.description": "Svärdet är ett universalvapen. Svepande attacker håller fiendehorder på avstånd.\nDen är även bra mot spindelnät!",
   "item.modernfoundry.cleaver.description": "Bredsvärdet är ett vapen för en smältverksmästare. Attackerar med stor räckvidd som kan klyva de tuffaste fienderna.",
-  
-  
+
+
   "_comment": "Smeltery shared",
-  
+
   "block.modernfoundry.tank.drained": "Tömde %s mb %s",
   "block.modernfoundry.tank.filled": "Fyllde %s mb %s",
-  
+
   "block.modernfoundry.channel.side.in": "Ändrade sidan till att flöda inåt",
   "block.modernfoundry.channel.side.out": "Ändrade sidan till att flöda utåt",
   "block.modernfoundry.channel.side.none": "Flöde åt sidan tillåts inte",
   "block.modernfoundry.channel.down.out": "Nedåtriktat flöde tillåts",
   "block.modernfoundry.channel.down.none": "Nedåtriktat flöde tillåts inte",
-  
+
   "death.attack.modernfoundry.smeltery_heat": "%1$s försökte framställa nedsmält spelare",
   "death.attack.modernfoundry.smeltery_heat.player": "%1$s försökte framställa nedsmält spelare under en strid med %2$s",
   "death.attack.modernfoundry.smeltery_magic": "%1$s blev ett med smältverket",
   "death.attack.modernfoundry.smeltery_magic.player": "%1$s blev ett med smältverket under en strid med %2$s",
   "death.attack.modernfoundry.self_destruct": "%1$s sprängde sig själv",
   "death.attack.modernfoundry.self_destruct.player": "%1$s sprängde sig själv under en strid med %2$s",
-  
+
   "gui.modernfoundry.melting.no_recipe": "Föremålet kan inte smältas.",
   "gui.modernfoundry.melting.no_heat": "Inte tillräckligt varmt för att smälta detta föremål.",
   "gui.modernfoundry.melting.no_space": "Inte tillräckligt mycket utrymme för vätskan.",
-  
+
   "gui.modernfoundry.melting.fuel.no_tank": "Ingen tank i strukturen",
   "gui.modernfoundry.melting.fuel.empty": "Inget bränsle hittades",
   "gui.modernfoundry.melting.fuel.solid": "Solitt bränsle",
   "gui.modernfoundry.melting.fuel.temperature": "Temperatur: %s °C",
   "gui.modernfoundry.melting.fuel.invalid": "Ogiltigt bränsle för nedsmältning!",
-  
+
   "gui.modernfoundry.duct": "Kanal",
-  
+
   "multiblock.modernfoundry.generic.no_attempt": "Strukturidentifieringen har ännu inte körts, detta är vanligtvis en bugg i modden",
   "multiblock.modernfoundry.generic.not_loaded": "Strukturen är utanför det inlästa området, detta är vanligtvis en bugg i modden",
   "multiblock.modernfoundry.generic.too_high": "Strukturen kräver block ovanför överkanten på världen",
   "multiblock.modernfoundry.generic.too_large": "Strukturen inuti är för stor: För närvarande %s×%s, maximalt %s×%s, ",
-  
+
   "multiblock.modernfoundry.generic.invalid_inner_block": "Ogiltigt block inuti strukturen",
   "multiblock.modernfoundry.generic.invalid_wall_block": "Ogiltigt block i väggarna",
   "multiblock.modernfoundry.generic.invalid_floor_block": "Ogiltigt block i golvet",
@@ -878,53 +790,53 @@
   "multiblock.modernfoundry.generic.invalid_wall_frame": "Ogiltigt block i väggens ram",
   "multiblock.modernfoundry.generic.invalid_floor_frame": "Ogiltigt block i golvets kanter",
   "multiblock.modernfoundry.generic.invalid_ceiling_frame": "Ogiltigt block i takets kanter",
-  
+
   "multiblock.modernfoundry.tiny.no_fuel_tank": "Måste placeras ovanför en bränsletank eller en uppvärmningsanordning för att fungera",
-  
-  
+
+
   "_comment": "Modern Foundry Smeltery",
-  
+
   "block.modernfoundry.grout": "Grout",
   "block.modernfoundry.grout.tooltip": "Jag är Grout!",
-  
+
   "block.modernfoundry.seared_stone": "Bränd sten",
   "block.modernfoundry.seared_stone.tooltip": "Smältverksdel. Kan användas som dekoration.",
   "block.modernfoundry.seared_stone_slab": "Bränd stenplatta",
   "block.modernfoundry.seared_stone_stairs": "Bränd stentrappa",
-  
+
   "block.modernfoundry.seared_cobble": "Bränd kullersten",
   "block.modernfoundry.seared_cobble.tooltip": "Smältverksdel. Kan användas som dekoration.",
   "block.modernfoundry.seared_cobble_slab": "Bränd kullerstensplatta",
   "block.modernfoundry.seared_cobble_stairs": "Bränd kullerstenstrappa",
   "block.modernfoundry.seared_cobble_wall": "Bränd kullerstensmur",
-  
+
   "item.modernfoundry.seared_brick": "Bränd tegelsten",
   "block.modernfoundry.seared_bricks": "Bränd mursten",
   "block.modernfoundry.seared_bricks.tooltip": "Smältverksdel. Kan användas som dekoration.",
   "block.modernfoundry.seared_bricks_slab": "Bränd murstensplatta",
   "block.modernfoundry.seared_bricks_stairs": "Bränd murstenstrappa",
   "block.modernfoundry.seared_bricks_wall": "Bränd murstensmur",
-  
+
   "block.modernfoundry.seared_paver": "Bränd gatsten",
   "block.modernfoundry.seared_paver.tooltip": "Smältverksdel. Kan användas som dekoration.",
   "block.modernfoundry.seared_paver_slab": "Bränd gatstensplatta",
   "block.modernfoundry.seared_paver_stairs": "Bränd gatstenstrappa",
-  
+
   "block.modernfoundry.seared_cracked_bricks": "Sprucket bränt tegel",
   "block.modernfoundry.seared_cracked_bricks.tooltip": "Smältverksdel. Kan användas som dekoration.",
   "block.modernfoundry.seared_fancy_bricks": "Snyggt bränt tegel",
   "block.modernfoundry.seared_fancy_bricks.tooltip": "Smältverksdel. Kan användas som dekoration.",
   "block.modernfoundry.seared_triangle_bricks": "Bränt tegel med triangelmönster",
   "block.modernfoundry.seared_triangle_bricks.tooltip": "Smältverksdel. Kan användas som dekoration.",
-  
+
   "block.modernfoundry.seared_glass": "Bränt glas",
   "block.modernfoundry.seared_glass.tooltip": "Smältverksdel. Kan användas som dekoration.\nKan inte lagra vätskor.",
   "block.modernfoundry.seared_glass_pane": "Bränd glasruta",
   "block.modernfoundry.seared_glass_pane.tooltip": "Kan inte användas i en smältare.",
-  
+
   "block.modernfoundry.seared_ladder": "Bränd stege",
   "block.modernfoundry.seared_ladder.tooltip": "Smältverksblock som man kan klättra på. Kan användas som dekoration.",
-  
+
   "block.modernfoundry.seared_fuel_tank": "Bränd bränsletank",
   "block.modernfoundry.seared_fuel_tank.tooltip": "Smältverkets hjärta.\nBehåller innehållet när den bryts.",
   "block.modernfoundry.seared_fuel_gauge": "Bränd bränslemätare",
@@ -935,73 +847,73 @@
   "block.modernfoundry.seared_ingot_gauge.tooltip": "Idealt för metaller, kan hålla 48 tackor med vätska.\nBehåller innehållet när den bryts.",
   "block.modernfoundry.seared_lantern": "Bränd lykta",
   "block.modernfoundry.seared_lantern.tooltip": "Idealt för dekorering, kan hålla 100mb med vätska.\nBehåller innehållet när den bryts.",
-  
+
   "block.modernfoundry.seared_faucet": "Bränd kran",
   "block.modernfoundry.seared_faucet.tooltip": "Tar vätska från smältverk och tankar",
   "block.modernfoundry.seared_channel": "Bränd kanal",
   "block.modernfoundry.seared_channel.tooltip": "Distribuerar vätskor som kommer från en kran ovanför.",
-  
+
   "block.modernfoundry.seared_basin": "Bränt avgjutningskar",
   "block.modernfoundry.seared_basin.tooltip": "Avgjuter föremål med nedsmälta metaller från ett smältverk",
   "block.modernfoundry.seared_table": "Bränd avgjutningsbänk",
   "block.modernfoundry.seared_table.tooltip": "Avgjuter föremål med nedsmälta metaller från ett smältverk",
-  
+
   "block.modernfoundry.seared_melter": "Bränd smältare",
   "block.modernfoundry.seared_melter.tooltip": "Det första smältverket.\nPlaceras ovanför en tank eller uppvärmningsanordning för att få bränsle.",
   "gui.modernfoundry.melter": "Nedsmältare",
   "gui.modernfoundry.melting.capacity": "Kapacitet:",
   "gui.modernfoundry.melting.available": "Ledigt:",
   "gui.modernfoundry.melting.used": "Används:",
-  
+
   "block.modernfoundry.seared_heater": "Bränd uppvärmningsanordning",
   "block.modernfoundry.seared_heater.tooltip": "Solid bränslekälla för smältaren.",
   "gui.modernfoundry.heater": "Uppvärmningsanordning",
-  
+
   "block.modernfoundry.smeltery_controller": "Smältverkskontroll",
   "block.modernfoundry.smeltery_controller.tooltip": "Smältverkets hjärna.",
   "gui.modernfoundry.smeltery": "Smältverk",
-  
+
   "block.modernfoundry.seared_drain": "Bränd brunn",
   "block.modernfoundry.seared_drain.tooltip": "Matar in och ut vätska från smältverk",
   "block.modernfoundry.seared_duct": "Bränd kanal",
   "block.modernfoundry.seared_duct.tooltip": "Filtrerad in- och utmatning av vätska för smältverk med kopparburkar eller hinkar",
   "block.modernfoundry.seared_chute": "Bränd ränna",
   "block.modernfoundry.seared_chute.tooltip": "Matar in och ut föremål ur smältverk",
-  
-  
+
+
   "_comment": "Modern Foundry Foundry",
-  
+
   "block.modernfoundry.nether_grout": "Nethergrout",
   "block.modernfoundry.nether_grout.tooltip": "Vi är Grout!",
-  
+
   "block.modernfoundry.scorched_stone": "Eldad sten",
   "block.modernfoundry.scorched_stone.tooltip": "Del av gjuteriet. Kan användas som dekoration.",
   "block.modernfoundry.polished_scorched_stone": "Polerad eldad sten",
   "block.modernfoundry.polished_scorched_stone.tooltip": "Del av gjuteriet. Kan användas som dekoration.",
-  
+
   "item.modernfoundry.scorched_brick": "Eldad tegelsten",
   "block.modernfoundry.scorched_bricks": "Eldat tegel",
   "block.modernfoundry.scorched_bricks.tooltip": "Del av gjuteriet. Kan användas som dekoration.",
   "block.modernfoundry.scorched_bricks_slab": "Eldad tegelplatta",
   "block.modernfoundry.scorched_bricks_stairs": "Eldad tegeltrappa",
   "block.modernfoundry.scorched_bricks_fence": "Eldat tegelstaket",
-  
+
   "block.modernfoundry.scorched_road": "Eldad väg",
   "block.modernfoundry.scorched_road.tooltip": "Del av gjuteriet. Kan användas som dekoration.",
   "block.modernfoundry.scorched_road_slab": "Eldad vägplatta",
   "block.modernfoundry.scorched_road_stairs": "Eldad vägtrappa",
-  
+
   "block.modernfoundry.chiseled_scorched_bricks": "Mejslat eldat tegel",
   "block.modernfoundry.chiseled_scorched_bricks.tooltip": "Del av gjuteriet. Kan användas som dekoration.",
-  
+
   "block.modernfoundry.scorched_glass": "Eldat glas",
   "block.modernfoundry.scorched_glass.tooltip": "Del av gjuteriet. Kan användas som dekoration.\nKan inte lagra vätskor.",
   "block.modernfoundry.scorched_glass_pane": "Eldad glasruta",
   "block.modernfoundry.scorched_glass_pane.tooltip": "Kan inte användas i ett gjuteri.",
-  
+
   "block.modernfoundry.scorched_ladder": "Eldad stege",
   "block.modernfoundry.scorched_ladder.tooltip": "Gjuteriblock som man kan klättra på. Kan användas som dekoration.",
-  
+
   "block.modernfoundry.scorched_fuel_tank": "Eldad bränsletank",
   "block.modernfoundry.scorched_fuel_tank.tooltip": "Gjuteriets hjärta.\nBehåller innehållet när den bryts.",
   "block.modernfoundry.scorched_fuel_gauge": "Eldad bränslemätare",
@@ -1012,33 +924,33 @@
   "block.modernfoundry.scorched_ingot_gauge.tooltip": "Ideal för metaller, kan hålla 3 nedsmälta block.\nBehåller innehållet när den bryts.",
   "block.modernfoundry.scorched_lantern": "Eldad lykta",
   "block.modernfoundry.scorched_lantern.tooltip": "Ideal för dekorering och kan hålla 100mb vätska.\nBehåller innehållet när den bryts.",
-  
+
   "block.modernfoundry.scorched_faucet": "Eldad kran",
   "block.modernfoundry.scorched_faucet.tooltip": "Tömmer vätskor från gjuterier och tankar",
   "block.modernfoundry.scorched_basin": "Eldat avgjutningskar",
   "block.modernfoundry.scorched_basin.tooltip": "Avgjuter föremål med nedsmälta metaller från ett gjuteri, som kräver en avgjutning eller guldplattform för att avgjuta",
   "block.modernfoundry.scorched_table": "Eldad avgjutningsbänk",
   "block.modernfoundry.scorched_table.tooltip": "Avgjuter föremål med nedsmälta metaller från ett gjuteri, som kräver en avgjutning eller guldtackor för att avgjuta",
-  
+
   "block.modernfoundry.scorched_channel": "Eldad kanal",
   "block.modernfoundry.scorched_channel.tooltip": "Distribuerar vätskor som hälls från en kran ovanför.",
-  
+
   "block.modernfoundry.scorched_alloyer": "Eldad legering",
   "block.modernfoundry.scorched_alloyer.tooltip": "Enkel legeringsmaskin.\nPlaceras ovanför en tank eller uppvärmningsanordning för att få bränsle.",
   "gui.modernfoundry.alloyer": "Legering",
-  
+
   "block.modernfoundry.foundry_controller": "Gjuterikontroll",
   "block.modernfoundry.foundry_controller.tooltip": "Gjuteriets hjärna.",
   "gui.modernfoundry.foundry": "Gjutning",
-  
+
   "block.modernfoundry.scorched_drain": "Eldad brunn",
   "block.modernfoundry.scorched_drain.tooltip": "Matar in och ut vätska ur gjuteriet",
   "block.modernfoundry.scorched_duct": "Eldad kanal",
   "block.modernfoundry.scorched_duct.tooltip": "Filtrerad in- och utmatning av vätska för gjuterier med kopparburkar eller hinkar",
   "block.modernfoundry.scorched_chute": "Eldad ränna",
   "block.modernfoundry.scorched_chute.tooltip": "Matar in och ut föremål ur gjuteriet",
-  
-  
+
+
   "gui.modernfoundry.fluid.kilobucket": "%s kb",
   "gui.modernfoundry.fluid.bucket": "%s b",
   "gui.modernfoundry.fluid.millibucket": "%s mb",
@@ -1051,12 +963,12 @@
   "gui.modernfoundry.fluid.pane": "%s rutor",
   "gui.modernfoundry.fluid.slimeball": "%s slembollar",
   "gui.modernfoundry.fluid.brick": "%s tegelstenar",
-  
+
   "gui.modernfoundry.fluid.hold_shift": "Håll ned §e§oShift§r§7 för hinkmängd",
-  
-  
+
+
   "_comment": "Modern Foundry World",
-  
+
   "entity.modernfoundry.earth_slime": "Slemkub",
   "entity.modernfoundry.sky_slime": "Himmelslem",
   "item.modernfoundry.sky_slime_spawn_egg": "Skapelseägg för himmelslemkub",
@@ -1064,7 +976,7 @@
   "item.modernfoundry.ender_slime_spawn_egg": "Skapelseägg för enderslemkub",
   "entity.modernfoundry.terracube": "Terrakub",
   "item.modernfoundry.terracube_spawn_egg": "Skapelseägg för terrakub",
-  
+
   "block.modernfoundry.earth_slime_dirt": "Jordslemsjord",
   "block.modernfoundry.earth_slime_dirt.tooltip": "Slemmig, men låter dig hoppa högre",
   "block.modernfoundry.sky_slime_dirt": "Himmelslemsjord",
@@ -1073,7 +985,7 @@
   "block.modernfoundry.ichor_slime_dirt.tooltip": "Slemmig, men låter dig hoppa högre",
   "block.modernfoundry.ender_slime_dirt": "Enderslemsjord",
   "block.modernfoundry.ender_slime_dirt.tooltip": "Slemmig, men låter dig hoppa högre",
-  
+
   "block.modernfoundry.earth_vanilla_slime_grass": "Jordslemsgräs",
   "block.modernfoundry.earth_vanilla_slime_grass.tooltip": "Låter dig hoppa högre och skapar slemkuber i övervärlden",
   "block.modernfoundry.earth_earth_slime_grass": "Jordslemsgräs",
@@ -1084,7 +996,7 @@
   "block.modernfoundry.earth_ichor_slime_grass.tooltip": "Låter dig hoppa högre och skapar slemkuber i övervärlden",
   "block.modernfoundry.earth_ender_slime_grass": "Jordslemsgräs",
   "block.modernfoundry.earth_ender_slime_grass.tooltip": "Låter dig hoppa högre och skapar slemkuber i övervärlden",
-  
+
   "block.modernfoundry.sky_vanilla_slime_grass": "Himmelslemsgräs",
   "block.modernfoundry.sky_vanilla_slime_grass.tooltip": "Låter dig hoppa högre och skapar himmelslemkuber i övervärlden",
   "block.modernfoundry.sky_earth_slime_grass": "Himmelslemsgräs",
@@ -1095,7 +1007,7 @@
   "block.modernfoundry.sky_ichor_slime_grass.tooltip": "Låter dig hoppa högre och skapar himmelslemkuber i övervärlden",
   "block.modernfoundry.sky_ender_slime_grass": "Himmelslemsgräs",
   "block.modernfoundry.sky_ender_slime_grass.tooltip": "Låter dig hoppa högre och skapar himmelslemkuber i övervärlden",
-  
+
   "block.modernfoundry.blood_vanilla_slime_grass": "Blodig nycel",
   "block.modernfoundry.blood_vanilla_slime_grass.tooltip": "Låter dig hoppa högre och producerar blodsvampar när benmjöl används på den",
   "block.modernfoundry.blood_earth_slime_grass": "Blodig nycel",
@@ -1106,7 +1018,7 @@
   "block.modernfoundry.blood_ichor_slime_grass.tooltip": "Låter dig hoppa högre och producerar blodsvampar när benmjöl används på den",
   "block.modernfoundry.blood_ender_slime_grass": "Blodig nycel",
   "block.modernfoundry.blood_ender_slime_grass.tooltip": "Låter dig hoppa högre och producerar blodsvampar när benmjöl används på den",
-  
+
   "block.modernfoundry.ichor_vanilla_slime_grass": "Ichornycel",
   "block.modernfoundry.ichor_vanilla_slime_grass.tooltip": "Så mjukt! Låter dig hoppa högre",
   "block.modernfoundry.ichor_earth_slime_grass": "Ichornycel",
@@ -1117,7 +1029,7 @@
   "block.modernfoundry.ichor_ichor_slime_grass.tooltip": "Så mjukt! Låter dig hoppa högre",
   "block.modernfoundry.ichor_ender_slime_grass": "Ichornycel",
   "block.modernfoundry.ichor_ender_slime_grass.tooltip": "Så mjukt! Låter dig hoppa högre",
-  
+
   "block.modernfoundry.ender_vanilla_slime_grass": "Enderslemsgräs",
   "block.modernfoundry.ender_vanilla_slime_grass.tooltip": "Låter dig hoppa högre och skapar enderslemkuber i end",
   "block.modernfoundry.ender_earth_slime_grass": "Enderslemsgräs",
@@ -1128,7 +1040,7 @@
   "block.modernfoundry.ender_ichor_slime_grass.tooltip": "Låter dig hoppa högre och skapar enderslemkuber i end",
   "block.modernfoundry.ender_ender_slime_grass": "Enderslemsgräs",
   "block.modernfoundry.ender_ender_slime_grass.tooltip": "Låter dig hoppa högre och skapar enderslemkuber i end",
-  
+
   "item.modernfoundry.earth_slime_grass_seeds": "Slemmiga frön",
   "item.modernfoundry.earth_slime_grass_seeds.tooltip": "Planteras på jord eller slemmig jord för att skapa slemmigt gräs",
   "item.modernfoundry.sky_slime_grass_seeds": "Slemmiga frön",
@@ -1139,25 +1051,25 @@
   "item.modernfoundry.ichor_slime_grass_seeds.tooltip": "Planteras på jord eller slemmig jord för att skapa slemmig nycel",
   "item.modernfoundry.ender_slime_grass_seeds": "Slemmiga frön",
   "item.modernfoundry.ender_slime_grass_seeds.tooltip": "Planteras på jord eller slemmig jord för att skapa slemmigt gräs, eller på klätterväxter för att få slemmiga klätterväxter",
-  
+
   "block.modernfoundry.earth_slime_leaves": "Slemmiga löv",
   "block.modernfoundry.sky_slime_leaves": "Slemmiga löv",
   "block.modernfoundry.blood_slime_leaves": "Slemmiga vårtor",
   "block.modernfoundry.ichor_slime_leaves": "Slemmiga vårtor",
   "block.modernfoundry.ender_slime_leaves": "Slemmiga löv",
-  
+
   "block.modernfoundry.earth_slime_tall_grass": "Högt slemmigt gräs",
   "block.modernfoundry.sky_slime_tall_grass": "Högt slemmigt gräs",
   "block.modernfoundry.blood_slime_tall_grass": "Högt slemmigt gräs",
   "block.modernfoundry.ichor_slime_tall_grass": "Högt slemmigt gräs",
   "block.modernfoundry.ender_slime_tall_grass": "Högt slemmigt gräs",
-  
+
   "block.modernfoundry.earth_slime_fern": "Slemmig ormbunke",
   "block.modernfoundry.sky_slime_fern": "Slemmig ormbunke",
   "block.modernfoundry.blood_slime_fern": "Slemmiga rötter",
   "block.modernfoundry.ichor_slime_fern": "Slemmiga rötter",
   "block.modernfoundry.ender_slime_fern": "Slemmig ormbunke",
-  
+
   "block.modernfoundry.earth_slime_sapling": "Grönhjärteplanta",
   "block.modernfoundry.earth_slime_sapling.tooltip": "Växer endast på slemmig jord eller gräs",
   "block.modernfoundry.sky_slime_sapling": "Himmelrotsplanta",
@@ -1168,13 +1080,13 @@
   "block.modernfoundry.ichor_slime_sapling.tooltip": "Växer endast på slemmig nycel",
   "block.modernfoundry.ender_slime_sapling": "Enderslemsplanta",
   "block.modernfoundry.ender_slime_sapling.tooltip": "Växer endast på slemmig jord eller gräs",
-  
+
   "block.modernfoundry.ender_slime_vine": "Slemmig klätterväxt",
   "block.modernfoundry.sky_slime_vine": "Slemmig klätterväxt",
-  
-  
+
+
   "_comment": "Wood",
-  
+
   "block.modernfoundry.greenheart_planks": "Grönhjärteplankor",
   "block.modernfoundry.greenheart_planks_slab": "Grönhjärteplatta",
   "block.modernfoundry.greenheart_planks_stairs": "Grönhjärtetrappa",
@@ -1182,7 +1094,7 @@
   "block.modernfoundry.stripped_greenheart_log": "Avbarkad grönhjärtestam",
   "block.modernfoundry.greenheart_wood": "Grönhjärteträ",
   "block.modernfoundry.stripped_greenheart_wood": "Avbarkat grönhjärteträ",
-  
+
   "block.modernfoundry.greenheart_fence": "Grönhjärtestaket",
   "block.modernfoundry.greenheart_fence_gate": "Grönhjärtegrind",
   "block.modernfoundry.greenheart_door": "Grönhjärtedörr",
@@ -1191,7 +1103,7 @@
   "block.modernfoundry.greenheart_button": "Grönhjärteknapp",
   "block.modernfoundry.greenheart_sign": "Grönhjärteskylt",
   "block.modernfoundry.greenheart_wall_sign": "Grönhjärteskylt",
-  
+
   "block.modernfoundry.skyroot_planks": "Himmelrotsplankor",
   "block.modernfoundry.skyroot_planks_slab": "Himmelrotsplatta",
   "block.modernfoundry.skyroot_planks_stairs": "Himmelrotstrappa",
@@ -1199,7 +1111,7 @@
   "block.modernfoundry.stripped_skyroot_log": "Avbarkad himmelrotsstam",
   "block.modernfoundry.skyroot_wood": "Himmelrotsträ",
   "block.modernfoundry.stripped_skyroot_wood": "Avbarkat himmelrotsträ",
-  
+
   "block.modernfoundry.skyroot_fence": "Himmelrotsstaket",
   "block.modernfoundry.skyroot_fence_gate": "Himmelrotsgrind",
   "block.modernfoundry.skyroot_door": "Himmelrotsdörr",
@@ -1208,7 +1120,7 @@
   "block.modernfoundry.skyroot_button": "Himmelrotsknapp",
   "block.modernfoundry.skyroot_sign": "Himmelrotsskylt",
   "block.modernfoundry.skyroot_wall_sign": "Himmelrotsskylt",
-  
+
   "block.modernfoundry.bloodshroom_planks": "Blodsvampsplankor",
   "block.modernfoundry.bloodshroom_planks_slab": "Blodsvampsplatta",
   "block.modernfoundry.bloodshroom_planks_stairs": "Blodsvampstrappa",
@@ -1216,7 +1128,7 @@
   "block.modernfoundry.stripped_bloodshroom_log": "Avbarkad blodsvampsfot",
   "block.modernfoundry.bloodshroom_wood": "Blodsvampshyfer",
   "block.modernfoundry.stripped_bloodshroom_wood": "Avbarkade blodsvampshyfer",
-  
+
   "block.modernfoundry.bloodshroom_fence": "Blodsvampsstaket",
   "block.modernfoundry.bloodshroom_fence_gate": "Blodsvampsgrind",
   "block.modernfoundry.bloodshroom_door": "Blodsvampsdörr",
@@ -1225,10 +1137,10 @@
   "block.modernfoundry.bloodshroom_button": "Blodsvampsknapp",
   "block.modernfoundry.bloodshroom_sign": "Blodsvampsskylt",
   "block.modernfoundry.bloodshroom_wall_sign": "Blodsvampsskylt",
-  
-  
+
+
   "material.modernfoundry.unknown": "Okänd",
-  
+
   "__comment": "Tier 1 Materials",
 
   "material.modernfoundry.wood": "Trä",
@@ -1237,7 +1149,7 @@
   "material.modernfoundry.wood.format": "%s av trä",
   "material.modernfoundry.wood.flavor": "Trä mot trä gör ingen skada",
   "material.modernfoundry.wood.encyclopedia": "Gör reparationer 50 % effektivare per del",
-  
+
   "material.modernfoundry.rock": "Sten",
   "material.modernfoundry.rock.stone":      "Vanlig sten",
   "material.modernfoundry.rock.andesite":   "Andesit",
@@ -1246,25 +1158,25 @@
   "material.modernfoundry.rock.blackstone": "Svartsten",
   "material.modernfoundry.rock.flavor": "Stentufft",
   "material.modernfoundry.rock.encyclopedia.melee_harvest": "Får verktyget att gräva snabbare med hälften av roten ur den förlorade hållbarheten",
-  
+
   "material.modernfoundry.flint": "Flinta",
   "material.modernfoundry.flint.basalt": "Basalt",
   "material.modernfoundry.flint.deepslate":  "Djupskiffer",
   "material.modernfoundry.flint.flavor": "Detta tänder gnistan hos varje Tinkers-spelare!",
   "material.modernfoundry.flint.encyclopedia.melee_harvest": "Ökar skada med en fjärdedel av roten ur den förlorade hållbarheten",
-  
+
   "material.modernfoundry.bone": "Ben",
   "material.modernfoundry.bone.flavor": "Benhårt",
   "material.modernfoundry.bone.encyclopedia": "Omvandlar 0,5 skada till 1 genomträngande skada",
   "material.modernfoundry.bone.flavor.skull": "Har du mjölk?",
   "material.modernfoundry.bone.encyclopedia.skull": "Ger resistans i 1 minut när man dricker mjölk",
-  
+
   "material.modernfoundry.necrotic_bone": "Nekrotiskt ben",
   "material.modernfoundry.necrotic_bone.flavor": "Gjord för beniga situationer",
   "material.modernfoundry.necrotic_bone.encyclopedia": "Läker upp till 5 % utdelad skada per nivå",
   "material.modernfoundry.necrotic_bone.flavor.skull": "Skrämmande läskigt skelett!",
   "material.modernfoundry.necrotic_bone.encyclopedia.skull": "Närstridsattacker orsakar effekten \"Vissnande\", som blir snabbare efter man dricker mjölk",
-  
+
   "material.modernfoundry.string": "Tråd",
   "material.modernfoundry.string.flavor": "Teoretiskt sett det bästa materialet.",
   "material.modernfoundry.string.encyclopedia": "Låter verktyget att repareras med tråd i tinkerstationen eller arbetsbänken",
@@ -1281,57 +1193,57 @@
   "material.modernfoundry.vine": "Klätterväxt",
   "material.modernfoundry.vine.flavor": "Fortsätter att leva, till skillnad från det sociala nätverket.",
   "material.modernfoundry.vine.encyclopedia": "Verktyget har upp till 75 % chans att motstå skada i fullt dagsljus",
-  
-  
+
+
   "__comment": "Tier 2 Materials",
   "material.modernfoundry.iron": "Järn",
   "material.modernfoundry.iron.flavor": "Ge järnet!",
   "material.modernfoundry.iron.encyclopedia": "Ger extra 10 % hållbarhet per del",
   "material.modernfoundry.iron.flavor.skull": "Karantänsbrott",
   "material.modernfoundry.iron.encyclopedia.skull": "Närstridsattacker kopierar alla negativa statuseffekter från bäraren till målet",
-  
+
   "material.modernfoundry.seared_stone": "Bränd sten",
   "material.modernfoundry.seared_stone.flavor": "Varmare Grout.",
   "material.modernfoundry.seared_stone.encyclopedia": "Ger +6 grävhastighet på block som kan smältas i en nedsmältare",
-  
+
   "material.modernfoundry.scorched_stone": "Eldad sten",
   "material.modernfoundry.scorched_stone.flavor": "Bonus från grundarutgåvan.",
   "material.modernfoundry.scorched_stone.encyclopedia": "Utdelar +2 skada per nivå mot brinnande mål",
-  
+
   "material.modernfoundry.copper": "Koppar",
   "material.modernfoundry.copper.flavor": "Ädelmetall med flera användningsområden.",
   "material.modernfoundry.copper.encyclopedia.melee_harvest": "Ger grävhastighet vid lägre djup, +8 per 64 block under havsnivån",
   "material.modernfoundry.copper.flavor.skull": "Slår luften ur dem",
   "material.modernfoundry.copper.encyclopedia.skull": "Närstridsattacker stjäl 3 sekunders luft från målet",
-  
+
   "material.modernfoundry.slimewood": "Slemträ",
   "material.modernfoundry.slimewood.greenheart":  "Grönhjärta",
   "material.modernfoundry.slimewood.skyroot":     "Himmelrot",
   "material.modernfoundry.slimewood.bloodshroom": "Blodsvamp",
   "material.modernfoundry.slimewood.flavor": "Är detta trä från slem eller slem som har infuserats med trä?",
   "material.modernfoundry.slimewood.encyclopedia": "Ger 5 % chans per nivå att återgenerera slemhölje varje sekund",
-  
+
   "material.modernfoundry.pewter.encyclopedia": "Ökar utdelad skada vid låg hälsa, upp till +4 skada per nivå vid 1 hjärta",
 
   "material.modernfoundry.ice.flavor.skull": "Kylan gör att det går kalla kårar längs ryggraden",
   "material.modernfoundry.ice.encyclopedia.skull": "Projektiler kan orsaka långsamhet för målet. Efter du dricker mjölk kommer närstridsattacker orsaka långsamhet och nivån är starkare.",
-  
+
   "material.modernfoundry.rose_gold": "Rosguld",
   "material.modernfoundry.rose_gold.flavor": "Ansvarsfriskrivning: Inte gjord av riktiga rosor.",
   "material.modernfoundry.rose_gold.encyclopedia": "Ger 1 extra uppgraderingsplats per del",
   "material.modernfoundry.rose_gold.flavor.skull": "Ser till att armskölden används",
   "material.modernfoundry.rose_gold.encyclopedia.skull": "Ökar hälsa med 1 hjärta, plus ett ytterligare hjärta per rustningsdel av guld.",
-  
+
   "material.modernfoundry.skyslime_vine": "Slemmig klätterväxt",
   "material.modernfoundry.skyslime_vine.flavor": "Flyg som en fjäril, stick som ett bi.",
   "material.modernfoundry.skyslime_vine.encyclopedia.melee_harvest": "Motverkar den reducerade grävhastigheten när man inte står på marken",
-  
-  
+
+
   "__comment": "Tier 3 Materials",
   "material.modernfoundry.slimesteel": "Slemstål",
   "material.modernfoundry.slimesteel.flavor": "Det slemmigaste stålet som finns!",
   "material.modernfoundry.slimesteel.encyclopedia": "Ger 25 extra slemhölje, +50 % av det totala per nivå",
-  
+
   "material.modernfoundry.nahuatl": "Nahuatl",
   "material.modernfoundry.nahuatl.flavor": "Detta är inte en obsidiandel, för om det vore det skulle det stå \"Obsidian.\"",
   "material.modernfoundry.nahuatl.encyclopedia": "Har 50 % chans att utdela upp till 5 skada med tiden, där högre nivåer innebär mer skada",
@@ -1339,13 +1251,13 @@
   "material.modernfoundry.amethyst_bronze": "Ametistbrons",
   "material.modernfoundry.amethyst_bronze.flavor": "Inte att förväxlas med brons.",
   "material.modernfoundry.amethyst_bronze.encyclopedia.melee_harvest": "Ger +0,25 grävhastighet per nivå på block som inte kräver verktyg, även där verktyget inte är effektivt",
-  
+
   "material.modernfoundry.pig_iron": "Grisjärn",
   "material.modernfoundry.pig_iron.flavor": "Absolut det bästa materialet, utan tvekan.",
   "material.modernfoundry.pig_iron.encyclopedia": "Kan ätas för att återställa 1 hunger och 0,1 mättnad per nivå",
   "material.modernfoundry.pig_iron.flavor.skull": "Du kommer inte gilla mig när jag är arg!",
   "material.modernfoundry.pig_iron.encyclopedia.skull": "Ger extra styrka i 15 sekunder när man tar skada från en annan varelse",
-  
+
   "material.modernfoundry.darkthread": "Mörkertråd",
   "material.modernfoundry.darkthread.flavor": "Kom till den mörka sidan, vi kan olda",
   "material.modernfoundry.darkthread.encyclopedia": "Ökar chansen att få föremål från varelser, kan kombineras med \"Tur\"",
@@ -1357,51 +1269,51 @@
   "material.modernfoundry.cobalt": "Kobolt",
   "material.modernfoundry.cobalt.flavor": "Kobolt. Den röda arméns material.",
   "material.modernfoundry.cobalt.encyclopedia.melee_harvest": "Ökar gräv- och attackhastigheten med 7 % per nivå",
-  
+
   "material.modernfoundry.manyullyn": "Manyullyn",
   "material.modernfoundry.manyullyn.flavor": "Metallen som de flesta Tinkers-spelarna aldrig kommer uttala rätt. Även känt som ett utmärkt material för att skära saker och ting.",
   "material.modernfoundry.manyullyn.encyclopedia": "Ger +2 skada per nivå efter 8 kontinuerliga träffar",
-  
+
   "material.modernfoundry.hepatizon": "Hepatizon",
   "material.modernfoundry.hepatizon.flavor": "He-pa-ti-zon - koka, mosa och stoppa ned den i en stuvning.",
   "material.modernfoundry.hepatizon.encyclopedia.melee_harvest": "Ökar grävhastigheten med 25 % per nivå när 32 block har brutits kontinuerligt",
-  
+
   "material.modernfoundry.queens_slime": "Drottningsslem",
   "material.modernfoundry.queens_slime.flavor": "Prinsessor är ondskefulla, skaffa dig en drottning.",
   "material.modernfoundry.queens_slime.encyclopedia": "Reducerar hållbarheten med 15 % per nivå, 66 % av detta går till slemhölje",
-  
+
   "material.modernfoundry.blazing_bone": "Brännben",
   "material.modernfoundry.blazing_bone.flavor": "Utnyttja den fullständiga kraften hos Netherfästningen - ben och brännare",
   "material.modernfoundry.blazing_bone.encyclopedia": "Ger +1 % skada för varje sekund som du brinner, upp till +15 % från lavans 15 sekunder. Bonusen reduceras av eldresistans.",
   "material.modernfoundry.blaze.flavor.skull": "Jag sade åt dem att detta tekniskt sätt är eldspottande, inte eldsprutande, men tydligen får jag inte namnge mina egna uppfinningar",
   "material.modernfoundry.blaze.encyclopedia.skull": "Låter dig spotta eldladdningar från förrådet som om det vore eldklot. Har en väntetid på 5 sekunder och fungerar inte under vatten",
-  
+
   "material.modernfoundry.ancient_hide": "Forntida skinn",
   "material.modernfoundry.ancient_hide.flavor": "Läder som har garvats av uråldrig sten",
   "material.modernfoundry.ancient_hide.encyclopedia.melee_harvest": "Ökar chansen att få föremål från block, kan kombineras med \"Tur\"",
-  
-  
+
+
   "__comment": "Tier End Materials",
   "material.modernfoundry.knightslime": "Riddarslem",
   "material.modernfoundry.knightslime.flavor": "Slemmigt fast metalliskt men även sten? Fascinerande!",
-  
+
   "material.modernfoundry.enderslime_vine": "Slemmig klätterväxt",
   "material.modernfoundry.enderslime_vine.flavor": "Slutet?",
   "material.modernfoundry.enderslime_vine.encyclopedia.melee_harvest": "Teleporterar bäraren dit block bryts eller monster dödas",
-  
+
   "__comment": "Slimesuit materials",
   "material.modernfoundry.gunpowder": "Krut",
   "material.modernfoundry.gunpowder.flavor.skull": "Vems fina saker kommer att förstöras den här gången, creeper?",
   "material.modernfoundry.gunpowder.encyclopedia.skull": "När interaktionstangenten för hjälmen hålls ned exploderar den",
-  
+
   "material.modernfoundry.ender_pearl": "Enderpärla",
   "material.modernfoundry.ender_pearl.flavor.skull": "Endermän vet hur man gör för att undvika fara och vetenskapsmän. De har ignorerat mig varje gång jag ber om en intervju i flera veckor!",
   "material.modernfoundry.ender_pearl.encyclopedia.skull": "Teleporterar automatiskt när man blir attackerad av en projektil och slumpartat vid närstrid. Har en väntetid på 30 sekunder",
-  
+
   "material.modernfoundry.gold": "Guld",
   "material.modernfoundry.gold.flavor.skull": "Så glänsande",
   "material.modernfoundry.gold.encyclopedia.skull": "Får en del guldmalm att avge några extra guldklimpar och ökar chansen att få guldrustning med 4 %. Chansen att få klimpar och rustningar ökas ytterligare för varje rustningsdel av guld som bärs.",
-  
+
   "material.modernfoundry.obsidian":   "Obsidian",
   "material.modernfoundry.earthslime": "Jordslem",
   "material.modernfoundry.skyslime":   "Himmelslem",
@@ -1415,16 +1327,16 @@
 
   "material.modernfoundry.aluminum": "Aluminium",
 
-  
+
   "__comment": "Tier 2 Integration Materials",
   "material.modernfoundry.osmium": "Osmium",
   "material.modernfoundry.osmium.flavor": "Trögare än trögast",
   "material.modernfoundry.osmium.encyclopedia": "Förhindrar 33 % skada på bekostnad av 25 % extra reparationskostnad vid nivå 1",
-  
+
   "material.modernfoundry.lead": "Bly",
   "material.modernfoundry.lead.flavor": "Skulle kunna försöka att göra en smörgås utav detta.",
   "material.modernfoundry.lead.encyclopedia.melee_harvest": "Ger +10 % grävhastighet och -10 % rörelsehastighet per nivå",
-  
+
   "material.modernfoundry.silver": "Silver",
   "material.modernfoundry.silver.flavor": "Det här verktyget kommer inte att glänsa så mycket om några dagar.",
   "material.modernfoundry.silver.encyclopedia": "Ger +2,5 skada mot odöda per nivå",
@@ -1436,8 +1348,8 @@
   "material.modernfoundry.whitestone.zinc": "Vitsten",
   "material.modernfoundry.whitestone.flavor": "Ta dina värdelösa vita metaller och gör ett användbart verktyg",
   "material.modernfoundry.whitestone.encyclopedia.melee_harvest": "Har en chans på 20 % per nivå att ge +3 stensköld när sten grävs",
-  
-  
+
+
   "__comment": "Tier 3 Integration Materials",
   "material.modernfoundry.steel": "Stål",
   "material.modernfoundry.steel.flavor": "I princip 90 % materialvetenskap",
@@ -1450,7 +1362,7 @@
   "material.modernfoundry.constantan": "Konstantan",
   "material.modernfoundry.constantan.flavor": "Konstantantantantantantan... Förlåt, men det är så roligt att lägga till flera \"tan\".",
   "material.modernfoundry.constantan.encyclopedia.melee_harvest": "Ger +7,5 grävhastighet vid extrem hetta eller kyla",
-  
+
   "material.modernfoundry.invar": "Invar",
   "material.modernfoundry.invar.flavor": "Resistans mot temperaturer.",
   "material.modernfoundry.invar.encyclopedia": "Ger +10 % attack och -10 % rörelsehastighet per nivå",
@@ -1458,26 +1370,26 @@
   "material.modernfoundry.electrum": "Elektrum",
   "material.modernfoundry.electrum.flavor": "Bra för elektroniska komponenter.",
   "material.modernfoundry.electrum.encyclopedia": "Ger +50 % erfarenhet per nivå från block och monster",
-  
+
   "material.modernfoundry.necronium": "Nekronium",
   "material.modernfoundry.necronium.flavor": "Med så mycket vissnande kommer den bara en fjärdedels liv kvar",
   "material.modernfoundry.necronium.encyclopedia": "Orsakar minst 5 sekunders vissnandeeffekt till ditt mål och med 25 % chans på dig",
-  
+
   "material.modernfoundry.plated_slimewood": "Pläterat slemträ",
   "material.modernfoundry.plated_slimewood.flavor": "Glansen från mässingen med klafset från slemmet",
   "material.modernfoundry.plated_slimewood.encyclopedia": "Ger +100 % till alla metoder för att återställa slemhölje",
-  
-  
+
+
   "_comment": "Modifiers",
-  
+
   "key.categories.modernfoundry": "Modern Foundry",
   "key.modernfoundry.helmet_interact": "Hjälminteraktion",
   "key.modernfoundry.leggings_interact": "Byxinteraktion",
-  
+
   "modifier.modernfoundry.empty": "Ogiltig modifierare",
   "modifier.modernfoundry.empty.flavor": "Saknas!",
   "modifier.modernfoundry.empty.description": "Fungerar som reserv när en modifierare saknas",
-  
+
   "modifier.modernfoundry.shiny": "Skimrande",
   "modifier.modernfoundry.shiny.flavor": "Magisk energi flödar!",
   "modifier.modernfoundry.shiny.description": "Får verktyget att glänsa som om det vore förtrollad",
@@ -1493,7 +1405,7 @@
   "modifier.modernfoundry.offhanded.description": "Inaktiverar verktygets förmåga att interagera när den sekundära handen inte är tom",
   "modifier.modernfoundry.offhanded.description.2": "Inaktiverar verktygets förmåga att interagera helt och hållet",
 
-  
+
   "_comment": "Durability",
   "modifier.modernfoundry.reinforced": "Förstärkt",
   "modifier.modernfoundry.reinforced.flavor": "Långverkande!",
@@ -1520,7 +1432,7 @@
   "modifier.modernfoundry.overslime": "Slemhölje",
   "modifier.modernfoundry.overslime.flavor": "Slemmigt!",
   "modifier.modernfoundry.overslime.description": "Verktyget konsumerar slemhölje istället för hållbarhet, tills det tar slut! Inte så vänligt för verktyg som saknar slem",
-  
+
   "_comment": "Tool or harvest",
   "modifier.modernfoundry.experienced": "Erfaren",
   "modifier.modernfoundry.experienced.flavor": "Lättlärd!",
@@ -1528,7 +1440,7 @@
   "modifier.modernfoundry.magnetic": "Magnetisk",
   "modifier.modernfoundry.magnetic.flavor": "Magnetisk personlighet!",
   "modifier.modernfoundry.magnetic.description": "Slå på saker för att dra till sig föremål?!",
-  
+
   "modifier.modernfoundry.haste": "Skyndsamhet",
   "modifier.modernfoundry.haste.2": "Skyndsammare",
   "modifier.modernfoundry.haste.3": "Mer skyndsammare",
@@ -1536,7 +1448,7 @@
   "modifier.modernfoundry.haste.5": "Maximal skyndsamhet",
   "modifier.modernfoundry.haste.flavor": "Vetenskap!",
   "modifier.modernfoundry.haste.description": "Magiskt rött damm får verktyg att gräva snabbare!",
-  
+
   "modifier.modernfoundry.blasting": "Sprängande",
   "modifier.modernfoundry.blasting.flavor": "Explosivt grävande!",
   "modifier.modernfoundry.blasting.description": "Dina verktyg bryter block som är svaga mot explosioner, t.ex. malmer, snabbare!",
@@ -1550,7 +1462,7 @@
   "modifier.modernfoundry.lightspeed.description": "Verktyget gräver snabbare i välupplysta miljöer!",
   "modifier.modernfoundry.lightspeed_armor.description": "Ökar gåhastigheten i välupplysta områden",
   "modifier.modernfoundry.lightspeed.mining_speed": "ljusgrävande",
-  
+
   "_comment": "Weapon",
   "modifier.modernfoundry.knockback": "Knuff",
   "modifier.modernfoundry.knockback.flavor": "Tjohooo!",
@@ -1567,7 +1479,7 @@
   "modifier.modernfoundry.necrotic": "Nekrotiskt",
   "modifier.modernfoundry.necrotic.flavor": "Vampyraktigt!",
   "modifier.modernfoundry.necrotic.description": "Stjäl liv när du slår fiender för att läka dig",
-  
+
   "_comment": "Damage boost",
   "modifier.modernfoundry.piercing": "Genomträngande",
   "modifier.modernfoundry.piercing.flavor": "Som en kaktus!",
@@ -1597,7 +1509,7 @@
   "modifier.modernfoundry.sweeping_edge.flavor": "Samuraiaktigt!",
   "modifier.modernfoundry.sweeping_edge.description": "Målen för en svepande attack tar en större procentandel av skada från verktyget",
   "modifier.modernfoundry.sweeping_edge.attack_damage": "svepande skada",
-  
+
   "modifier.modernfoundry.sharpness": "Skärpa",
   "modifier.modernfoundry.sharpness.1": "Skärpa",
   "modifier.modernfoundry.sharpness.2": "Mer skärpa",
@@ -1613,7 +1525,7 @@
   "modifier.modernfoundry.swiftstrike.5": "Flest snabbslag",
   "modifier.modernfoundry.swiftstrike.flavor": "Magi!",
   "modifier.modernfoundry.swiftstrike.description": "Magiska lila ädelstenar gör vapnet lättare och enklare att svinga!",
-  
+
   "_comment": "Armor",
   "modifier.modernfoundry.knockback_resistance": "Knuffresistans",
   "modifier.modernfoundry.knockback_resistance.flavor": "Ett tungt ämne",
@@ -1636,7 +1548,7 @@
   "modifier.modernfoundry.dyed.formatted": "Färg #%s",
   "modifier.modernfoundry.dyed.flavor": "Omdekorera!",
   "modifier.modernfoundry.dyed.description": "Rustningens utseende förändras för att stämma överens med ett annat material",
-  
+
   "_comment": "Armor - Protection",
   "modifier.modernfoundry.protection": "Skydd",
   "modifier.modernfoundry.protection.flavor": "Tusenkonstnärligt!",
@@ -1670,7 +1582,7 @@
   "modifier.modernfoundry.dragonborn.flavor": "Bli som Strixiki",
   "modifier.modernfoundry.dragonborn.description": "Ökar skydd och attack medan du är i luften",
   "modifier.modernfoundry.dragonborn.resistance": "Luftburen resistans",
-  
+
   "_comment": "Armor - counterattack",
   "modifier.modernfoundry.thorns": "Törnar",
   "modifier.modernfoundry.thorns.flavor": "Taggigt värre",
@@ -1682,7 +1594,7 @@
   "modifier.modernfoundry.springy": "Fjädrande",
   "modifier.modernfoundry.springy.flavor": "Ka-boing!",
   "modifier.modernfoundry.springy.description": "Attackerare kan studsa bort från din rustning",
-  
+
   "_comment": "Armor - helmet",
   "modifier.modernfoundry.respiration": "Andning",
   "modifier.modernfoundry.respiration.flavor": "Det finns syre i vatten också",
@@ -1699,7 +1611,7 @@
   "modifier.modernfoundry.item_frame": "Föremålsram",
   "modifier.modernfoundry.item_frame.flavor": "Jag kan se allting",
   "modifier.modernfoundry.item_frame.description": "Lägger till förrådplatser på hjälmen för att kunna visa upp föremål. Perfekt för klockor och kompasser",
-  
+
   "_comment": "Armor - chestplate",
   "modifier.modernfoundry.armor_power": "Kraft",
   "modifier.modernfoundry.armor_power.flavor": "Kan du känna kraften flöda genom dig?",
@@ -1710,7 +1622,7 @@
   "modifier.modernfoundry.wings": "Vingar",
   "modifier.modernfoundry.wings.flavor": "Himlen är din",
   "modifier.modernfoundry.wings.description": "Låter dig sväva genom luften genom att hoppa när du är i luften",
-  
+
   "_comment": "Armor - leggings",
   "modifier.modernfoundry.speedy": "Snabbhet",
   "modifier.modernfoundry.speedy.flavor": "Spring vidare och vidare och vidare...",
@@ -1756,8 +1668,8 @@
   "modifier.modernfoundry.flamewake": "Eldsvans",
   "modifier.modernfoundry.flamewake.flavor": "Allt är väl!",
   "modifier.modernfoundry.flamewake.description": "Lämnar ett spår av eld efter dig",
-  
-  
+
+
   "_comment": "Abilities",
   "modifier.modernfoundry.unbreakable": "Oförstörbar",
   "modifier.modernfoundry.unbreakable.flavor": "Fruset tillstånd!",
@@ -1829,7 +1741,7 @@
   "modifier.modernfoundry.spilling": "Spillande",
   "modifier.modernfoundry.spilling.flavor": "Skvätt, skvätt!",
   "modifier.modernfoundry.spilling.description": "Vätskor i vapnet skvätts på mål som man attackerar eller i rustningar för att orsaka effekter baserat på vätskan när man blir attackerad",
-  
+
   "_comment": "Bonus modifier slots",
   "modifier.modernfoundry.creative_slot": "Kreativ plats",
   "modifier.modernfoundry.creative_slot.flavor": "Fuskis!",
@@ -1839,7 +1751,7 @@
   "modifier.modernfoundry.stat_override.description": "Verktygvärden modifieras med kommandon",
   "modifier.modernfoundry.stat_override.bonuses": "Bonusar:",
   "modifier.modernfoundry.stat_override.multipliers": "Multiplikator:",
-  
+
   "__comment": "Free Modifiers",
   "modifier.modernfoundry.writable": "Skrivbar",
   "modifier.modernfoundry.writable.flavor": "Intellektuellt!",
@@ -1859,11 +1771,11 @@
   "modifier.modernfoundry.draconic": "Drakonisk",
   "modifier.modernfoundry.draconic.flavor": "End har erövrats!",
   "modifier.modernfoundry.draconic.description": "Huvudet från den stora besten ger ditt verktyg en till plats för en förmåga!",
-  
+
 
   "__comment": "Tier 1 Traits",
   "armor_stat.modernfoundry.mining_speed": "grävhastighet",
-  
+
   "modifier.modernfoundry.cultivated": "Kultiverad",
   "modifier.modernfoundry.cultivated.flavor": "Ekonomiskt!",
   "modifier.modernfoundry.cultivated.description": "Verktyget växer praktiskt taget ut mer material än vad som repareras",
@@ -1882,7 +1794,7 @@
   "modifier.modernfoundry.solar_powered": "Solkraft",
   "modifier.modernfoundry.solar_powered.flavor": "Bra för miljön",
   "modifier.modernfoundry.solar_powered.description": "Verktyget tar inte skada i solljus",
-  
+
   "__comment": "Tier 2 Traits",
   "modifier.modernfoundry.sturdy": "Robust",
   "modifier.modernfoundry.sturdy.flavor": "Välgjord!",
@@ -1912,7 +1824,7 @@
   "modifier.modernfoundry.airborne": "Luftburen",
   "modifier.modernfoundry.airborne.flavor": "Mot skyarna!",
   "modifier.modernfoundry.airborne.description": "Verktyget gräver inte längre långsamt när man är i luften",
-  
+
   "__comment": "Tier 3 Traits",
   "modifier.modernfoundry.overcast": "Extrahölje",
   "modifier.modernfoundry.overcast.flavor": "Tjockt lager!",
@@ -1930,10 +1842,10 @@
   "modifier.modernfoundry.tasty": "Läcker",
   "modifier.modernfoundry.tasty.flavor": "Smask, smask",
   "modifier.modernfoundry.tasty.description": "Det luktar så gott att du inte kan motstå att ta några tuggor från ditt verktyg",
-  
+
   "death.attack.modernfoundry.bleed": "%1$s blödde ihjäl",
   "death.attack.modernfoundry.bleed.item": "%1$s blödde ihjäl från skador som orsakades av %2$s",
-  
+
   "__comment": "Tier 4 Traits",
   "modifier.modernfoundry.overlord": "Överlord",
   "modifier.modernfoundry.overlord.flavor": "Kungligt!",
@@ -1950,13 +1862,13 @@
   "modifier.modernfoundry.conducting.flavor": "Termodynamiskt!",
   "modifier.modernfoundry.conducting.description": "Verktyget utdelar multiplicerad skada när du brinner",
   "modifier.modernfoundry.conducting.boost": "maxskada när man brinner",
-  
+
   "__comment": "Tier 5 Traits",
   "modifier.modernfoundry.enderporting": "Enderportering",
   "modifier.modernfoundry.enderporting.flavor": "Utnyttja kraften hos enderslemmet",
   "modifier.modernfoundry.enderporting.description": "Verktyget teleportar bäraren till brutna block eller dödade entiteter",
-  
-  
+
+
   "__comment": "Tier 2 Mod Compat Traits",
   "modifier.modernfoundry.dense": "Kompakt",
   "modifier.modernfoundry.dense.flavor": "Förlorar knappt sin form",
@@ -1971,8 +1883,8 @@
   "modifier.modernfoundry.stoneshield": "Stensköld",
   "modifier.modernfoundry.stoneshield.flavor": "Mästerlig stenformning",
   "modifier.modernfoundry.stoneshield.description": "Bruten sten skyddar verktyget från att ta skada i framtiden",
-  
-  
+
+
   "__comment": "Tier 3 Mod Compat Traits",
   "modifier.modernfoundry.ductile": "Formbar",
   "modifier.modernfoundry.ductile.flavor": "Formar sig riktigt bra!",
@@ -1998,7 +1910,7 @@
   "modifier.modernfoundry.overworked": "Överarbetad",
   "modifier.modernfoundry.overworked.flavor": "Underbetald",
   "modifier.modernfoundry.overworked.description": "Ökar mängden slemhölje som återställs från alla källor",
-  
+
   "_comment": "Slimeskull traits",
   "modifier.modernfoundry.self_destructive": "Självdestruktiv",
   "modifier.modernfoundry.self_destructive.flavor": "Inte speciellt hälsosamt",
@@ -2042,7 +1954,7 @@
   "modifier.modernfoundry.revenge": "Hämnd",
   "modifier.modernfoundry.revenge.flavor": "Perfekt för kontringsattacker",
   "modifier.modernfoundry.revenge.description": "Gör dig starkare efter du har blivit attackerad",
-  
+
   "modifier.modernfoundry.creeper_disguise": "Creeperförklädnad",
   "modifier.modernfoundry.creeper_disguise.flavor": "Ganska creeper-aktigt",
   "modifier.modernfoundry.creeper_disguise.description": "Får dig att se mer ut som en creeper för andra creepers",
@@ -2085,12 +1997,12 @@
   "modifier.modernfoundry.zombified_piglin_disguise": "Zombifierad piglin-förklädnad",
   "modifier.modernfoundry.zombified_piglin_disguise.flavor": "Är detta en gris? En man? En zombie?",
   "modifier.modernfoundry.zombified_piglin_disguise.description": "Får dig att se mer ut som en zombifierad piglin för andra zombifierade piglins",
-  
+
   "_comment": "Compat Modifiers",
   "modifier.modernfoundry.the_one_probe": "The One Probe",
   "modifier.modernfoundry.the_one_probe.flavor": "Vetenskapligt!",
   "modifier.modernfoundry.the_one_probe.description": "Visar information om målblocket när den hålls i handen eller sitter på en hjälm.",
-  
+
   "_comment": "Internal effects",
   "effect.modernfoundry.bleeding": "Blödande",
   "effect.modernfoundry.magnetic": "Magnetisk",
@@ -2101,7 +2013,7 @@
   "effect.modernfoundry.teleport_cooldown": "Väntetid för teleportering",
   "effect.modernfoundry.fireball_cooldown": "Väntetid för eldklot",
   "effect.modernfoundry.calcified": "Förkalkning",
-  
+
   "_comment": "Roman numerals",
   "roman_numeral.value.1": "I",
   "roman_numeral.value.2": "II",
@@ -2123,14 +2035,14 @@
   "roman_numeral.value.18": "XVIII",
   "roman_numeral.value.19": "XIX",
   "roman_numeral.value.20": "XX",
-  
+
   "_comment": "Stats",
-  
+
   "tool_stat.modernfoundry.attack_speed": "Attackhastighet: ",
   "tool_stat.modernfoundry.attack_speed.description": "Grundvärdet för att beräkna attackhastigheten.\nAttacker med uppskattad full styrka per sekund.",
   "tool_stat.modernfoundry.durability": "Hållbarhet: ",
   "tool_stat.modernfoundry.durability.description": "Grundvärdet för att beräkna hållbarheten.\nVanligtvis en väsentlig del för ett verktygs generella hållbarhet.",
-  
+
   "stat.modernfoundry.head": "Huvud",
   "tool_stat.modernfoundry.mining_speed": "Grävhastighet: ",
   "tool_stat.modernfoundry.mining_speed.description": "Hur snabbt ett verktyg med ett verktygshuvud av detta material kan bryta block.\nKan påverkas av andra verktygsdelar.",
@@ -2138,48 +2050,48 @@
   "tool_stat.modernfoundry.harvest_tier.description": "Vilka block ett verktyg med ett verktygshuvud av detta material kan bryta.",
   "tool_stat.modernfoundry.attack_damage": "Attackskada: ",
   "tool_stat.modernfoundry.attack_damage.description": "Grundvärdet för att beräkna attacker.\nSlutresultatet beror på själva verktyget och de andra komponenterna som används.",
-  
+
   "tool_stat.modernfoundry.armor": "Rustning: ",
   "tool_stat.modernfoundry.armor.description": "Hur mycket detta skyddar dig när du bär detta.",
   "tool_stat.modernfoundry.armor_toughness": "Rustningshårdhet: ",
   "tool_stat.modernfoundry.armor_toughness.description": "Hur mycket denna rustning motstår hög skada.",
   "tool_stat.modernfoundry.knockback_resistance": "Knuffresistans: ",
   "tool_stat.modernfoundry.knockback_resistance.description": "Hur mycket denna rustning reducerar knuff.",
-  
+
   "stat.modernfoundry.handle": "Skaft",
   "tool_stat.modernfoundry.handle.durability.description": "Verktygets totala hållbarhet multipliceras med detta.",
   "tool_stat.modernfoundry.handle.attack_damage.description": "Verktygets totala attackskada multipliceras med detta.",
   "tool_stat.modernfoundry.handle.attack_speed.description": "Verktygets totala attackhastighet multipliceras med detta.",
   "tool_stat.modernfoundry.handle.mining_speed.description": "Verktygets totala grävhastighet multipliceras med detta.",
-  
+
   "tool_stat.modernfoundry.extra.no_stats": "Inga värden",
-  
+
   "stat.modernfoundry.repair_kit": "Reparationssats",
   "stat.modernfoundry.skull": "Slemskalle",
-  
+
   "stat.modernfoundry.harvest_tier.minecraft.wood": "Trä",
   "stat.modernfoundry.harvest_tier.minecraft.gold": "Guld",
   "stat.modernfoundry.harvest_tier.minecraft.stone": "Sten",
   "stat.modernfoundry.harvest_tier.minecraft.iron": "Järn",
   "stat.modernfoundry.harvest_tier.minecraft.diamond": "Diamant",
   "stat.modernfoundry.harvest_tier.minecraft.netherite": "Netherit",
-  
+
   "stat.modernfoundry.slot.prefix.upgrades": "Uppgraderingar: ",
   "stat.modernfoundry.slot.prefix.abilities": "Förmågor: ",
   "stat.modernfoundry.slot.prefix.souls": "Själplatser: ",
   "stat.modernfoundry.slot.prefix.defense": "Försvarsplatser: ",
-  
+
   "stat.modernfoundry.slot.display.upgrades": "uppgraderings",
   "stat.modernfoundry.slot.display.abilities": "förmåga",
   "stat.modernfoundry.slot.display.souls": "själ",
   "stat.modernfoundry.slot.display.defense": "försvars",
-  
-  
+
+
   "_comment": "Tooltips",
-  
+
   "key.modernfoundry.shift": "Shift",
   "key.modernfoundry.ctrl": "Ctrl",
-  
+
   "tooltip.modernfoundry.tool.broken": "Trasig",
   "tooltip.modernfoundry.tool.empty": "Tom",
   "tooltip.modernfoundry.hold_shift": "Håll ned %s för värden",
@@ -2187,14 +2099,14 @@
   "tooltip.modernfoundry.missing_data": "Verktygsdata saknas",
   "tooltip.modernfoundry.uninitialized": "Placera i förrådet för att initialisera",
   "tooltip.modernfoundry.random_materials": "Slumpade material",
-  
+
   "tooltip.modernfoundry.part.added_by": "Materialet lades till av %s",
   "tooltip.modernfoundry.part.missing_material": "Material som saknas: %s",
   "tooltip.modernfoundry.part.missing_stats": "Materialet saknar stöd för %s",
   "tooltip.modernfoundry.part.missing_info": "Delen har ingen data",
-  
+
   "_comment": "GUIs",
-  
+
   "itemGroup.modernfoundry.general": "Tinkers allmänna föremål",
   "itemGroup.modernfoundry.tools": "Tinkers verktyg",
   "itemGroup.modernfoundry.tool_parts": "Tinkers verktygsdelar",
@@ -2203,7 +2115,7 @@
 
   "gui.modernfoundry.crafting_station": "Tillverkningsstation",
   "gui.modernfoundry.crafting_station.uncraftable": "Detta föremål kan för tillfället inte tillverkas av spelaren",
-  
+
   "gui.modernfoundry.part_builder": "Delbyggare",
   "gui.modernfoundry.part_builder.info": "Här kan du tillverka verktygsdelar för att ge utlopp för din kreativitet.\n\nFör att tillverka en del lägger du ett blankt mönster i platsen till vänster och väljer den del du vill ha. Den återstående platsen är materialet du vill tillverka din del utav.",
   "gui.modernfoundry.part_builder.material_value": "Materialvärde: %s",
@@ -2211,11 +2123,11 @@
   "gui.modernfoundry.part_builder.trait": "Attribut",
   "gui.modernfoundry.part_builder.uncraftable": "Kan inte formas",
   "gui.modernfoundry.part_builder.uncraftable.tooltip": "Materialet kan inte formas i delbyggaren. Andra metoder, t.ex. avgjutning, krävs.",
-  
+
   "gui.modernfoundry.tinkers_chest": "Modern Foundry",
   "gui.modernfoundry.cast_chest": "Avgjutningskista",
   "gui.modernfoundry.part_chest": "Delkista",
-  
+
   "gui.modernfoundry.tinker_station": "Modern Foundry",
   "gui.modernfoundry.tinker_station.repair_limited": "Reparera och modifiera",
   "gui.modernfoundry.tinker_station.repair_limited.description": "Låter dig skapa alla grundläggande verktyg och tillämpa de flesta modifierarna. Välj en layout bland knapparna till vänster för att komma igång.",
@@ -2227,24 +2139,24 @@
   "gui.modernfoundry.tinker_station.components": "Komponenter",
   "gui.modernfoundry.tinker_station.info": "Det primära sättet att reparera eller ändra dina verktyg. Placera ett verktyg och ett material till vänster för att komma igång.",
   "gui.modernfoundry.tinker_station.no_traits": "Ingenting :[",
-  
+
   "gui.modernfoundry.manual.cycle.recipes": "Växla till andra recept",
-  
+
   "recipe.modernfoundry.tool_repair.fully_repaired": "Verktyget är inte skadat",
   "recipe.modernfoundry.damaging.broken": "Verktyget är redan trasigt",
   "recipe.modernfoundry.overslime.at_capacity": "Verktyget har inte mer utrymme för slemhölje",
   "recipe.modernfoundry.remove_modifier.no_modifiers": "Verktyget har inga modifierare som kan tas bort",
-  
+
   "recipe.modernfoundry.part_swapping.too_many_parts": "Bänken är för liten för att byta delar på detta verktyg",
-  
+
   "recipe.modernfoundry.modifier.not_enough_slot": "Behöver minst 1 %splats för att lägga till denna modifierare",
   "recipe.modernfoundry.modifier.not_enough_slots": "Behöver minst %s %splatser för att lägga till denna modifierare",
   "recipe.modernfoundry.modifier.validate_slots": "Denna förändring lämnar verktyget med för få %splatser",
   "recipe.modernfoundry.modifier.max_level": "Nivån för %s kan inte vara över %s",
 
-  
+
   "_comment": "GUIs Messages",
-  
+
   "gui.modernfoundry.caption": "Rubrik",
   "gui.modernfoundry.error": "FEL",
   "gui.modernfoundry.warning": "VARNING",
@@ -2254,26 +2166,26 @@
   "gui.modernfoundry.error.unknown_material": "Okänt material",
   "gui.modernfoundry.error.useless_tool_part": "Denna del kan inte användas för att tillverka verktyg!\n\nAntingen saknar materialet %s lite information eller inget verktyg använder %s för att tillverkas.",
   "gui.modernfoundry.error.not_enough_durability": "Inte tillräckligt mycket hållbarhet för att ersätta delar!\nBehöver %d mer hållbarhet.",
-  
-  
+
+
   "_comment": "Subtitles for sounds",
-  
+
   "subtitles.modernfoundry.little_saw": "Såg används",
   "subtitles.modernfoundry.item_frame_click": "Klocka i föremålsram tickar",
   "subtitles.modernfoundry.casting_cools": "Avgjutet föremål kyls ned",
-  
+
   "subtitles.modernfoundry.slime_sling": "Slangbella av slem studsar",
   "subtitles.modernfoundry.slime_sling.teleport": "Slangbella av slem teleporterar",
   "subtitles.modernfoundry.enderporting": "Entitet enderporterar",
   "subtitles.modernfoundry.throw.throwball": "Kastboll flyger",
   "subtitles.modernfoundry.throw.shuriken": "Kaststjärna flyger",
-  
+
   "subtitles.modernfoundry.necrotic_heal": "Liv stjäls",
   "subtitles.modernfoundry.extra_jump": "Entitet svischar",
-  
+
   "subtitles.modernfoundry.slime_teleport": "Slemkub teleporterar",
   "subtitles.modernfoundry.slimy_bounce": "Slemkub studsar",
-  
+
   "subtitles.modernfoundry.equip.slime": "Slemmig rustning gungar",
   "subtitles.modernfoundry.equip.travelers": "Resenärsrustning prasslar",
   "subtitles.modernfoundry.equip.plate": "Plåtrustning skramlar",
@@ -2282,82 +2194,82 @@
   "subtitles.modernfoundry.block.sky_crystal.chime":   "Himmelskristall klingar",
   "subtitles.modernfoundry.block.ichor_crystal.chime": "Ichorkristall klingar",
   "subtitles.modernfoundry.block.ender_crystal.chime": "Enderkristall klingar",
-  
-  
+
+
   "_comment": "Book Strings",
-  
+
   "book.modernfoundry.material.part_builder": "Kan skapas i delbyggaren",
   "book.modernfoundry.material.cast_from": "%s kan användas för att gjuta i avgjutningar",
   "book.modernfoundry.material.composite_from": "%s kan användas för att gjuta på delar av: %s",
   "book.modernfoundry.material.skull_from": "Kan skapas genom att gjuta enderslem på en %s i ett kar",
   "book.modernfoundry.modifiers.effect": "Effekter:",
   "book.modernfoundry.tool.properties": "Egenskaper:",
-  
-  
+
+
   "_comment": "Commands",
-  
+
   "command.modernfoundry.slot_type.not_found": "%s är en okänd platstyp",
   "command.modernfoundry.fluid.not_found": "%s är en okänd vätska",
   "command.modernfoundry.stat_type.not_found": "%s är en okänd värdestyp",
   "command.modernfoundry.stat_type.wrong_type": "%s är en okänd värdestyp, måste ärvas från %s",
   "command.modernfoundry.material.not_found": "%s är ett okänt material",
   "command.modernfoundry.modifier_usage": "Skrev ut modifieringsanvändning till spelloggen",
-  
+
   "command.modernfoundry.modifiers.success.add.single": "Tillämpade modifieraren %s på %ss föremål",
   "command.modernfoundry.modifiers.success.add.multiple": "Tillämpade modifieraren %s på %s entiteter",
   "command.modernfoundry.modifiers.success.remove.single": "Tog bort modifieraren %s från %ss föremål",
   "command.modernfoundry.modifiers.success.remove.multiple": "Tog bort modifieraren %s från %s entiteter",
   "command.modernfoundry.modifiers.failure.too_few_levels": "Kan inte ta bort modifieraren %s från %ss föremål",
-  
+
   "command.modernfoundry.slots.success.add.single": "Tillämpade %s %splatser på %ss föremål",
   "command.modernfoundry.slots.success.add.multiple": "Tillämpade %s %splatser på %s entiteter",
   "command.modernfoundry.slots.success.set.single": "Ändrade %splatser till %s på %ss föremål",
   "command.modernfoundry.slots.success.set.multiple": "Ändrade %splatser till %s på %s entiteter",
   "command.modernfoundry.slots.failure.invalid_count": "Kan inte lägga till noll platser, utan måste lägga till ett positivt eller negativt värde",
-  
+
   "command.modernfoundry.stats.success.bonus.modify.single": "%sÖkades med %s på %ss föremål",
   "command.modernfoundry.stats.success.bonus.modify.multiple": "%sÖkades med %s på %s entiteter",
   "command.modernfoundry.stats.success.bonus.set.single": "%sÄndrade bonus till %s på %ss föremål",
   "command.modernfoundry.stats.success.bonus.set.multiple": "%sÄndrade bonus till %s på %s entiteter",
   "command.modernfoundry.stats.success.bonus.set.parse_fail": "%sMisslyckades att tolka %s",
-  
+
   "command.modernfoundry.stats.success.multiply.modify.single": "%sMultiplicerades med %s på %ss föremål",
   "command.modernfoundry.stats.success.multiply.modify.multiple": "%sMultiplicerades med %s på %s entiteter",
   "command.modernfoundry.stats.success.multiply.set.single": "%sÄndrade multiplikatorn till %s på %ss föremål",
   "command.modernfoundry.stats.success.multiply.set.multiple": "%sÄndrade multiplikatorn till %s på %s entiteter",
-  
+
   "command.modernfoundry.stats.success.reset.all.single": "Återställde alla verktygsbonusvärden och multiplikatorer på %ss föremål",
   "command.modernfoundry.stats.success.reset.all.multiple": "Återställde alla verktygsbonusvärden och multiplikatorer på %s entiteter",
   "command.modernfoundry.stats.success.reset.stat.single": "%sÅterställde alla bonusvärden och multiplikatorer på %ss föremål",
   "command.modernfoundry.stats.success.reset.stat.multiple": "%sÅterställde alla bonusvärden och multiplikatorer på %s entiteter",
-  
+
   "command.modernfoundry.stats.failure.invalid_add": "Kan inte lägga till noll på ett värde, måste lägga till en positiv eller negativ siffa",
   "command.modernfoundry.stats.failure.invalid_multiply": "Kan inte multiplicera ett värde med 1, måste multiplicera med en annan positiv siffa",
-  
+
   "command.modernfoundry.held_modifiable.failed": "Ingenting ändrades. Målen har inga föremål som kan modifieras i sina händer eller så hittade inga mål",
   "command.modernfoundry.held_modifiable.failed.nonliving": "%s är inte en giltig entitet för detta kommando",
   "command.modernfoundry.held_modifiable.failed.no_item": "%s håller inte i några föremål",
   "command.modernfoundry.held_modifiable.failed.invalid_item": "%s håller inte i ett föremål som kan modifieras",
-  
+
   "command.modernfoundry.generate_part_textures.start": "Börjar generera texturer för delar",
   "command.modernfoundry.generate_part_textures.finish": "Genererade texturer för %s delar på %s s till %s",
   "command.modernfoundry.generate_part_textures.no_materials": "Inga material har generatorinformation, det finns ingenting att generera",
   "command.modernfoundry.generate_part_textures.no_parts": "Det finns inga sprites i resurspaketen",
-  
-  
+
+
   "_comment": "JEI Strings",
   "jei.modernfoundry.time": "%s s",
   "jei.modernfoundry.temperature": "%s°C",
   "jei.modernfoundry.modifier_ingredient": "Modifierare (%s)",
-  
+
   "jei.modernfoundry.casting.basin": "Avgjutningskar",
   "jei.modernfoundry.casting.table": "Avgjutningsbänk",
   "jei.modernfoundry.casting.cast_kept": "Avgjutningen kan återanvändas i framtida recept",
   "jei.modernfoundry.casting.cast_consumed": "Avgjutningen konsumeras vid gjutning",
-  
+
   "jei.modernfoundry.molding.title": "Avgjutning",
   "jei.modernfoundry.molding.pattern_consumed": "Mönstret konsumeras vid tillverkning",
-  
+
   "jei.modernfoundry.melting.title": "Nedsmältning",
   "jei.modernfoundry.melting.multiplier": "Hastighetsmultiplikator: %sx",
   "jei.modernfoundry.melting.ore": "Receptets utmatning ökas baserat på kontrollens typ",
@@ -2365,13 +2277,13 @@
   "jei.modernfoundry.melting.smeltery": "I smältaren:",
   "jei.modernfoundry.melting.melter": "I nedsmältaren:",
   "jei.modernfoundry.foundry.title": "Gjuteri",
-  
+
   "jei.modernfoundry.entity_melting.title": "Entitetsnedsmältning",
   "jei.modernfoundry.entity_melting.per_hearts": "För %s hjärtans skada",
   "jei.modernfoundry.entity_melting.per_heart": "För 1,0 hjärtas skada",
-  
+
   "jei.modernfoundry.alloy.title": "Legering",
-  
+
   "jei.modernfoundry.modifiers.title": "Modifierare",
   "jei.modernfoundry.modifiers.slot": "Modifieraren kräver 1 %splats för att kunna tillämpa detta",
   "jei.modernfoundry.modifiers.slots": "Modifieraren kräver %s %splatser för att kunna tillämpa detta",
@@ -2379,11 +2291,11 @@
   "jei.modernfoundry.modifiers.incremental": "Receptet är inkrementellt, vilket betyder att du kan tillämpa lite grann av inmatningen för att få en delvis effekt",
 
   "jei.modernfoundry.severing.title": "Avhuggning",
-  
+
   "jei.modernfoundry.part_builder.title": "Delbyggare",
   "jei.modernfoundry.part_builder.cost": "Kostnad: %s",
-  
-  
+
+
   "_comment": "Tool Advancements",
   "advancements.modernfoundry.tools.materials_and_you.title": "Modern Foundry",
   "advancements.modernfoundry.tools.materials_and_you.description": "Tillverka \"Materialen och dig\", introduktionsboken för Modern Foundry",
@@ -2407,7 +2319,7 @@
   "advancements.modernfoundry.tools.tool_smith.description": "Skapa ett av varje litet standardverktyg",
   "advancements.modernfoundry.tools.material_master.title": "Materialmästare",
   "advancements.modernfoundry.tools.material_master.description": "Använd varje standardmaterial minst en gång",
-  
+
   "_comment": "Smeltery Advancements",
   "advancements.modernfoundry.smeltery.puny_smelting.title": "Smältningsrekryt",
   "advancements.modernfoundry.smeltery.puny_smelting.description": "Tillverka handboken \"Pjunkig smältning\"",
@@ -2429,7 +2341,7 @@
   "advancements.modernfoundry.smeltery.tool_forge.description": "Smid ett av varje bredverktyg i städet",
   "advancements.modernfoundry.smeltery.abilities.title": "Mästare över förmågor",
   "advancements.modernfoundry.smeltery.abilities.description": "Tillämpa varenda förmågamodifierare på ett verktyg minst en gång",
-  
+
   "_comment": "Foundry Advancements",
   "advancements.modernfoundry.foundry.fantastic_foundry.title": "Nethersmältning",
   "advancements.modernfoundry.foundry.fantastic_foundry.description": "Skapa \"Fantastiskt gjuteri\", handbok för nethersmältning",
@@ -2445,7 +2357,7 @@
   "advancements.modernfoundry.foundry.manyullyn_lanterns.description": "Skapa en hel föremålsgrupp med brända eller eldade lyktor som är fyllda med nedsmält manyullyn",
   "advancements.modernfoundry.foundry.encyclopedia.title": "Encyklopedin",
   "advancements.modernfoundry.foundry.encyclopedia.description": "Tillverka Modern Foundry med din kunskap från alla böcker",
-  
+
   "_comment": "Gadget Advancements",
   "advancements.modernfoundry.world.tinkers_gadgetry.title": "Modern Foundry manicker",
   "advancements.modernfoundry.world.tinkers_gadgetry.description": "Tillverka \"Modern Foundry manicker\" för att börja utforska världen",

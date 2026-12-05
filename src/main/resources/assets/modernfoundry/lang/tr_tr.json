@@ -544,10 +544,6 @@
   "fluid.modernfoundry.flowing_molten_ender": "Akan Ergimiş Ender",
   "item.modernfoundry.molten_ender_bucket": "Ergimiş Ender Kovası",
 
-  "block.modernfoundry.molten_porcelain_fluid": "Ergimiş Porselen",
-  "fluid.modernfoundry.molten_porcelain": "Ergimiş Porselen",
-  "fluid.modernfoundry.flowing_molten_porcelain": "Akan Ergimiş Porselen",
-  "item.modernfoundry.molten_porcelain_bucket": "Ergimiş Porselen Kovası",
 
   "_comment": "Cevherler",
 
@@ -632,87 +628,23 @@
 
   "_comment": "Savaş Cevherleri",
 
-  "block.modernfoundry.molten_tin_fluid": "Ergimiş Kalay",
-  "fluid.modernfoundry.molten_tin": "Ergimiş Kalay",
-  "fluid.modernfoundry.flowing_molten_tin": "Akan Ergimiş Kalay",
-  "item.modernfoundry.molten_tin_bucket": "Ergimiş Kalay Kovası",
 
-  "block.modernfoundry.molten_aluminum_fluid": "Ergimiş Alüminyum",
-  "fluid.modernfoundry.molten_aluminum": "Ergimiş Alüminyum",
-  "fluid.modernfoundry.flowing_molten_aluminum": "Akan Ergimiş Alüminyum",
-  "item.modernfoundry.molten_aluminum_bucket": "Ergimiş Alüminyum Kovası",
 
-  "block.modernfoundry.molten_lead_fluid": "Ergimiş Kurşun",
-  "fluid.modernfoundry.molten_lead": "Ergimiş Kurşun",
-  "fluid.modernfoundry.flowing_molten_lead": "Akan Ergimiş Kurşun",
-  "item.modernfoundry.molten_lead_bucket": "Ergimiş Kurşun Kovası",
 
-  "block.modernfoundry.molten_silver_fluid": "Ergimiş Gümüş",
-  "fluid.modernfoundry.molten_silver": "Ergimiş Gümüş",
-  "fluid.modernfoundry.flowing_molten_silver": "Akan Ergimiş Gümüş",
-  "item.modernfoundry.molten_silver_bucket": "Ergimiş Gümüş Kovası",
 
-  "block.modernfoundry.molten_nickel_fluid": "Ergimiş Nikel",
-  "fluid.modernfoundry.molten_nickel": "Ergimiş Nikel",
-  "fluid.modernfoundry.flowing_molten_nickel": "Akan Ergimiş Nikel",
-  "item.modernfoundry.molten_nickel_bucket": "Ergimiş Nikel Kovası",
 
-  "block.modernfoundry.molten_zinc_fluid": "Ergimiş Çinko",
-  "fluid.modernfoundry.molten_zinc": "Ergimiş Çinko",
-  "fluid.modernfoundry.flowing_molten_zinc": "Akan Ergimiş Çinko",
-  "item.modernfoundry.molten_zinc_bucket": "Ergimiş Çinko Kovası",
 
-  "block.modernfoundry.molten_platinum_fluid": "Ergimiş Platin",
-  "fluid.modernfoundry.molten_platinum": "Ergimiş Platin",
-  "fluid.modernfoundry.flowing_molten_platinum": "Akan Ergimiş Platin",
-  "item.modernfoundry.molten_platinum_bucket": "Ergimiş Platin Kovası",
 
-  "block.modernfoundry.molten_tungsten_fluid": "Ergimiş Volfram",
-  "fluid.modernfoundry.molten_tungsten": "Ergimiş Volfram",
-  "fluid.modernfoundry.flowing_molten_tungsten": "Akan Ergimiş Volfram",
-  "item.modernfoundry.molten_tungsten_bucket": "Ergimiş Volfram Kovası",
 
-  "block.modernfoundry.molten_osmium_fluid": "Ergimiş Osmiyum",
-  "fluid.modernfoundry.molten_osmium": "Ergimiş Osmiyum",
-  "fluid.modernfoundry.flowing_molten_osmium": "Akan Ergimiş Osmiyum",
-  "item.modernfoundry.molten_osmium_bucket": "Ergimiş Osmiyum Kovası",
 
-  "block.modernfoundry.molten_uranium_fluid": "Ergimiş Uranyum",
-  "fluid.modernfoundry.molten_uranium": "Ergimiş Uranyum",
-  "fluid.modernfoundry.flowing_molten_uranium": "Akan Ergimiş Uranyum",
-  "item.modernfoundry.molten_uranium_bucket": "Ergimiş Uranyum Kovası",
 
   "_comment": "Savaş Alaşımları",
 
-  "block.modernfoundry.molten_bronze_fluid": "Ergimiş Tunç",
-  "fluid.modernfoundry.molten_bronze": "Ergimiş Tunç",
-  "fluid.modernfoundry.flowing_molten_bronze": "Akan Ergimiş Tunç",
-  "item.modernfoundry.molten_bronze_bucket": "Ergimiş Tunç Kovası",
 
-  "block.modernfoundry.molten_brass_fluid": "Ergimiş Pirinç",
-  "fluid.modernfoundry.molten_brass": "Ergimiş Pirinç",
-  "fluid.modernfoundry.flowing_molten_brass": "Akan Ergimiş Pirinç",
-  "item.modernfoundry.molten_brass_bucket": "Ergimiş Pirinç Kovası",
 
-  "block.modernfoundry.molten_electrum_fluid": "Ergimiş Elektrum",
-  "fluid.modernfoundry.molten_electrum": "Ergimiş Elektrum",
-  "fluid.modernfoundry.flowing_molten_electrum": "Akan Ergimiş Elektrum",
-  "item.modernfoundry.molten_electrum_bucket": "Ergimiş Elektrum Kovası",
 
-  "block.modernfoundry.molten_invar_fluid": "Ergimiş İnvar",
-  "fluid.modernfoundry.molten_invar": "Ergimiş İnvar",
-  "fluid.modernfoundry.flowing_molten_invar": "Akan Ergimiş İnvar",
-  "item.modernfoundry.molten_invar_bucket": "Ergimiş İnvar Kovası",
 
-  "block.modernfoundry.molten_constantan_fluid": "Ergimiş Konstantan",
-  "fluid.modernfoundry.molten_constantan": "Ergimiş Konstantan",
-  "fluid.modernfoundry.flowing_molten_constantan": "Akan Ergimiş Konstantan",
-  "item.modernfoundry.molten_constantan_bucket": "Ergimiş Konstantan Kovası",
 
-  "block.modernfoundry.molten_pewter_fluid": "Ergimiş Püta",
-  "fluid.modernfoundry.molten_pewter": "Ergimiş Püta",
-  "fluid.modernfoundry.flowing_molten_pewter": "Akan Ergimiş Püta",
-  "item.modernfoundry.molten_pewter_bucket": "Ergimiş Püta Kovası",
 
   "block.modernfoundry.molten_steel_fluid": "Ergimiş Çelik",
   "fluid.modernfoundry.molten_steel": "Ergimiş Çelik",
@@ -721,32 +653,12 @@
 
   "_comment": "Thermal Alaşımları",
 
-  "block.modernfoundry.molten_enderium_fluid": "Ergimiş Enderyum",
-  "fluid.modernfoundry.molten_enderium": "Ergimiş Enderyum",
-  "fluid.modernfoundry.flowing_molten_enderium": "Akan Ergimiş Enderyum",
-  "item.modernfoundry.molten_enderium_bucket": "Ergimiş Enderyum Kovası",
 
-  "block.modernfoundry.molten_lumium_fluid": "Ergimiş Pırılyum",
-  "fluid.modernfoundry.molten_lumium": "Ergimiş Pırılyum",
-  "fluid.modernfoundry.flowing_molten_lumium": "Akan Ergimiş Pırılyum",
-  "item.modernfoundry.molten_lumium_bucket": "Ergimiş Pırılyum Kovası",
 
-  "block.modernfoundry.molten_signalum_fluid": "Ergimiş Uyaryum",
-  "fluid.modernfoundry.molten_signalum": "Ergimiş Uyaryum",
-  "fluid.modernfoundry.flowing_molten_signalum": "Akan Ergimiş Uyaryum",
-  "item.modernfoundry.molten_signalum_bucket": "Ergimiş Uyaryum Kovası",
 
   "_comment": "Mekanism Alaşımları",
 
-  "block.modernfoundry.molten_refined_glowstone_fluid": "Ergimiş İşlenmiş Işık Taşı",
-  "fluid.modernfoundry.molten_refined_glowstone": "Ergimiş İşlenmiş Işık Taşı",
-  "fluid.modernfoundry.flowing_molten_refined_glowstone": "Akan Ergimiş İşlenmiş Işık Taşı",
-  "item.modernfoundry.molten_refined_glowstone_bucket": "Ergimiş İşlenmiş Işık Taşı Kovası",
 
-  "block.modernfoundry.molten_refined_obsidian_fluid": "Ergimiş İşlenmiş Obsidyen",
-  "fluid.modernfoundry.molten_refined_obsidian": "Ergimiş İşlenmiş Obsidyen",
-  "fluid.modernfoundry.flowing_molten_refined_obsidian": "Akan Ergimiş İşlenmiş Obsidyen",
-  "item.modernfoundry.molten_refined_obsidian_bucket": "Ergimiş İşlenmiş Obsidiyen Kovası",
 
 
   "_comment": "Modern Foundry Ivır Zıvırları",

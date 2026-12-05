@@ -679,10 +679,6 @@
   "item.modernfoundry.molten_ender_bucket": "Відро розтопленого ендеру",
   "fluid.modernfoundry.molten_ender.fluid_effect": "Розміщення блоків перетворює слизовий посох на будівельну паличку.",
 
-  "block.modernfoundry.molten_porcelain_fluid": "Розтоплена порцеляна",
-  "fluid.modernfoundry.molten_porcelain": "Розтоплена порцеляна",
-  "fluid.modernfoundry.flowing_molten_porcelain": "Зріджена розтоплена порцеляна",
-  "item.modernfoundry.molten_porcelain_bucket": "Відро розтопленої порцеляни",
 
   "_comment": "Ores",
 
@@ -789,116 +785,26 @@
 
   "_comment": "Compat Ores",
 
-  "block.modernfoundry.molten_tin_fluid": "Розтоплене олово",
-  "fluid.modernfoundry.molten_tin": "Розтоплене олово",
-  "fluid.modernfoundry.flowing_molten_tin": "Зріджене розтоплене олово",
-  "item.modernfoundry.molten_tin_bucket": "Відро розтопленого олова",
-  "fluid.modernfoundry.molten_tin.fluid_effect": "Кажуть, що морква корисна для очей, але розтоплене олово ще краще.",
 
-  "block.modernfoundry.molten_aluminum_fluid": "Розтоплений алюміній",
-  "fluid.modernfoundry.molten_aluminum": "Розтоплений алюміній",
-  "fluid.modernfoundry.flowing_molten_aluminum": "Зріджений розтоплений алюміній",
-  "item.modernfoundry.molten_aluminum_bucket": "Відро розтопленого алюмінію",
-  "fluid.modernfoundry.molten_aluminum.fluid_effect": "Розтоплений алюміній схожий на молоко, але агресивний. Ідеально підходить для бою, коли у ваших супротивників забагато ефектів.",
 
-  "block.modernfoundry.molten_lead_fluid": "Розтоплений свинець",
-  "fluid.modernfoundry.molten_lead": "Розтоплений свинець",
-  "fluid.modernfoundry.flowing_molten_lead": "Зріджений розтоплений свинець",
-  "item.modernfoundry.molten_lead_bucket": "Відро розтопленого свинцю",
-  "fluid.modernfoundry.molten_lead.fluid_effect": "Розтоплений свинець трохи посилює ваші атаки, якщо ви готові почекати. Тільки не заливайте його в свої штани.",
 
-  "block.modernfoundry.molten_silver_fluid": "Розтоплене срібло",
-  "fluid.modernfoundry.molten_silver": "Розтоплене срібло",
-  "fluid.modernfoundry.flowing_molten_silver": "Зріджене розтоплене срібло",
-  "item.modernfoundry.molten_silver_bucket": "Відро розтопленого срібла",
-  "fluid.modernfoundry.molten_silver.fluid_effect": "Розтоплене срібло виводить токсини, не позбавляючи корисних ефектів.",
 
-  "block.modernfoundry.molten_nickel_fluid": "Розтоплений нікель",
-  "fluid.modernfoundry.molten_nickel": "Розтоплений нікель",
-  "fluid.modernfoundry.flowing_molten_nickel": "Зріджений розтоплений нікель",
-  "item.modernfoundry.molten_nickel_bucket": "Відро розтопленого нікелю",
-  "fluid.modernfoundry.molten_nickel.fluid_effect": "Розтоплений нікель дає змогу завдавати шкоди ворогам і зменшувати ризик відплати, що ж тут не любити?",
 
-  "block.modernfoundry.molten_zinc_fluid": "Розтоплений цинк",
-  "fluid.modernfoundry.molten_zinc": "Розтоплений цинк",
-  "fluid.modernfoundry.flowing_molten_zinc": "Зріджений розтоплений цинк",
-  "item.modernfoundry.molten_zinc_bucket": "Відро розтопленого цинку",
-  "fluid.modernfoundry.molten_zinc.fluid_effect": "Розтоплений цинк, ймовірно, не найкращий вибір для прискорення, але можливо, швидкість злякає суперника.",
 
-  "block.modernfoundry.molten_platinum_fluid": "Розтоплена платина",
-  "fluid.modernfoundry.molten_platinum": "Розтоплена платина",
-  "fluid.modernfoundry.flowing_molten_platinum": "Зріджена розтоплена платина",
-  "item.modernfoundry.molten_platinum_bucket": "Відро розтопленої платини",
-  "fluid.modernfoundry.molten_platinum.fluid_effect": "Не впевнений, навіщо розтоплена ​​платина уповільнює швидкість добування ваших ворогів, але ви, ймовірно, можете розібратися, як це працює.",
 
-  "block.modernfoundry.molten_tungsten_fluid": "Розтоплений вольфрам",
-  "fluid.modernfoundry.molten_tungsten": "Розтоплений вольфрам",
-  "fluid.modernfoundry.flowing_molten_tungsten": "Зріджений розтоплений вольфрам",
-  "item.modernfoundry.molten_tungsten_bucket": "Відро розтопленого вольфраму",
-  "fluid.modernfoundry.molten_tungsten.fluid_effect": "Розтоплений вольфрам — один із найважчих металів, сподіваємося, він трохи сповільнить ваших ворогів.",
 
-  "block.modernfoundry.molten_osmium_fluid": "Розтоплений осмій",
-  "fluid.modernfoundry.molten_osmium": "Розтоплений осмій",
-  "fluid.modernfoundry.flowing_molten_osmium": "Зріджений розтоплений осмій",
-  "item.modernfoundry.molten_osmium_bucket": "Відро розтопленого осмію",
-  "fluid.modernfoundry.molten_osmium.fluid_effect": "Розтоплений осмій тримає ворогів нерухомими для подальшого удару.",
 
-  "block.modernfoundry.molten_uranium_fluid": "Розтоплений уран",
-  "fluid.modernfoundry.molten_uranium": "Розтоплений уран",
-  "fluid.modernfoundry.flowing_molten_uranium": "Зріджений розтоплений уран",
-  "item.modernfoundry.molten_uranium_bucket": "Відро розтопленого урану",
-  "fluid.modernfoundry.molten_uranium.fluid_effect": "Радіоактивний розпад розтопленого урану небезпечний для перебування поруч, тому скидайте його на своїх ворогів.",
 
-  "block.modernfoundry.molten_chromium_fluid": "Розтоплений хром",
-  "fluid.modernfoundry.molten_chromium": "Розплавлений хром",
-  "fluid.modernfoundry.flowing_molten_chromium": "Зріджений розтоплений хром",
-  "item.modernfoundry.molten_chromium_bucket": "Відро розтопленого хрому",
-  "fluid.modernfoundry.molten_chromium.fluid_effect": "Якби Везіння було дійсно корисним ефектом, ця рідина дуже сталася б у пригоді!",
 
-  "block.modernfoundry.molten_cadmium_fluid": "Розтоплений кадмій",
-  "fluid.modernfoundry.molten_cadmium": "Розтоплений кадмій",
-  "fluid.modernfoundry.flowing_molten_cadmium": "Зріджений розтоплений кадмій",
-  "item.modernfoundry.molten_cadmium_bucket": "Відро розтопленого кадмію",
-  "fluid.modernfoundry.molten_cadmium.fluid_effect": "Ідеально для підводних бійок.",
 
 
   "_comment": "Compat Alloys",
 
-  "block.modernfoundry.molten_bronze_fluid": "Розтоплена бронза",
-  "fluid.modernfoundry.molten_bronze": "Розтоплена бронза",
-  "fluid.modernfoundry.flowing_molten_bronze": "Зріджена розтоплена бронза",
-  "item.modernfoundry.molten_bronze_bucket": "Відро розтопленої бронзи",
-  "fluid.modernfoundry.molten_bronze.fluid_effect": "Розтоплена ​​бронза – ідеальна темно-коричнева суміш, коли потрібно триматися подалі від битв та відлякувати фантомів.",
 
-  "block.modernfoundry.molten_brass_fluid": "Розтоплена латунь",
-  "fluid.modernfoundry.molten_brass": "Розтоплена латунь",
-  "fluid.modernfoundry.flowing_molten_brass": "Зріджена розтоплена латунь",
-  "item.modernfoundry.molten_brass_bucket": "Відро розтопленої латуні",
-  "fluid.modernfoundry.molten_brass.fluid_effect": "Розтоплена ​​латунь допомагає вам протистояти жару, а другий ковток безплатний, якщо ви правильно розрахуєте час.",
 
-  "block.modernfoundry.molten_electrum_fluid": "Розтоплений електрум",
-  "fluid.modernfoundry.molten_electrum": "Розтоплений електрум",
-  "fluid.modernfoundry.flowing_molten_electrum": "Зріджений розтоплений електрум",
-  "item.modernfoundry.molten_electrum_bucket": "Відро розтопленого електруму",
-  "fluid.modernfoundry.molten_electrum.fluid_effect": "Розтоплений електрум чудово підходить, коли вам потрібно швидко покопати з обмеженим бюджетом.",
 
-  "block.modernfoundry.molten_invar_fluid": "Розтоплений інвар",
-  "fluid.modernfoundry.molten_invar": "Розтоплений інвар",
-  "fluid.modernfoundry.flowing_molten_invar": "Зріджений розтоплений інвар",
-  "item.modernfoundry.molten_invar_bucket": "Відро розтопленого інвару",
-  "fluid.modernfoundry.molten_invar.fluid_effect": "Розтоплений інвар може бути корисним, якщо ви намагаєтеся з'їсти цей потужний торт, але в іншому це дивна рідина.",
 
-  "block.modernfoundry.molten_constantan_fluid": "Розтоплений константан",
-  "fluid.modernfoundry.molten_constantan": "Розтоплений константан",
-  "fluid.modernfoundry.flowing_molten_constantan": "Зріджений розтоплений константан",
-  "item.modernfoundry.molten_constantan_bucket": "Відро розтопленого константану",
-  "fluid.modernfoundry.molten_constantan.fluid_effect": "Розтоплений константан, можливо, корисний проти людей, але не так сильно проти монстрів.",
 
-  "block.modernfoundry.molten_pewter_fluid": "Розтоплений п'ютер",
-  "fluid.modernfoundry.molten_pewter": "Розтоплений п'ютер",
-  "fluid.modernfoundry.flowing_molten_pewter": "Зріджений розтоплений п'ютер",
-  "item.modernfoundry.molten_pewter_bucket": "Відро розтопленого п'ютеру",
-  "fluid.modernfoundry.molten_pewter.fluid_effect": "Розтоплене олово, ймовірно, менш ризиковане, ніж отрута, для підвищення сили, але не набагато.",
 
   "block.modernfoundry.molten_steel_fluid": "Розтоплена сталь",
   "fluid.modernfoundry.molten_steel": "Розтоплена сталь",
@@ -908,70 +814,21 @@
 
   "_comment": "Thermal Alloys",
 
-  "block.modernfoundry.molten_enderium_fluid": "Розтоплений ендерій",
-  "fluid.modernfoundry.molten_enderium": "Розтоплений ендерій",
-  "fluid.modernfoundry.flowing_molten_enderium": "Зріджений розтоплений ендерій",
-  "item.modernfoundry.molten_enderium_bucket": "Відро розтопленого ендерію",
-  "fluid.modernfoundry.molten_enderium.fluid_effect": "Розтоплений ендерій ідеально підходить як зброя, що не дає ворогам телепортуватися під час бою.",
 
-  "block.modernfoundry.molten_lumium_fluid": "Розтоплений люмій",
-  "fluid.modernfoundry.molten_lumium": "Розтоплений люмій",
-  "fluid.modernfoundry.flowing_molten_lumium": "Зріджений розтоплений люмій",
-  "item.modernfoundry.molten_lumium_bucket": "Відро розтопленого люмію",
-  "fluid.modernfoundry.molten_lumium.fluid_effect": "Розтоплений люмій використовується або для того, щоб не зводити ока з цілі, або для швидкої, але очевидної втечі.",
 
-  "block.modernfoundry.molten_signalum_fluid": "Розтоплений сигналум",
-  "fluid.modernfoundry.molten_signalum": "Розтоплений сигналум",
-  "fluid.modernfoundry.flowing_molten_signalum": "Зріджений розтоплений сигналум",
-  "item.modernfoundry.molten_signalum_bucket": "Відро розтопленого сигналуму",
 
   "_comment": "Mekanism Alloys",
 
-  "block.modernfoundry.molten_refined_glowstone_fluid": "Розтоплений очищений світлокамінь",
-  "fluid.modernfoundry.molten_refined_glowstone": "Розтоплений очищений світлокамінь",
-  "fluid.modernfoundry.flowing_molten_refined_glowstone": "Зріджений розтоплений очищений світлокамінь",
-  "item.modernfoundry.molten_refined_glowstone_bucket": "Відро розтопленого очищеного світлокаменю",
-  "fluid.modernfoundry.molten_refined_glowstone.fluid_effect": "Розтоплений очищений світлокамінь чудово підходить для відстеження цілей без значних втрат.",
 
-  "block.modernfoundry.molten_refined_obsidian_fluid": "Розтоплений очищений обсидіан",
-  "fluid.modernfoundry.molten_refined_obsidian": "Розтоплений очищений обсидіан",
-  "fluid.modernfoundry.flowing_molten_refined_obsidian": "Зріджений розтоплений очищений обсидіан",
-  "item.modernfoundry.molten_refined_obsidian_bucket": "Відро розтопленого очищеного обсидіану",
-  "fluid.modernfoundry.molten_refined_obsidian.fluid_effect": "Розтоплений очищений обсидіан максимізує шкоду проти броньованих цілей.",
 
   "_comment": "Cosmere Alloys",
 
-  "block.modernfoundry.molten_nicrosil_fluid": "Розтоплений нікросил",
-  "fluid.modernfoundry.molten_nicrosil": "Розтоплений нікросил",
-  "fluid.modernfoundry.flowing_molten_nicrosil": "Зріджений розтоплений нікросил",
-  "item.modernfoundry.molten_nicrosil_bucket": "Відро розтопленого нікросилу",
-  "fluid.modernfoundry.molten_nicrosil.fluid_effect": "Нікросил має вроджену магічну силу, здається марною тратою часу використовувати його так.",
 
-  "block.modernfoundry.molten_duralumin_fluid": "Розтоплений дюралюмін",
-  "fluid.modernfoundry.molten_duralumin": "Розтоплений дюралюмін",
-  "fluid.modernfoundry.flowing_molten_duralumin": "Зріджений розтоплений дюралюмін",
-  "item.modernfoundry.molten_duralumin_bucket": "Відро розтопленого дюралюміну",
-  "fluid.modernfoundry.molten_duralumin.fluid_effect": "Від'єднує вас від світу.",
 
-  "block.modernfoundry.molten_bendalloy_fluid": "Розтоплений гнучкосплав",
-  "fluid.modernfoundry.molten_bendalloy": "Розтоплений гнучкосплав",
-  "fluid.modernfoundry.flowing_molten_bendalloy": "Зріджений розтоплений гнучкосплав",
-  "item.modernfoundry.molten_bendalloy_bucket": "Відро розтопленого гнучкосплаву",
-  "fluid.modernfoundry.molten_bendalloy.fluid_effect": "Ідеальна закуска посеред битви.",
 
   "_comment": "Twilight Forest Alloys",
 
-  "block.modernfoundry.molten_steeleaf": "Розтоплений сталелист",
-  "fluid.modernfoundry.molten_steeleaf": "Розтоплений сталелист",
-  "fluid.modernfoundry.flowing_molten_steeleaf": "Зріджений розтоплений сталелист",
-  "item.modernfoundry.molten_steeleaf_bucket": "Відро розтопленого сталелисту",
-  "fluid.modernfoundry.molten_steeleaf.fluid_effect": "Корисно як для вас, так і для вашої цілі отримати максимум досвіду.",
 
-  "block.modernfoundry.fiery_liquid": "Вогняна рідина",
-  "fluid.modernfoundry.fiery_liquid": "Вогняна рідина",
-  "fluid.modernfoundry.flowing_fiery_liquid": "Зріджена вогняна рідина",
-  "item.modernfoundry.fiery_liquid_bucket": "Відро вогняної рідини",
-  "fluid.modernfoundry.fiery_liquid.fluid_effect": "Ви можете подумати, що це просто фантастична пропозиція — стільки додаткових злитків! Але пам'ятайте: мерці не розказують казки.",
 
 
   "_comment": "Fluid effect contents",

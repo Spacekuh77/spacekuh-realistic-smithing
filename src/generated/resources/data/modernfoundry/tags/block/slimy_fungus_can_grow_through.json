@@ -23,10 +23,6 @@
     "minecraft:moss_carpet",
     "minecraft:big_dripleaf",
     "minecraft:big_dripleaf_stem",
-    "minecraft:small_dripleaf",
-    "modernfoundry:ichor_slime_tall_grass",
-    "modernfoundry:blood_slime_tall_grass",
-    "modernfoundry:ichor_slime_fern",
-    "modernfoundry:blood_slime_fern"
+    "minecraft:small_dripleaf"
   ]
 }

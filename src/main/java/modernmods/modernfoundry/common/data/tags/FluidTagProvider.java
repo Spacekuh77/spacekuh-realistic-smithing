@@ -57,6 +57,7 @@ public class FluidTagProvider extends FluidTagsProvider {
     fluidTag(TinkerFluids.moltenCobalt);
     fluidTag(TinkerFluids.moltenSteel);
     fluidTag(TinkerFluids.moltenDebris);
+    fluidTag(TinkerFluids.moltenDiamondAlloy);
     // alloys
     fluidTag(TinkerFluids.moltenSlimesteel);
     fluidTag(TinkerFluids.moltenAmethystBronze);

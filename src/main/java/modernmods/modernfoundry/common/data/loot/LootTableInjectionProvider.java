@@ -10,8 +10,6 @@ import net.minecraft.world.level.storage.loot.functions.LootItemConditionalFunct
 import net.minecraft.world.level.storage.loot.functions.SetItemCountFunction;
 import net.minecraft.world.level.storage.loot.functions.SetItemDamageFunction;
 import net.minecraft.world.level.storage.loot.providers.number.UniformGenerator;
-import net.neoforged.neoforge.common.conditions.ICondition;
-import net.neoforged.neoforge.common.conditions.ModLoadedCondition;
 import net.neoforged.neoforge.fluids.FluidStack;
 import net.neoforged.neoforge.fluids.FluidType;
 import modernmods.hilt.data.predicate.IJsonPredicate;
@@ -20,7 +18,6 @@ import modernmods.hilt.loot.LootTableInjection;
 import modernmods.hilt.loot.function.SetFluidLootFunction;
 import modernmods.modernfoundry.TConstruct;
 import modernmods.modernfoundry.common.TinkerTags;
-import modernmods.modernfoundry.common.data.FakeRegistryEntry;
 import modernmods.modernfoundry.common.json.ConfigEnabledCondition;
 import modernmods.modernfoundry.fluids.TinkerFluids;
 import modernmods.modernfoundry.library.json.loot.AddToolDataFunction;
@@ -74,75 +71,6 @@ public class LootTableInjectionProvider extends AbstractLootTableInjectionProvid
                                  .setWeight(8) // same weight as soulspeed boots
                                  .build());
 
-    // spawn chest
-    RandomMaterial randomTier1 = RandomMaterial.random().tier(0, 1).material(includeInLoot).build();
-    RandomMaterial firstWithStat = RandomMaterial.firstWithStat(); // should be wood
-    injectChest("spawn_bonus_chest")
-      .addToPool("main", LootItem.lootTableItem(TinkerTools.handAxe.get())
-                                 .setWeight(2)
-                                 .apply(AddToolDataFunction.builder()
-                                                           .addMaterial(randomTier1)
-                                                           .addMaterial(firstWithStat)
-                                                           .addMaterial(randomTier1))
-                                 .build())
-      .addToPool("pool1", LootItem.lootTableItem(TinkerTools.pickaxe.get())
-                                 .setWeight(2)
-                                 .apply(AddToolDataFunction.builder()
-                                                           .addMaterial(randomTier1)
-                                                           .addMaterial(firstWithStat)
-                                                           .addMaterial(randomTier1))
-                                 .build());
-
-    // ruined portals give a free flint and brick, because you need one of course
-    AddToolDataFunction.Builder buildData = AddToolDataFunction.builder();
-    injectChest("ruined_portal").addToPool("main", LootItem.lootTableItem(TinkerTools.flintAndBrick.get())
-                                                           .apply(buildData)
-                                                           .setWeight(30).build());
-    // nether fortress bridge is another place to get flint and brick
-    injectChest("nether_bridge").addToPool("main", LootItem.lootTableItem(TinkerTools.flintAndBrick.get())
-                                                           .apply(buildData)
-                                                           .setWeight(5).build());
-
-    // frypans just show up in some assorted locations
-    injectChest("simple_dungeon")
-      .addToPool("main", LootItem.lootTableItem(TinkerTools.meltingPan.get())
-                                 .setWeight(10) // about as often as both diamond swords
-                                 .apply(ancientToolData2)
-                                 .build());
-    injectChest("igloo_chest")
-      .addToPool("main", LootItem.lootTableItem(TinkerTools.meltingPan.get())
-                                 .setWeight(2) // common as a stone axe
-                                 .apply(ancientToolData2)
-                                 .build());
-    inject("hero_of_the_armorer", "gameplay/hero_of_the_village/armorer_gift")
-      .addToPool("main", LootItem.lootTableItem(TinkerTools.meltingPan.get())
-                                 .setWeight(1) // 1 in 5 chance of a melting pan compared to the chainmail
-                                 .apply(ancientToolData2)
-                                 .build());
-
-    // find warpicks in pillager outputs, 50% chance to replace the crossbow
-    AddToolDataFunction.Builder ancientToolData3 = AddToolDataFunction.builder().addMaterial(random).addMaterial(random).addMaterial(random);
-    injectChest("pillager_outpost")
-      .addToPool("main", LootItem.lootTableItem(TinkerTools.warPick.get())
-                                 .apply(ancientToolData3)
-                                 .build());
-    // also find them in mineshafts, same pool as iron picks
-    injectChest("abandoned_mineshaft")
-      .addToPool("main", LootItem.lootTableItem(TinkerTools.warPick.get())
-                                 .setWeight(5) // about as often as both diamond swords
-                                 .apply(ancientToolData3)
-                                 .build());
-    injectChest("woodland_mansion")
-      .addToPool("main", LootItem.lootTableItem(TinkerTools.warPick.get())
-                                 .setWeight(10) // about as often as both diamond swords
-                                 .apply(ancientToolData3)
-                                 .build());
-    inject("hero_of_the_weaponsmith", "gameplay/hero_of_the_village/weaponsmith_gift")
-      .addToPool("main", LootItem.lootTableItem(TinkerTools.warPick.get())
-                                 .setWeight(1) // makes it a 1 in 4 chance of a war pick
-                                 .apply(ancientToolData3)
-                                 .build());
-
     LootTableInjection.Builder bastion = injectChest("bastion_treasure")
       .addToPool("main", LootItem.lootTableItem(TinkerTools.battlesign.get())
                                  .setWeight(12) // about as often as both diamond swords
@@ -166,6 +94,7 @@ public class LootTableInjectionProvider extends AbstractLootTableInjectionProvid
     }
 
     // swashers are found in the ocean in all sorts of places, maybe there were pirates once
+    AddToolDataFunction.Builder ancientToolData3 = AddToolDataFunction.builder().addMaterial(random).addMaterial(random).addMaterial(random);
     LootItemConditionalFunction.Builder<?> setFluid = SetFluidLootFunction.builder(new FluidStack(Fluids.LAVA, FluidType.BUCKET_VOLUME));
     injectChest("buried_treasure")
       .addToPool("pool3", LootItem.lootTableItem(TinkerTools.swasher.get())
@@ -193,16 +122,6 @@ public class LootTableInjectionProvider extends AbstractLootTableInjectionProvid
         .apply(ancientToolData2)
         .build());
 
-    // twilight forest - minotaur axe
-    String tf = "twilightforest";
-    ICondition tfLoaded = new ModLoadedCondition(tf);
-    LootPoolEntryContainer minotaurAxe = LootItem.lootTableItem(FakeRegistryEntry.item(TinkerTools.minotaurAxe.getId()))
-      .setWeight(1) // TF tends to use 1 for its weight
-      .apply(ancientToolData3)
-      .build();
-    inject("labyrinth_room", ResourceLocation.fromNamespaceAndPath(tf, "chests/labyrinth_room"), tfLoaded)
-      .addToPool("pool1", minotaurAxe)
-      .addToPool("pool2", minotaurAxe);
   }
 
   @Override

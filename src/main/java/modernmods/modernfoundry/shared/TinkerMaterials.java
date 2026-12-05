@@ -16,6 +16,7 @@ import modernmods.hilt.registration.object.FenceBuildingBlockObject;
 import modernmods.hilt.registration.object.ItemObject;
 import modernmods.hilt.registration.object.MetalItemObject;
 import modernmods.modernfoundry.common.TinkerModule;
+import modernmods.modernfoundry.common.config.Config;
 import modernmods.modernfoundry.library.json.predicate.material.MaterialDefinitionPredicate;
 import modernmods.modernfoundry.library.json.predicate.material.MaterialHasPartPredicate;
 import modernmods.modernfoundry.library.json.predicate.material.MaterialIdPredicate;
@@ -25,11 +26,14 @@ import modernmods.modernfoundry.library.json.predicate.material.MaterialTierPred
 import modernmods.modernfoundry.library.json.predicate.material.MaterialVariantPredicate;
 import modernmods.modernfoundry.library.recipe.ingredient.MaterialIngredient;
 import modernmods.modernfoundry.library.recipe.ingredient.MaterialValueIngredient;
+import modernmods.modernfoundry.library.materials.MaterialRegistry;
+import modernmods.modernfoundry.library.materials.definition.MaterialId;
 import modernmods.modernfoundry.shared.block.KnightMetalBlock;
 import modernmods.modernfoundry.shared.block.OrientableBlock;
 import modernmods.modernfoundry.shared.block.SlimesteelBlock;
 import modernmods.modernfoundry.tools.TinkerToolParts;
 import modernmods.modernfoundry.tools.data.material.MaterialIds;
+import modernmods.modernfoundry.tools.stats.HeadMaterialStats;
 
 import java.util.function.Consumer;
 
@@ -95,35 +99,23 @@ public final class TinkerMaterials extends TinkerModule {
 
   /** Adds all relevant items to the creative tab, called by general tab */
   public static void addTabItems(ItemDisplayParameters itemDisplayParameters, Output output) {
-    // non-metals
-    // necrotic bone is in world
-    output.accept(venombone);
-    output.accept(blazingBone);
-    acceptIfMaterial(output, necroniumBone, MaterialIds.necronium);
-    accept(output, nahuatl);
-    accept(output, blazewood);
-
     // natural ores
-    output.accept(copperNugget);
-    accept(output, cobalt);
-    accept(output, steel);
+    if (shouldShowToolMaterial(MaterialIds.copper)) output.accept(copperNugget);
+    acceptToolMetal(output, cobalt, MaterialIds.cobalt);
+    acceptToolMetal(output, steel, MaterialIds.steel);
     output.accept(debrisNugget);
     // mod alloys
-    accept(output, slimesteel);
-    accept(output, amethystBronze);
-    accept(output, roseGold);
-    accept(output, pigIron);
-    accept(output, cinderslime);
-    accept(output, queensSlime);
-    accept(output, manyullyn);
-    accept(output, hepatizon);
+    acceptToolMetal(output, slimesteel, MaterialIds.slimesteel);
+    acceptToolMetal(output, amethystBronze, MaterialIds.amethystBronze);
+    acceptToolMetal(output, roseGold, MaterialIds.roseGold);
+    acceptToolMetal(output, pigIron, MaterialIds.pigIron);
+    acceptToolMetal(output, cinderslime, MaterialIds.cinderslime);
+    acceptToolMetal(output, queensSlime, MaterialIds.queensSlime);
+    acceptToolMetal(output, manyullyn, MaterialIds.manyullyn);
+    acceptToolMetal(output, hepatizon, MaterialIds.hepatizon);
     output.accept(netheriteNugget);
-    accept(output, knightmetal);
-    accept(output, knightslime);
-    // fake storage items make more sense here than tool parts
-    Consumer<ItemStack> consumer = output::accept;
-    TinkerToolParts.fakeIngot.get().addVariants(consumer, "");
-    TinkerToolParts.fakeStorageBlockItem.get().addVariants(consumer, "");
+    acceptToolMetal(output, knightmetal, MaterialIds.knightmetal);
+    acceptToolMetal(output, knightslime, MaterialIds.knightslime);
     // future: soulsteel
   }
 
@@ -132,5 +124,15 @@ public final class TinkerMaterials extends TinkerModule {
     output.accept(metal.getIngot());
     output.accept(metal.getNugget());
     output.accept(metal.get());
+  }
+
+  private static void acceptToolMetal(Output output, MetalItemObject metal, MaterialId material) {
+    if (shouldShowToolMaterial(material)) accept(output, metal);
+  }
+
+  /** Returns whether this material has a registered tool head, unless the creative-tab filter is disabled. */
+  public static boolean shouldShowToolMaterial(MaterialId material) {
+    return !Config.CLIENT.onlyShowToolMaterialsInCreativeTab.get()
+      || (MaterialRegistry.isFullyLoaded() && HeadMaterialStats.ID.canUseMaterial(material));
   }
 }

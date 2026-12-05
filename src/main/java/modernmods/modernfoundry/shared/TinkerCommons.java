@@ -93,7 +93,7 @@ public final class TinkerCommons extends TinkerModule {
   /** Creative tab for general items, or those that lack another tab */
   public static final DeferredHolder<? super CreativeModeTab, CreativeModeTab> tabGeneral = CREATIVE_TABS.register(
     "general", () -> CreativeModeTab.builder().title(TConstruct.makeTranslation("itemGroup", "general"))
-                                    .icon(() -> new ItemStack(TinkerCommons.materialsAndYou))
+                                    .icon(() -> new ItemStack(TinkerCommons.punySmelting))
                                     .displayItems(TinkerCommons::addTabItems)
                                     .build());
 
@@ -231,31 +231,11 @@ public final class TinkerCommons extends TinkerModule {
 
   /** Adds all relevant items to the creative tab */
   private static void addTabItems(ItemDisplayParameters itemDisplayParameters, CreativeModeTab.Output output) {
-    // tables
-    TinkerTables.addTabItems(itemDisplayParameters, output);
-
     // books
-    output.accept(materialsAndYou);
     output.accept(punySmelting);
     output.accept(mightySmelting);
-    output.accept(tinkersGadgetry);
     output.accept(fantasticFoundry);
-    output.accept(encyclopedia);
 
-    // food
-    output.accept(bacon);
-    output.accept(jeweledApple);
-    output.accept(cheeseIngot);
-    output.accept(cheeseBlock);
-
-    // glass
-    output.accept(clearGlass);
-    accept(output, clearStainedGlass);
-    output.accept(clearTintedGlass);
-    output.accept(soulGlass);
-    output.accept(clearGlassPane);
-    accept(output, clearStainedGlassPane);
-    output.accept(soulGlassPane);
     // bars
     output.accept(goldBars);
     output.accept(obsidianPane);
@@ -268,8 +248,6 @@ public final class TinkerCommons extends TinkerModule {
 
     // slimeballs are in world
 
-    TinkerGadgets.addTabItems(itemDisplayParameters, output);
     TinkerMaterials.addTabItems(itemDisplayParameters, output);
-    TinkerModifiers.addTabItems(itemDisplayParameters, output);
   }
 }

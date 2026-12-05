@@ -491,10 +491,6 @@
   "fluid.modernfoundry.flowing_molten_ender": "Ender Fundido Fluyendo",
   "item.modernfoundry.molten_ender_bucket": "Cubo de Ender Fundido",
 
-  "block.modernfoundry.molten_porcelain_fluid": "Porcelana Fundida",
-  "fluid.modernfoundry.molten_porcelain": "Porcelana Fundida",
-  "fluid.modernfoundry.flowing_molten_porcelain": "Porcelana Fundida Fluyendo",
-  "item.modernfoundry.molten_porcelain_bucket": "Cubo de Porcelana Fundida",
 
   "_comment": "Minerales",
 
@@ -579,86 +575,22 @@
 
   "_comment": "Minerales Compatibles",
 
-  "block.modernfoundry.molten_tin_fluid": "Estaño Fundido",
-  "fluid.modernfoundry.molten_tin": "Estaño Fundido",
-  "fluid.modernfoundry.flowing_molten_tin": "Estaño Fundido Fluyendo",
-  "item.modernfoundry.molten_tin_bucket": "Cubo de Estaño Fundido",
 
-  "block.modernfoundry.molten_aluminum_fluid": "Aluminio Fundido",
-  "fluid.modernfoundry.molten_aluminum": "Aluminio Fundido",
-  "fluid.modernfoundry.flowing_molten_aluminum": "Aluminio Fundido Fluyendo",
-  "item.modernfoundry.molten_aluminum_bucket": "Cubo de Aluminio Fundido",
-  "block.modernfoundry.molten_lead_fluid": "Plomo Fundido",
-  "fluid.modernfoundry.molten_lead": "Plomo Fundido",
-  "fluid.modernfoundry.flowing_molten_lead": "Plomo Fundido Fluyente",
-  "item.modernfoundry.molten_lead_bucket": "Cubo de Plomo Fundido",
 
-  "block.modernfoundry.molten_silver_fluid": "Plata Fundida",
-  "fluid.modernfoundry.molten_silver": "Plata Fundida",
-  "fluid.modernfoundry.flowing_molten_silver": "Plata Fundida Fluyente",
-  "item.modernfoundry.molten_silver_bucket": "Cubo de Plata Fundida",
 
-  "block.modernfoundry.molten_nickel_fluid": "Níquel Fundido",
-  "fluid.modernfoundry.molten_nickel": "Níquel Fundido",
-  "fluid.modernfoundry.flowing_molten_nickel": "Níquel Fundido Fluyente",
-  "item.modernfoundry.molten_nickel_bucket": "Cubo de Níquel Fundido",
 
-  "block.modernfoundry.molten_zinc_fluid": "Zinc Fundido",
-  "fluid.modernfoundry.molten_zinc": "Zinc Fundido",
-  "fluid.modernfoundry.flowing_molten_zinc": "Zinc Fundido Fluyente",
-  "item.modernfoundry.molten_zinc_bucket": "Cubo de Zinc Fundido",
 
-  "block.modernfoundry.molten_platinum_fluid": "Platino Fundido",
-  "fluid.modernfoundry.molten_platinum": "Platino Fundido",
-  "fluid.modernfoundry.flowing_molten_platinum": "Platino Fundido Fluyente",
-  "item.modernfoundry.molten_platinum_bucket": "Cubo de Platino Fundido",
 
-  "block.modernfoundry.molten_tungsten_fluid": "Tungsteno Fundido",
-  "fluid.modernfoundry.molten_tungsten": "Tungsteno Fundido",
-  "fluid.modernfoundry.flowing_molten_tungsten": "Tungsteno Fundido Fluyente",
-  "item.modernfoundry.molten_tungsten_bucket": "Cubo de Tungsteno Fundido",
 
-  "block.modernfoundry.molten_osmium_fluid": "Osmio Fundido",
-  "fluid.modernfoundry.molten_osmium": "Osmio Fundido",
-  "fluid.modernfoundry.flowing_molten_osmium": "Osmio Fundido Fluyente",
-  "item.modernfoundry.molten_osmium_bucket": "Cubo de Osmio Fundido",
 
-  "block.modernfoundry.molten_uranium_fluid": "Uranio Fundido",
-  "fluid.modernfoundry.molten_uranium": "Uranio Fundido",
-  "fluid.modernfoundry.flowing_molten_uranium": "Uranio Fundido Fluyente",
-  "item.modernfoundry.molten_uranium_bucket": "Cubo de Uranio Fundido",
 
   "_comment": "Aleaciones Compatibles",
 
-  "block.modernfoundry.molten_bronze_fluid": "Bronce Fundido",
-  "fluid.modernfoundry.molten_bronze": "Bronce Fundido",
-  "fluid.modernfoundry.flowing_molten_bronze": "Bronce Fundido Fluyente",
-  "item.modernfoundry.molten_bronze_bucket": "Cubo de Bronce Fundido",
 
-  "block.modernfoundry.molten_brass_fluid": "Latón Fundido",
-  "fluid.modernfoundry.molten_brass": "Latón Fundido",
-  "fluid.modernfoundry.flowing_molten_brass": "Latón Fundido Fluyente",
-  "item.modernfoundry.molten_brass_bucket": "Cubo de Latón Fundido",
 
-  "block.modernfoundry.molten_electrum_fluid": "Electrum Fundido",
-  "fluid.modernfoundry.molten_electrum": "Electrum Fundido",
-  "fluid.modernfoundry.flowing_molten_electrum": "Electrum Fundido Fluyente",
-  "item.modernfoundry.molten_electrum_bucket": "Cubo de Electrum Fundido",
 
-  "block.modernfoundry.molten_invar_fluid": "Invar Fundido",
-  "fluid.modernfoundry.molten_invar": "Invar Fundido",
-  "fluid.modernfoundry.flowing_molten_invar": "Invar Fundido Fluyente",
-  "item.modernfoundry.molten_invar_bucket": "Cubo de Invar Fundido",
 
-  "block.modernfoundry.molten_constantan_fluid": "Constantán Fundido",
-  "fluid.modernfoundry.molten_constantan": "Constantán Fundido",
-  "fluid.modernfoundry.flowing_molten_constantan": "Constantán Fundido Fluyente",
-  "item.modernfoundry.molten_constantan_bucket": "Cubo de Constantán Fundido",
 
-  "block.modernfoundry.molten_pewter_fluid": "Peltre Fundido",
-  "fluid.modernfoundry.molten_pewter": "Peltre Fundido",
-  "fluid.modernfoundry.flowing_molten_pewter": "Peltre Fundido Fluyente",
-  "item.modernfoundry.molten_pewter_bucket": "Cubo de Peltre Fundido",
 
   "block.modernfoundry.molten_steel_fluid": "Acero Fundido",
   "fluid.modernfoundry.molten_steel": "Acero Fundido",
@@ -667,32 +599,12 @@
 
   "_comment": "Aleaciones Térmicas",
 
-  "block.modernfoundry.molten_enderium_fluid": "Enderio Fundido",
-  "fluid.modernfoundry.molten_enderium": "Enderio Fundido",
-  "fluid.modernfoundry.flowing_molten_enderium": "Enderio Fundido Fluyente",
-  "item.modernfoundry.molten_enderium_bucket": "Cubo de Enderio Fundido",
 
-  "block.modernfoundry.molten_lumium_fluid": "Lumium Fundido",
-  "fluid.modernfoundry.molten_lumium": "Lumium Fundido",
-  "fluid.modernfoundry.flowing_molten_lumium": "Lumium Fundido Fluyente",
-  "item.modernfoundry.molten_lumium_bucket": "Cubo de Lumium Fundido",
 
-  "block.modernfoundry.molten_signalum_fluid": "Signalum Fundido",
-  "fluid.modernfoundry.molten_signalum": "Signalum Fundido",
-  "fluid.modernfoundry.flowing_molten_signalum": "Signalum Fundido Fluyente",
-  "item.modernfoundry.molten_signalum_bucket": "Cubo de Signalum Fundido",
 
   "_comment": "Aleaciones de Mekanism",
 
-  "block.modernfoundry.molten_refined_glowstone_fluid": "Piedraglón Refinada Fundida",
-  "fluid.modernfoundry.molten_refined_glowstone": "Piedraglón Refinada Fundida",
-  "fluid.modernfoundry.flowing_molten_refined_glowstone": "Piedraglón Refinada Fundida Fluyente",
-  "item.modernfoundry.molten_refined_glowstone_bucket": "Cubo de Piedraglón Refinada Fundida",
 
-  "block.modernfoundry.molten_refined_obsidian_fluid": "Obsidiana Refinada Fundida",
-  "fluid.modernfoundry.molten_refined_obsidian": "Obsidiana Refinada Fundida",
-  "fluid.modernfoundry.flowing_molten_refined_obsidian": "Obsidiana Refinada Fundida Fluyente",
-  "item.modernfoundry.molten_refined_obsidian_bucket": "Cubo de Obsidiana Refinada Fundida",
 
   "_comment": "Gadgets de Tinkers",
 

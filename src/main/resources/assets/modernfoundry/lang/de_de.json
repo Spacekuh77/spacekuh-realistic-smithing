@@ -1,5 +1,5 @@
 {
-  "_comment": "Tinkers Common",
+  "_comment": "Gadget-Fortschritte",
 
   "block.modernfoundry.sky_slime": "Skyslime-Block",
   "block.modernfoundry.sky_slime.tooltip": "Klebt sowohl an Schleim als auch an Honig",
@@ -91,7 +91,7 @@
   "block.modernfoundry.glow": "Glühen",
 
 
-  "__comment": "Erzmetalle",
+  "__comment": "Tier 3 Mod Compat Traits",
 
   "item.modernfoundry.copper_nugget": "Kupfernugget",
 
@@ -105,7 +105,7 @@
   "item.modernfoundry.cobalt_nugget": "Kobalt-Nugget",
 
 
-  "__comment": "Tier-3-Metalle",
+  "__comment": "Tier 3 Mod Compat Traits",
 
   "block.modernfoundry.slimesteel_block": "Slimesteel-Block",
   "item.modernfoundry.slimesteel_ingot": "Schleimstahlbarren",
@@ -120,7 +120,7 @@
   "item.modernfoundry.pig_iron_nugget": "Roheisennugget",
 
 
-  "__comment": "Tier-4-Metalle",
+  "__comment": "Tier 3 Mod Compat Traits",
 
   "block.modernfoundry.manyullyn_block": "Block von Manyullyn",
   "block.modernfoundry.manyullyn_block.tooltip": "Kann als Beacon-Basis verwendet werden",
@@ -147,7 +147,7 @@
   "item.modernfoundry.debris_nugget.tooltip": "Kleiner Splitter aus uraltem Netherit, kann möglicherweise zur Bergung geschmolzen werden",
 
 
-  "__comment": "Tier-5-Metalle",
+  "__comment": "Tier 3 Mod Compat Traits",
 
   "block.modernfoundry.knightslime_block": "Knightslime-Block",
   "item.modernfoundry.knightslime_ingot": "Knightslime-Barren",
@@ -244,35 +244,35 @@
   "item.modernfoundry.copper_can.contents": "Enthält: 1 Barren %s",
 
 
-  "_comment": "Bastelmuster",
+  "_comment": "Gadget-Fortschritte",
 
   "pattern.modernfoundry.repair_kit": "Reparaturset",
 
-  "_comment": "Goldgüsse für kleine Köpfe",
+  "_comment": "Gadget-Fortschritte",
 
   "pattern.modernfoundry.pick_head": "Pickaxtkopf",
   "pattern.modernfoundry.small_axe_head": "Kleiner Axtkopf",
   "pattern.modernfoundry.small_blade": "Kleine Klinge",
   "pattern.modernfoundry.bow_limb": "Bogenglied",
 
-  "_comment": "Goldgüsse für große Köpfe",
+  "_comment": "Gadget-Fortschritte",
 
   "pattern.modernfoundry.hammer_head": "Hammerkopf",
   "pattern.modernfoundry.broad_axe_head": "Breiter Axtkopf",
   "pattern.modernfoundry.broad_blade": "Breite Klinge",
 
-  "_comment": "Goldgüsse binden",
+  "_comment": "Gadget-Fortschritte",
 
   "pattern.modernfoundry.tool_binding": "Werkzeugbindung",
   "pattern.modernfoundry.large_plate": "Große Platte",
 
-  "_comment": "Werkzeuggriff Goldguss",
+  "_comment": "Gadget-Fortschritte",
 
   "pattern.modernfoundry.tool_handle": "Werkzeuggriff",
   "pattern.modernfoundry.tough_handle": "Harter Griff",
 
 
-  "_comment": "Tinkers Goldgüsse",
+  "_comment": "Gadget-Fortschritte",
 
   "item.modernfoundry.blank_cast": "Rohling aus Goldguss",
   "item.modernfoundry.ingot_cast": "Goldguss von Barren",
@@ -287,34 +287,34 @@
 
   "item.modernfoundry.repair_kit_cast": "Reparaturset Goldguss",
 
-  "_comment": "Goldgüsse für kleine Köpfe",
+  "_comment": "Gadget-Fortschritte",
 
   "item.modernfoundry.pick_head_cast": "Pick Head Goldguss",
   "item.modernfoundry.small_axe_head_cast": "Kleiner Axtkopf Goldguss",
   "item.modernfoundry.small_blade_cast": "Kleine Klinge aus Goldguss",
   "item.modernfoundry.bow_limb_cast": "Bogenglied Goldguss",
 
-  "_comment": "Goldgüsse für große Köpfe",
+  "_comment": "Gadget-Fortschritte",
 
   "item.modernfoundry.hammer_head_cast": "Hammerkopf Goldguss",
   "item.modernfoundry.broad_axe_head_cast": "Breiter Axtkopf Goldguss",
   "item.modernfoundry.broad_blade_cast": "Breite Klinge Goldguss",
 
-  "_comment": "Goldgüsse binden",
+  "_comment": "Gadget-Fortschritte",
 
   "item.modernfoundry.tool_binding_cast": "Werkzeugbindung Goldguss",
   "item.modernfoundry.large_plate_cast": "Große Platte aus Goldguss",
 
-  "_comment": "Werkzeuggriff Goldguss",
+  "_comment": "Gadget-Fortschritte",
 
   "item.modernfoundry.tool_handle_cast": "Werkzeuggriff Goldguss",
   "item.modernfoundry.tough_handle_cast": "Robuster Griff aus Goldguss",
 
 
-  "_comment": "Tinkers Sandgüsse",
+  "_comment": "Gadget-Fortschritte",
 
   "item.modernfoundry.blank_sand_cast": "Leerer Sandguss",
-  "item.modernfoundry.ingot_sand_cast": "Barren-Sandguss",
+  "item.modernfoundry.ingot_sand_cast": "Barrenform (Sandguss)",
   "item.modernfoundry.nugget_sand_cast": "Nugget-Sandguss",
   "item.modernfoundry.gem_sand_cast": "Edelstein-Sandguss",
   "item.modernfoundry.rod_sand_cast": "Stab-Sandguss",
@@ -326,31 +326,31 @@
 
   "item.modernfoundry.repair_kit_sand_cast": "Reparaturset Sandguss",
 
-  "_comment": "Sandabgüsse für kleine Köpfe",
+  "_comment": "Gadget-Fortschritte",
 
   "item.modernfoundry.pick_head_sand_cast": "Pick Head Sandguss",
   "item.modernfoundry.small_axe_head_sand_cast": "Kleiner Axtkopf im Sandguss",
   "item.modernfoundry.small_blade_sand_cast": "Kleine Klinge im Sandguss",
   "item.modernfoundry.bow_limb_sand_cast": "Sandguss für Bogengliedmaßen",
 
-  "_comment": "Großkopf-Sandabgüsse",
+  "_comment": "Gadget-Fortschritte",
 
   "item.modernfoundry.hammer_head_sand_cast": "Hammerkopf im Sandguss",
   "item.modernfoundry.broad_axe_head_sand_cast": "Breiter Axtkopf im Sandguss",
   "item.modernfoundry.broad_blade_sand_cast": "Sandguss für breite Klingen",
 
-  "_comment": "Sandabgüsse binden",
+  "_comment": "Gadget-Fortschritte",
 
   "item.modernfoundry.tool_binding_sand_cast": "Sandguss binden",
   "item.modernfoundry.large_plate_sand_cast": "Sandguss für große Platten",
 
-  "_comment": "Werkzeuggriff-Sandgüsse",
+  "_comment": "Gadget-Fortschritte",
 
   "item.modernfoundry.tool_handle_sand_cast": "Werkzeuggriff Sandguss",
   "item.modernfoundry.tough_handle_sand_cast": "Robuster Griff im Sandguss",
 
 
-  "_comment": "Tinkers Red Sandguss",
+  "_comment": "Gadget-Fortschritte",
 
   "item.modernfoundry.blank_red_sand_cast": "Leerer roter Sandguss",
   "item.modernfoundry.ingot_red_sand_cast": "Roter Sandguss von Barren",
@@ -365,38 +365,38 @@
 
   "item.modernfoundry.repair_kit_red_sand_cast": "Reparaturset roter Sandguss",
 
-  "_comment": "Rote Sandgüsse mit kleinem Kopf",
+  "_comment": "Gadget-Fortschritte",
 
   "item.modernfoundry.pick_head_red_sand_cast": "Pick Head Roter Sandguss",
   "item.modernfoundry.small_axe_head_red_sand_cast": "Kleiner Axtkopf roter Sandguss",
   "item.modernfoundry.small_blade_red_sand_cast": "Kleine Klinge aus rotem Sandguss",
   "item.modernfoundry.bow_limb_red_sand_cast": "Bogenglied aus rotem Sandguss",
 
-  "_comment": "Großer roter Sandguss",
+  "_comment": "Gadget-Fortschritte",
 
   "item.modernfoundry.hammer_head_red_sand_cast": "Hammerkopf roter Sandguss",
   "item.modernfoundry.broad_axe_head_red_sand_cast": "Breiter Axtkopf Roter Sandguss",
   "item.modernfoundry.broad_blade_red_sand_cast": "Broad Blade Roter Sandguss",
 
-  "_comment": "Rote Sandgüsse binden",
+  "_comment": "Gadget-Fortschritte",
 
   "item.modernfoundry.tool_binding_red_sand_cast": "Werkzeugbindung roter Sandguss",
   "item.modernfoundry.large_plate_red_sand_cast": "Große Platte aus rotem Sandguss",
 
-  "_comment": "Werkzeuggriff aus rotem Sandguss",
+  "_comment": "Gadget-Fortschritte",
 
   "item.modernfoundry.tool_handle_red_sand_cast": "Werkzeuggriff roter Sandguss",
   "item.modernfoundry.tough_handle_red_sand_cast": "Robuster Griff aus rotem Sandguss",
 
 
-  "_comment": "Bastelflüssigkeiten",
+  "_comment": "Gadget-Fortschritte",
 
   "block.modernfoundry.blazing_blood_fluid": "Loderndes Blut",
   "fluid.modernfoundry.blazing_blood": "Loderndes Blut",
   "fluid.modernfoundry.flowing_blazing_blood": "Fließendes loderndes Blut",
   "item.modernfoundry.blazing_blood_bucket": "Lodernder Bluteimer",
 
-  "_comment": "Schleim",
+  "_comment": "Gadget-Fortschritte",
 
   "block.modernfoundry.earth_slime_fluid": "Schleim",
   "fluid.modernfoundry.earth_slime": "Schleim",
@@ -423,7 +423,7 @@
   "fluid.modernfoundry.flowing_venom": "Fließendes Gift",
   "item.modernfoundry.venom_bucket": "Gifteimer",
 
-  "_comment": "Rock",
+  "_comment": "Gadget-Fortschritte",
 
   "block.modernfoundry.seared_stone_fluid": "Versengter Stein",
   "fluid.modernfoundry.seared_stone": "Versengter Stein",
@@ -480,12 +480,8 @@
   "fluid.modernfoundry.flowing_molten_ender": "Fließender geschmolzener Ender",
   "item.modernfoundry.molten_ender_bucket": "Geschmolzener Ender-Eimer",
 
-  "block.modernfoundry.molten_porcelain_fluid": "Geschmolzenes Porzellan",
-  "fluid.modernfoundry.molten_porcelain": "Geschmolzenes Porzellan",
-  "fluid.modernfoundry.flowing_molten_porcelain": "Fließendes geschmolzenes Porzellan",
-  "item.modernfoundry.molten_porcelain_bucket": "Eimer aus geschmolzenem Porzellan",
 
-  "_comment": "Erze",
+  "_comment": "Gadget-Fortschritte",
 
   "block.modernfoundry.molten_iron_fluid": "Geschmolzenes Eisen",
   "fluid.modernfoundry.molten_iron": "Geschmolzenes Eisen",
@@ -512,7 +508,7 @@
   "fluid.modernfoundry.flowing_molten_debris": "Fließender geschmolzener Schutt",
   "item.modernfoundry.molten_debris_bucket": "Eimer für geschmolzenen Schutt",
 
-  "_comment": "Tier-3-Legierungen",
+  "_comment": "Gadget-Fortschritte",
 
   "block.modernfoundry.molten_slimesteel_fluid": "Geschmolzener Schleimstahl",
   "fluid.modernfoundry.molten_slimesteel": "Geschmolzener Schleimstahl",
@@ -529,7 +525,7 @@
   "fluid.modernfoundry.flowing_molten_pig_iron": "Fließendes geschmolzenes Roheisen",
   "item.modernfoundry.molten_pig_iron_bucket": "Eimer aus geschmolzenem Roheisen",
 
-  "_comment": "Tier-4-Legierungen",
+  "_comment": "Gadget-Fortschritte",
 
   "block.modernfoundry.molten_manyullyn_fluid": "Geschmolzener Manyullyn",
   "fluid.modernfoundry.molten_manyullyn": "Geschmolzener Manyullyn",
@@ -561,126 +557,42 @@
   "fluid.modernfoundry.flowing_molten_knightslime": "Fließender geschmolzener Ritterschleim",
   "item.modernfoundry.molten_knightslime_bucket": "Geschmolzener Knightslime-Eimer",
 
-  "_comment": "Kompatible Erze",
+  "_comment": "Gadget-Fortschritte",
 
-  "block.modernfoundry.molten_tin_fluid": "Geschmolzenes Zinn",
-  "fluid.modernfoundry.molten_tin": "Geschmolzenes Zinn",
-  "fluid.modernfoundry.flowing_molten_tin": "Fließendes geschmolzenes Zinn",
-  "item.modernfoundry.molten_tin_bucket": "Eimer aus geschmolzenem Zinn",
 
-  "block.modernfoundry.molten_aluminum_fluid": "Geschmolzenes Aluminium",
-  "fluid.modernfoundry.molten_aluminum": "Geschmolzenes Aluminium",
-  "fluid.modernfoundry.flowing_molten_aluminum": "Fließendes geschmolzenes Aluminium",
-  "item.modernfoundry.molten_aluminum_bucket": "Eimer für geschmolzenes Aluminium",
 
-  "block.modernfoundry.molten_lead_fluid": "Geschmolzenes Blei",
-  "fluid.modernfoundry.molten_lead": "Geschmolzenes Blei",
-  "fluid.modernfoundry.flowing_molten_lead": "Fließendes geschmolzenes Blei",
-  "item.modernfoundry.molten_lead_bucket": "Geschmolzener Bleieimer",
 
-  "block.modernfoundry.molten_silver_fluid": "Geschmolzenes Silber",
-  "fluid.modernfoundry.molten_silver": "Geschmolzenes Silber",
-  "fluid.modernfoundry.flowing_molten_silver": "Fließendes geschmolzenes Silber",
-  "item.modernfoundry.molten_silver_bucket": "Geschmolzener Silbereimer",
 
-  "block.modernfoundry.molten_nickel_fluid": "Geschmolzenes Nickel",
-  "fluid.modernfoundry.molten_nickel": "Geschmolzenes Nickel",
-  "fluid.modernfoundry.flowing_molten_nickel": "Fließendes geschmolzenes Nickel",
-  "item.modernfoundry.molten_nickel_bucket": "Eimer für geschmolzenes Nickel",
 
-  "block.modernfoundry.molten_zinc_fluid": "Geschmolzenes Zink",
-  "fluid.modernfoundry.molten_zinc": "Geschmolzenes Zink",
-  "fluid.modernfoundry.flowing_molten_zinc": "Fließendes geschmolzenes Zink",
-  "item.modernfoundry.molten_zinc_bucket": "Eimer für geschmolzenes Zink",
 
-  "block.modernfoundry.molten_platinum_fluid": "Geschmolzenes Platin",
-  "fluid.modernfoundry.molten_platinum": "Geschmolzenes Platin",
-  "fluid.modernfoundry.flowing_molten_platinum": "Fließendes geschmolzenes Platin",
-  "item.modernfoundry.molten_platinum_bucket": "Eimer aus geschmolzenem Platin",
 
-  "block.modernfoundry.molten_tungsten_fluid": "Geschmolzenes Wolfram",
-  "fluid.modernfoundry.molten_tungsten": "Geschmolzenes Wolfram",
-  "fluid.modernfoundry.flowing_molten_tungsten": "Fließendes geschmolzenes Wolfram",
-  "item.modernfoundry.molten_tungsten_bucket": "Eimer aus geschmolzenem Wolfram",
 
-  "block.modernfoundry.molten_osmium_fluid": "Geschmolzenes Osmium",
-  "fluid.modernfoundry.molten_osmium": "Geschmolzenes Osmium",
-  "fluid.modernfoundry.flowing_molten_osmium": "Fließendes geschmolzenes Osmium",
-  "item.modernfoundry.molten_osmium_bucket": "Geschmolzener Osmium-Eimer",
 
-  "block.modernfoundry.molten_uranium_fluid": "Geschmolzenes Uran",
-  "fluid.modernfoundry.molten_uranium": "Geschmolzenes Uran",
-  "fluid.modernfoundry.flowing_molten_uranium": "Fließendes geschmolzenes Uran",
-  "item.modernfoundry.molten_uranium_bucket": "Eimer mit geschmolzenem Uran",
 
-  "_comment": "Kompatible Legierungen",
+  "_comment": "Gadget-Fortschritte",
 
-  "block.modernfoundry.molten_bronze_fluid": "Geschmolzene Bronze",
-  "fluid.modernfoundry.molten_bronze": "Geschmolzene Bronze",
-  "fluid.modernfoundry.flowing_molten_bronze": "Fließende geschmolzene Bronze",
-  "item.modernfoundry.molten_bronze_bucket": "Eimer aus geschmolzener Bronze",
 
-  "block.modernfoundry.molten_brass_fluid": "Geschmolzenes Messing",
-  "fluid.modernfoundry.molten_brass": "Geschmolzenes Messing",
-  "fluid.modernfoundry.flowing_molten_brass": "Fließendes geschmolzenes Messing",
-  "item.modernfoundry.molten_brass_bucket": "Eimer aus geschmolzenem Messing",
 
-  "block.modernfoundry.molten_electrum_fluid": "Geschmolzenes Elektrum",
-  "fluid.modernfoundry.molten_electrum": "Geschmolzenes Elektrum",
-  "fluid.modernfoundry.flowing_molten_electrum": "Fließendes geschmolzenes Elektrum",
-  "item.modernfoundry.molten_electrum_bucket": "Eimer mit geschmolzenem Elektrum",
 
-  "block.modernfoundry.molten_invar_fluid": "Geschmolzenes Invar",
-  "fluid.modernfoundry.molten_invar": "Geschmolzenes Invar",
-  "fluid.modernfoundry.flowing_molten_invar": "Fließendes geschmolzenes Invar",
-  "item.modernfoundry.molten_invar_bucket": "Eimer aus geschmolzenem Invar",
 
-  "block.modernfoundry.molten_constantan_fluid": "Geschmolzenes Konstantan",
-  "fluid.modernfoundry.molten_constantan": "Geschmolzenes Konstantan",
-  "fluid.modernfoundry.flowing_molten_constantan": "Fließendes geschmolzenes Konstantan",
-  "item.modernfoundry.molten_constantan_bucket": "Eimer aus geschmolzenem Konstantan",
 
-  "block.modernfoundry.molten_pewter_fluid": "Geschmolzenes Zinn",
-  "fluid.modernfoundry.molten_pewter": "Geschmolzenes Zinn",
-  "fluid.modernfoundry.flowing_molten_pewter": "Fließendes geschmolzenes Zinn",
-  "item.modernfoundry.molten_pewter_bucket": "Eimer aus geschmolzenem Zinn",
 
   "block.modernfoundry.molten_steel_fluid": "Geschmolzener Stahl",
   "fluid.modernfoundry.molten_steel": "Geschmolzener Stahl",
   "fluid.modernfoundry.flowing_molten_steel": "Fließender geschmolzener Stahl",
   "item.modernfoundry.molten_steel_bucket": "Eimer aus geschmolzenem Stahl",
 
-  "_comment": "Thermische Legierungen",
-
-  "block.modernfoundry.molten_enderium_fluid": "Geschmolzenes Enderium",
-  "fluid.modernfoundry.molten_enderium": "Geschmolzenes Enderium",
-  "fluid.modernfoundry.flowing_molten_enderium": "Fließendes geschmolzenes Enderium",
-  "item.modernfoundry.molten_enderium_bucket": "Geschmolzener Enderium-Eimer",
-
-  "block.modernfoundry.molten_lumium_fluid": "Geschmolzenes Lumium",
-  "fluid.modernfoundry.molten_lumium": "Geschmolzenes Lumium",
-  "fluid.modernfoundry.flowing_molten_lumium": "Fließendes geschmolzenes Lumium",
-  "item.modernfoundry.molten_lumium_bucket": "Eimer aus geschmolzenem Lumium",
-
-  "block.modernfoundry.molten_signalum_fluid": "Geschmolzenes Signal",
-  "fluid.modernfoundry.molten_signalum": "Geschmolzenes Signalum",
-  "fluid.modernfoundry.flowing_molten_signalum": "Fließendes geschmolzenes Signalum",
-  "item.modernfoundry.molten_signalum_bucket": "Geschmolzener Signaleimer",
-
-  "_comment": "Mekanism-Legierungen",
-
-  "block.modernfoundry.molten_refined_glowstone_fluid": "Geschmolzener raffinierter Glühstein",
-  "fluid.modernfoundry.molten_refined_glowstone": "Geschmolzener raffinierter Glühstein",
-  "fluid.modernfoundry.flowing_molten_refined_glowstone": "Fließender geschmolzener raffinierter Glühstein",
-  "item.modernfoundry.molten_refined_glowstone_bucket": "Eimer aus geschmolzenem veredeltem Glühstein",
-
-  "block.modernfoundry.molten_refined_obsidian_fluid": "Geschmolzener raffinierter Obsidian",
-  "fluid.modernfoundry.molten_refined_obsidian": "Geschmolzener raffinierter Obsidian",
-  "fluid.modernfoundry.flowing_molten_refined_obsidian": "Fließender geschmolzener raffinierter Obsidian",
-  "item.modernfoundry.molten_refined_obsidian_bucket": "Eimer aus geschmolzenem raffiniertem Obsidian",
+  "_comment": "Gadget-Fortschritte",
 
 
-  "_comment": "Tüftler-Gadgets",
+
+
+  "_comment": "Gadget-Fortschritte",
+
+
+
+
+  "_comment": "Gadget-Fortschritte",
 
   "block.modernfoundry.punji": "Punji-Sticks",
   "block.modernfoundry.punji.tooltip": "Spitz! Klebt auch an Wänden.",
@@ -724,7 +636,7 @@
   "block.modernfoundry.zombified_piglin_head": "Zombifizierter Piglin-Kopf",
 
 
-  "_comment": "Basteltische",
+  "_comment": "Gadget-Fortschritte",
 
   "block.modernfoundry.crafting_station": "Handwerksstation",
 
@@ -745,7 +657,7 @@
 
   "item.modernfoundry.pattern": "Muster",
 
-  "_comment": "Bastelwerkzeuge",
+  "_comment": "Gadget-Fortschritte",
 
   "item.modernfoundry.pickaxe": "Spitzhacke",
   "item.modernfoundry.sledge_hammer": "Vorschlaghammer",
@@ -781,7 +693,7 @@
   "item.modernfoundry.slime_wings": "Slimelytra",
 
 
-  "_comment": "Tinkers-Werkzeugteile",
+  "_comment": "Gadget-Fortschritte",
 
   "item.modernfoundry.repair_kit": "Reparaturset",
 
@@ -821,7 +733,7 @@
   "item.modernfoundry.cleaver.description": "Das Cleaver ist eine Waffe für einen Schmelzmeister. Angriffe aus großer Entfernung schneiden selbst die härtesten Feinde durch.",
 
 
-  "_comment": "Schmelzerei geteilt",
+  "_comment": "Gadget-Fortschritte",
 
   "block.modernfoundry.tank.drained": "%s mb %s entleert",
   "block.modernfoundry.tank.filled": "Gefüllt %s mb %s",
@@ -867,7 +779,7 @@
   "multiblock.modernfoundry.tiny.no_fuel_tank": "Muss über einem Kraftstofftank oder einer Heizung platziert werden, um zu funktionieren",
 
 
-  "_comment": "Tinkers-Schmelzerei",
+  "_comment": "Gadget-Fortschritte",
 
   "block.modernfoundry.grout": "Mörtel",
   "block.modernfoundry.grout.tooltip": "Ich bin Grout!",
@@ -954,7 +866,7 @@
   "block.modernfoundry.seared_chute.tooltip": "Eingabe und Ausgabe von Schmelzerei-Gegenständen",
 
 
-  "_comment": "Tinkers Foundry",
+  "_comment": "Gadget-Fortschritte",
 
   "block.modernfoundry.nether_grout": "Nethermörtel",
   "block.modernfoundry.nether_grout.tooltip": "Wir sind Grout!",
@@ -1040,7 +952,7 @@
   "gui.modernfoundry.fluid.hold_shift": "Halte §e§oShift§r§7 für Eimer",
 
 
-  "_comment": "Tinkers World",
+  "_comment": "Gadget-Fortschritte",
 
   "entity.modernfoundry.earth_slime": "Schleim",
   "entity.modernfoundry.sky_slime": "Himmelsschleim",
@@ -1158,7 +1070,7 @@
   "block.modernfoundry.sky_slime_vine": "Schleimige Ranke",
 
 
-  "_comment": "Holz",
+  "_comment": "Gadget-Fortschritte",
 
   "block.modernfoundry.greenheart_planks": "Greenheart-Planken",
   "block.modernfoundry.greenheart_planks_slab": "Greenheart-Platte",
@@ -1214,7 +1126,7 @@
 
   "material.modernfoundry.unknown": "Unbekannt",
 
-  "__comment": "Materialien der Stufe 1",
+  "__comment": "Tier 3 Mod Compat Traits",
   "material.modernfoundry.wood": "Holz",
   "material.modernfoundry.wood.crimson": "Crimson Hyphen",
   "material.modernfoundry.wood.warped": "Verzerrte Hyphen",
@@ -1266,7 +1178,7 @@
   "material.modernfoundry.vine.encyclopedia": "Das Werkzeug hat eine Chance von bis zu 75 %%, Beschädigungen bei voller Sonneneinstrahlung zu widerstehen",
 
 
-  "__comment": "Materialien der Stufe 2",
+  "__comment": "Tier 3 Mod Compat Traits",
   "material.modernfoundry.iron": "Eisen",
   "material.modernfoundry.iron.flavor": "Ironisch. Er konnte andere vor dem Tod retten, aber nicht sich selbst.",
   "material.modernfoundry.iron.encyclopedia": "Ergibt 10 % zusätzliche Haltbarkeit pro Teil",
@@ -1305,7 +1217,7 @@
   "material.modernfoundry.skyslime_vine.encyclopedia.melee_harvest": "Hebt die Mining-Geschwindigkeitsreduzierung auf, wenn nicht am Boden",
 
 
-  "__comment": "Materialien der Stufe 3",
+  "__comment": "Tier 3 Mod Compat Traits",
   "material.modernfoundry.slimesteel": "Schleimstahl",
   "material.modernfoundry.slimesteel.flavor": "Du musst den Schleim stehlen, um Slimesteel zu bekommen.",
   "material.modernfoundry.slimesteel.encyclopedia": "Gewährt 25 zusätzliche Overslime, +50 % der Gesamtmenge pro Level",
@@ -1326,7 +1238,7 @@
 
 
 
-  "__comment": "Tier-Nethermaterialien",
+  "__comment": "Tier 3 Mod Compat Traits",
   "material.modernfoundry.cobalt": "Kobalt",
   "material.modernfoundry.cobalt.flavor": "Coblat. Das Material der Roten Armee.",
   "material.modernfoundry.cobalt.encyclopedia.melee_harvest": "Erhöht Bergbau- und Angriffsgeschwindigkeit um 7 % pro Stufe",
@@ -1352,7 +1264,7 @@
   "material.modernfoundry.blaze.encyclopedia.skull": "Erlaubt das Spucken von Feuerladungen aus dem Inventar als Feuerbälle. Hat eine Abklingzeit von 5 Sekunden und funktioniert nicht unter Wasser",
 
 
-  "__comment": "Tier-End-Materialien",
+  "__comment": "Tier 3 Mod Compat Traits",
   "material.modernfoundry.knightslime": "Knightslime",
   "material.modernfoundry.knightslime.flavor": "Schleimig und doch metallisch, aber auch Stein? Faszinierend!",
 
@@ -1360,7 +1272,7 @@
   "material.modernfoundry.enderslime_vine.flavor": "Das Ende?",
   "material.modernfoundry.enderslime_vine.encyclopedia.melee_harvest": "Teleportiert den Besitzer zum Ort von abgebauten Blöcken oder getöteten Monstern",
 
-  "__comment": "Slimesuit-Materialien",
+  "__comment": "Tier 3 Mod Compat Traits",
   "material.modernfoundry.gunpowder": "Schießpulver",
   "material.modernfoundry.gunpowder.flavor.skull": "Wessen schöne Sachen werden jetzt zerstört, Creeper?",
   "material.modernfoundry.gunpowder.encyclopedia.skull": "Das Halten der Helm-Interaktionstaste lässt den Träger explodieren",
@@ -1391,7 +1303,7 @@
   "material.modernfoundry.aluminum": "Aluminium",
 
 
-  "__comment": "Tier-2-Integrationsmaterialien",
+  "__comment": "Tier 3 Mod Compat Traits",
   "material.modernfoundry.osmium": "Osmium",
   "material.modernfoundry.osmium.flavor": "Zu dicht, um die meisten Witze zu machen",
   "material.modernfoundry.osmium.encyclopedia": "Verhindert 33 % des Schadens auf Kosten von zusätzlichen 25 % Reparaturkosten auf der ersten Ebene",
@@ -1413,7 +1325,7 @@
   "material.modernfoundry.whitestone.encyclopedia.melee_harvest": "Der Steinabbau gewährt 20 % pro Stufe +3 Steinschild",
 
 
-  "__comment": "Tier-3-Integrationsmaterialien",
+  "__comment": "Tier 3 Mod Compat Traits",
   "material.modernfoundry.steel": "Stahl",
   "material.modernfoundry.steel.flavor": "Grundsätzlich 90 % der Materialwissenschaft",
   "material.modernfoundry.steel.encyclopedia": "Gewährt +4 % Haltbarkeit, Schaden und Geschwindigkeit pro Level",
@@ -1441,7 +1353,7 @@
   "material.modernfoundry.pewter.encyclopedia": "Erhöht den Schaden bei geringer Gesundheit, bis zu +4 Schaden pro Stufe bei 1 Herz",
 
 
-  "_comment": "Modifikatoren",
+  "_comment": "Gadget-Fortschritte",
 
   "key.categories.modernfoundry": "Tüftler-Konstrukt",
   "key.modernfoundry.helmet_interact": "Helminteraktion",
@@ -1467,7 +1379,7 @@
   "modifier.modernfoundry.offhanded.description.2": "Deaktiviert die Interaktionsfähigkeiten der Werkzeuge vollständig",
 
 
-  "_comment": "Haltbarkeit",
+  "_comment": "Gadget-Fortschritte",
   "modifier.modernfoundry.reinforced": "Verstärkt",
   "modifier.modernfoundry.reinforced.flavor": "Lang anhaltend!",
   "modifier.modernfoundry.reinforced.description": "Das Werkzeug erleidet mit geringerer Wahrscheinlichkeit Schaden",
@@ -1495,7 +1407,7 @@
   "modifier.modernfoundry.overslime.flavor": "Schleimig!",
   "modifier.modernfoundry.overslime.description": "Tool verbraucht Overslime statt Haltbarkeit, bis es aufgebraucht ist! Nicht freundlich zu Tools ohne Slime",
 
-  "_comment": "Werkzeug oder Ernte",
+  "_comment": "Gadget-Fortschritte",
   "modifier.modernfoundry.experienced": "Erfahren",
   "modifier.modernfoundry.experienced.flavor": "Schneller Lerner!",
   "modifier.modernfoundry.experienced.description": "Erhalte Bonus-XP durch das Töten von Mobs und Schürfen von Blöcken",
@@ -1525,7 +1437,7 @@
   "modifier.modernfoundry.lightspeed_armor.description": "Bewegt sich schneller in gut beleuchteten Bereichen",
   "modifier.modernfoundry.lightspeed.mining_speed": "Mining in Light",
 
-  "_comment": "Waffe",
+  "_comment": "Gadget-Fortschritte",
   "modifier.modernfoundry.knockback": "Rückschlag",
   "modifier.modernfoundry.knockback.flavor": "Weeeeee!",
   "modifier.modernfoundry.knockback.description": "Dinge zu treffen lässt sie weiter fliegen!",
@@ -1542,7 +1454,7 @@
   "modifier.modernfoundry.necrotic.flavor": "Vampirisch!",
   "modifier.modernfoundry.necrotic.description": "Das Schlagen von Feinden entzieht ihnen das Leben, um dich zu heilen",
 
-  "_comment": "Schadensschub",
+  "_comment": "Gadget-Fortschritte",
   "modifier.modernfoundry.piercing": "Piercing",
   "modifier.modernfoundry.piercing.flavor": "Werde zum Kaktus!",
   "modifier.modernfoundry.piercing.description": "Werkzeug verursacht Bonusschaden, der durch Rüstung angreift!",
@@ -1584,7 +1496,7 @@
   "modifier.modernfoundry.swiftstrike.flavor": "Magie!",
   "modifier.modernfoundry.swiftstrike.description": "Magische lila Edelsteine machen die Waffe leichter und einfacher zu schwingen!",
 
-  "_comment": "Rüstung",
+  "_comment": "Gadget-Fortschritte",
   "modifier.modernfoundry.knockback_resistance": "Rückstoßwiderstand",
   "modifier.modernfoundry.knockback_resistance.flavor": "Ein gewichtiges Thema",
   "modifier.modernfoundry.knockback_resistance.description": "Ambosse sind schwer, also sollte es dich davor bewahren, zurückgestoßen zu werden, richtig?",
@@ -1607,7 +1519,7 @@
   "modifier.modernfoundry.dyed.flavor": "Umdekorieren!",
   "modifier.modernfoundry.dyed.description": "Rüstungsaussehen geändert, um zu einem anderen Material zu passen",
 
-  "_comment": "Rüstung - Schutz",
+  "_comment": "Gadget-Fortschritte",
   "modifier.modernfoundry.protection": "Schutz",
   "modifier.modernfoundry.protection.flavor": "Alleskönner!",
   "modifier.modernfoundry.protection.description": "Erhöht den Schutz gegen alle Schadensarten",
@@ -1641,7 +1553,7 @@
   "modifier.modernfoundry.dragonborn.description": "Erhöht Schutz und Angriff in der Luft",
   "modifier.modernfoundry.dragonborn.resistance": "Luftwiderstand",
 
-  "_comment": "Rüstung - Gegenangriff",
+  "_comment": "Gadget-Fortschritte",
   "modifier.modernfoundry.thorns": "Dornen",
   "modifier.modernfoundry.thorns.flavor": "Ziemlich metallisch",
   "modifier.modernfoundry.thorns.description": "Nutzen Sie die Macht des Wächters, wodurch Angreifer manchmal Schaden erleiden",
@@ -1653,7 +1565,7 @@
   "modifier.modernfoundry.springy.flavor": "Ka-boing!",
   "modifier.modernfoundry.springy.description": "Angreifer können von deiner Rüstung abprallen",
 
-  "_comment": "Rüstung - Helm",
+  "_comment": "Gadget-Fortschritte",
   "modifier.modernfoundry.respiration": "Atmung",
   "modifier.modernfoundry.respiration.flavor": "Wasser hat auch Sauerstoff",
   "modifier.modernfoundry.respiration.description": "Erhöht die Lungenkapazität",
@@ -1670,7 +1582,7 @@
   "modifier.modernfoundry.item_frame.flavor": "Ich sehe alles",
   "modifier.modernfoundry.item_frame.description": "Fügt dem Helm Inventarplätze für zu beobachtende Gegenstände hinzu. Perfekt für Uhren und Kompasse",
 
-  "_comment": "Rüstung - Brustplatte",
+  "_comment": "Gadget-Fortschritte",
   "modifier.modernfoundry.armor_power": "Macht",
   "modifier.modernfoundry.armor_power.flavor": "Kannst du spüren, wie die Kraft durch dich fließt?",
   "modifier.modernfoundry.armor_power.description": "Macht deine Waffen stärker",
@@ -1681,7 +1593,7 @@
   "modifier.modernfoundry.wings.flavor": "Der Himmel gehört dir",
   "modifier.modernfoundry.wings.description": "Ermöglicht es Ihnen, durch die Luft zu schweben, indem Sie in der Luft springen",
 
-  "_comment": "Rüstung - Leggings",
+  "_comment": "Gadget-Fortschritte",
   "modifier.modernfoundry.speedy": "Schnell",
   "modifier.modernfoundry.speedy.flavor": "Mach weiter und weiter und weiter...",
   "modifier.modernfoundry.speedy.description": "Erreiche Geschwindigkeiten, die denen von Kaninchen näher kommen",
@@ -1700,7 +1612,7 @@
 
   "modifier.modernfoundry.inventory_cannot_remove": "Diese Änderung würde dazu führen, dass ein in diesem Tool gespeicherter Gegenstand gelöscht wird",
 
-  "_comment": "Rüstung - Stiefel",
+  "_comment": "Gadget-Fortschritte",
   "modifier.modernfoundry.feather_falling": "Fallende Feder",
   "modifier.modernfoundry.feather_falling.flavor": "Floof",
   "modifier.modernfoundry.feather_falling.description": "Dämpft Stürze und verursacht weniger Schaden",
@@ -1728,7 +1640,7 @@
   "modifier.modernfoundry.flamewake.description": "Hinterlasse eine Feuerspur",
 
 
-  "_comment": "Fähigkeiten",
+  "_comment": "Gadget-Fortschritte",
   "modifier.modernfoundry.unbreakable": "Unzerbrechlich",
   "modifier.modernfoundry.unbreakable.flavor": "Gefrorener Zustand!",
   "modifier.modernfoundry.unbreakable.description": "Werkzeug nimmt bei normaler Verwendung keinen Schaden mehr",
@@ -1737,7 +1649,7 @@
   "modifier.modernfoundry.dual_wielding.flavor": "Doppelaktion!",
   "modifier.modernfoundry.dual_wielding.description": "Kann aus der Zweithand angreifen, vorausgesetzt, die Haupthand kann auch zwei Waffen führen. Werkzeuge mit zwei Waffen haben reduzierte Werte",
 
-  "_comment": "Beute",
+  "_comment": "Gadget-Fortschritte",
   "modifier.modernfoundry.silky": "Seidig",
   "modifier.modernfoundry.silky.flavor": "Glatt wie Seide!",
   "modifier.modernfoundry.silky.description": "Abgebaute Blöcke droppen sich selbst statt der üblichen Items",
@@ -1756,14 +1668,14 @@
   "modifier.modernfoundry.looting.flavor": "Glück der Mobs!",
   "modifier.modernfoundry.looting.description": "Gibt dir mehr nette Dinge beim Töten von Mobs!",
 
-  "_comment": "Expander",
+  "_comment": "Gadget-Fortschritte",
   "modifier.modernfoundry.expanded": "Erweitert",
   "modifier.modernfoundry.expanded.flavor": "Leg Day nicht ausgelassen!",
   "modifier.modernfoundry.expanded.description": "Der Wirkungsbereich des Werkzeugs ist größer als zuvor",
   "modifier.modernfoundry.reach": "Reichweite",
   "modifier.modernfoundry.reach.flavor": "Telekinese!",
   "modifier.modernfoundry.reach.description": "Kann mit diesem Werkzeug weitere Blöcke und Mobs erreichen!",
-  "_comment": "Blockumwandlung",
+  "_comment": "Gadget-Fortschritte",
   "modifier.modernfoundry.pathing": "Pfad",
   "modifier.modernfoundry.pathing.flavor": "Wohin wir gehen, brauchen wir Straßen!",
   "modifier.modernfoundry.pathing.description": "Tool kann Pfade erstellen",
@@ -1785,7 +1697,7 @@
   "modifier.modernfoundry.fireprimer": "Feuerprimer",
   "modifier.modernfoundry.fireprimer.flavor": "Die Flammen anfachen!",
   "modifier.modernfoundry.fireprimer.description": "Erhöht den Feuerbereich des Werkzeugs",
-  "_comment": "Flüssigkeiten",
+  "_comment": "Gadget-Fortschritte",
   "modifier.modernfoundry.melting": "Schmelzen",
   "modifier.modernfoundry.melting.flavor": "Die Kraft eines Schmelzers auf einem Stick!",
   "modifier.modernfoundry.melting.description": "Schmilzt angegriffene Entitäten und fallengelassene Gegenstände!",
@@ -1800,7 +1712,7 @@
   "modifier.modernfoundry.spilling.flavor": "Splish splash!",
   "modifier.modernfoundry.spilling.description": "Flüssigkeit, die in der Waffe enthalten ist, wird auf angegriffene Ziele verschüttet oder wenn sie zur Rüstung angegriffen wird, was auf der Flüssigkeit basierende Effekte verursacht",
 
-  "_comment": "Bonusmodifikator-Slots",
+  "_comment": "Gadget-Fortschritte",
   "modifier.modernfoundry.creative_slot": "Creative-Slot",
   "modifier.modernfoundry.creative_slot.flavor": "Dirty Betrüger!",
   "modifier.modernfoundry.creative_slot.description": "In zusätzlichen Modifikator-Slots geschummelt",
@@ -1810,7 +1722,7 @@
   "modifier.modernfoundry.stat_override.bonuses": "Boni:",
   "modifier.modernfoundry.stat_override.multipliers": "Multiplikatoren:",
 
-  "__comment": "Kostenlose Modifikatoren",
+  "__comment": "Tier 3 Mod Compat Traits",
   "modifier.modernfoundry.writable": "Beschreibbar",
   "modifier.modernfoundry.writable.flavor": "Intellektuell!",
   "modifier.modernfoundry.writable.description": "Mehr Wörter. Mehr Upgrade. Es ist nur logisch!",
@@ -1831,7 +1743,7 @@
   "modifier.modernfoundry.draconic.description": "Der Kopf der großen Bestie gibt deinem Werkzeug einen zweiten Fähigkeitsslot!",
 
 
-  "__comment": "Eigenschaften der Stufe 1",
+  "__comment": "Tier 3 Mod Compat Traits",
   "armor_stat.modernfoundry.mining_speed": "Mining-Geschwindigkeit",
 
   "modifier.modernfoundry.cultivated": "Angebaut",
@@ -1853,7 +1765,7 @@
   "modifier.modernfoundry.solar_powered.flavor": "Gut für die Umwelt",
   "modifier.modernfoundry.solar_powered.description": "Werkzeug widersteht Schäden im Sonnenlicht",
 
-  "__comment": "Eigenschaften der Stufe 2",
+  "__comment": "Tier 3 Mod Compat Traits",
   "modifier.modernfoundry.sturdy": "Robust",
   "modifier.modernfoundry.sturdy.flavor": "Gut gemacht!",
   "modifier.modernfoundry.sturdy.description": "Aus dem stärksten Eisen hergestellt",
@@ -1882,7 +1794,7 @@
   "modifier.modernfoundry.airborne.flavor": "Ab in die Lüfte!",
   "modifier.modernfoundry.airborne.description": "Das Werkzeug wird nicht mehr bestraft, wenn es in der Luft geschürft wird",
 
-  "__comment": "Eigenschaften der Stufe 3",
+  "__comment": "Tier 3 Mod Compat Traits",
   "modifier.modernfoundry.overcast": "Wolkig",
   "modifier.modernfoundry.overcast.flavor": "Dicke Abdeckung!",
   "modifier.modernfoundry.overcast.description": "Overslime kann mit diesem Tool extra dick gemacht werden",
@@ -1903,7 +1815,7 @@
   "death.attack.modernfoundry.bleed": "%1$s verblutet",
   "death.attack.modernfoundry.bleed.item": "%1$s verblutete an Verletzungen, die von %2$s verursacht wurden",
 
-  "__comment": "Eigenschaften der Stufe 4",
+  "__comment": "Tier 3 Mod Compat Traits",
   "modifier.modernfoundry.overlord": "Overlord",
   "modifier.modernfoundry.overlord.flavor": "Königlich!",
   "modifier.modernfoundry.overlord.description": "Tool nimmt etwas von der Haltbarkeit als neue Overslime-Subjekte",
@@ -1920,13 +1832,13 @@
   "modifier.modernfoundry.conducting.description": "Werkzeug verursacht multiplizierten Schaden, wenn du brennst",
   "modifier.modernfoundry.conducting.boost": "Schaden bei Feuer maximal",
 
-  "__comment": "Eigenschaften der Stufe 5",
+  "__comment": "Tier 3 Mod Compat Traits",
   "modifier.modernfoundry.enderporting": "Enderportierung",
   "modifier.modernfoundry.enderporting.flavor": "Nutzen Sie die Kraft des Enderslimes",
   "modifier.modernfoundry.enderporting.description": "Tool teleportiert den Besitzer zu verminten Blöcken oder getöteten Einheiten",
 
 
-  "__comment": "Tier 2 Mod Compat Traits",
+  "__comment": "Tier 3 Mod Compat Traits",
   "modifier.modernfoundry.dense": "Dichte",
   "modifier.modernfoundry.dense.flavor": "Verliert kaum seine Form",
   "modifier.modernfoundry.dense.description": "Werkzeug hält länger, ist aber schwerer zu reparieren",
@@ -1963,7 +1875,7 @@
   "modifier.modernfoundry.overworked.flavor": "Unterbezahlt",
   "modifier.modernfoundry.overworked.description": "Erhöht die Menge an wiederhergestelltem Überschleim aus allen Quellen",
 
-  "_comment": "Schleimschädel-Merkmale",
+  "_comment": "Gadget-Fortschritte",
   "modifier.modernfoundry.self_destructive": "Selbstzerstörerisch",
   "modifier.modernfoundry.self_destructive.flavor": "Nicht besonders gesund",
   "modifier.modernfoundry.self_destructive.description": "Kann explodieren, wenn man beim Schleichen mit dem Helm interagiert",
@@ -2050,12 +1962,12 @@
   "modifier.modernfoundry.zombified_piglin_disguise.flavor": "Ist es ein Schwein? Ein Mann? Ein Zombie?",
   "modifier.modernfoundry.zombified_piglin_disguise.description": "Lässt dich für andere zombifizierte Piglins eher wie ein zombifiziertes Piglin aussehen",
 
-  "_comment": "Kompatible Modifikatoren",
+  "_comment": "Gadget-Fortschritte",
   "modifier.modernfoundry.the_one_probe": "Die eine Sonde",
   "modifier.modernfoundry.the_one_probe.flavor": "Wissenschaft!",
   "modifier.modernfoundry.the_one_probe.description": "Zeigt Informationen über den anvisierten Block, wenn er gehalten oder auf einem Helm getragen wird.",
 
-  "_comment": "Interne Effekte",
+  "_comment": "Gadget-Fortschritte",
   "effect.modernfoundry.bleeding": "Blutung",
   "effect.modernfoundry.magnetic": "Magnetisch",
   "effect.modernfoundry.momentum_harvest": "Impuls",
@@ -2066,7 +1978,7 @@
   "effect.modernfoundry.fireball_cooldown": "Feuerball-Abklingzeit",
   "effect.modernfoundry.calcified": "Verkalkt",
 
-  "_comment": "Römische Ziffern",
+  "_comment": "Gadget-Fortschritte",
   "roman_numeral.value.1": "I",
   "roman_numeral.value.2": "II",
   "roman_numeral.value.3": "III",
@@ -2088,7 +2000,7 @@
   "roman_numeral.value.19": "XIX",
   "roman_numeral.value.20": "XX",
 
-  "_comment": "Statistiken",
+  "_comment": "Gadget-Fortschritte",
 
   "tool_stat.modernfoundry.attack_speed": "Angr.-Geschw.: ",
   "tool_stat.modernfoundry.attack_speed.description": "Basiswert für die Berechnung der Angriffsgeschwindigkeit.\nUngefähr volle Angriffsstärke pro Sekunde.",
@@ -2140,7 +2052,7 @@
   "stat.modernfoundry.slot.display.defense": "Verteidigung",
 
 
-  "_comment": "Tooltips",
+  "_comment": "Gadget-Fortschritte",
 
   "key.modernfoundry.shift": "Shift",
   "key.modernfoundry.ctrl": "Strg",
@@ -2158,7 +2070,7 @@
   "tooltip.modernfoundry.part.missing_stats": "Material unterstützt %s nicht",
   "tooltip.modernfoundry.part.missing_info": "Teil hat keine Daten",
 
-  "_comment": "GUIs",
+  "_comment": "Gadget-Fortschritte",
 
   "itemGroup.modernfoundry.general": "Allgemeine Gegenstände der Tüftler",
   "itemGroup.modernfoundry.tools": "Tüftlerwerkzeuge",
@@ -2208,7 +2120,7 @@
   "recipe.modernfoundry.modifier.max_level": "%s-Level kann nicht über %s liegen",
 
 
-  "_comment": "GUIs-Meldungen",
+  "_comment": "Gadget-Fortschritte",
 
   "gui.modernfoundry.caption": "Bildunterschrift",
   "gui.modernfoundry.error": "FEHLER",
@@ -2221,7 +2133,7 @@
   "gui.modernfoundry.error.not_enough_durability": "Nicht genug Haltbarkeit, um Teile zu ersetzen!\n%d mehr Haltbarkeit erforderlich.",
 
 
-  "_comment": "Untertitel für Sounds",
+  "_comment": "Gadget-Fortschritte",
 
   "subtitles.modernfoundry.little_saw": "Säge gebraucht",
   "subtitles.modernfoundry.item_frame_click": "Item Frame Clock klickt",
@@ -2249,7 +2161,7 @@
   "subtitles.modernfoundry.block.ender_crystal.chime": "Ender-Kristallglockenspiel",
 
 
-  "_comment": "Buchzeichenfolgen",
+  "_comment": "Gadget-Fortschritte",
 
   "book.modernfoundry.material.part_builder": "Kann im Part Builder erstellt werden",
   "book.modernfoundry.material.cast_from": "Kann in Besetzungen von %s gecastet werden",
@@ -2259,7 +2171,7 @@
   "book.modernfoundry.tool.properties": "Eigenschaften:",
 
 
-  "_comment": "Befehle",
+  "_comment": "Gadget-Fortschritte",
 
   "command.modernfoundry.slot_type.not_found": "Unbekannter Slot-Typ %s",
   "command.modernfoundry.fluid.not_found": "Unbekannte Flüssigkeit %s",
@@ -2310,7 +2222,7 @@
   "command.modernfoundry.generate_part_textures.no_parts": "Keine Teile-Sprites in Ressourcenpaketen vorhanden",
 
 
-  "_comment": "JEI-Strings",
+  "_comment": "Gadget-Fortschritte",
   "jei.modernfoundry.time": "%s s",
   "jei.modernfoundry.temperature": "%s°C",
   "jei.modernfoundry.modifier_ingredient": "%s Modifikator",
@@ -2349,7 +2261,7 @@
   "jei.modernfoundry.part_builder.cost": "Kosten: %s",
 
 
-  "_comment": "Werkzeugverbesserungen",
+  "_comment": "Gadget-Fortschritte",
   "advancements.modernfoundry.tools.materials_and_you.title": "In der Ausbildung basteln",
   "advancements.modernfoundry.tools.materials_and_you.description": "Craft Materials and You, das Einführungsbuch in Tinkers' Construct",
   "advancements.modernfoundry.tools.part_builder.title": "Teilebauer",
@@ -2373,7 +2285,7 @@
   "advancements.modernfoundry.tools.material_master.title": "Materialstamm",
   "advancements.modernfoundry.tools.material_master.description": "Benutze jedes Standardmaterial mindestens einmal",
 
-  "_comment": "Fortschritte in der Schmelzerei",
+  "_comment": "Gadget-Fortschritte",
   "advancements.modernfoundry.smeltery.puny_smelting.title": "Schmelzerei-Rekrut",
   "advancements.modernfoundry.smeltery.puny_smelting.description": "Stellen Sie den Ratgeber für das kleine Schmelzen her",
   "advancements.modernfoundry.smeltery.melter.title": "Einfache Schmelzerei",
@@ -2395,7 +2307,7 @@
   "advancements.modernfoundry.smeltery.abilities.title": "Fähigkeitsmeister",
   "advancements.modernfoundry.smeltery.abilities.description": "Wende jeden einzelnen Standardfähigkeitsmodifikator mindestens einmal auf ein Werkzeug an",
 
-  "_comment": "Fortschritte der Gießerei",
+  "_comment": "Gadget-Fortschritte",
   "advancements.modernfoundry.foundry.fantastic_foundry.title": "Netherschmelzen",
   "advancements.modernfoundry.foundry.fantastic_foundry.description": "Erstelle eine fantastische Gießerei, das Nether-Verhüttungshandbuch",
   "advancements.modernfoundry.foundry.alloyer.title": "Einfacher Legierungsbauer",
@@ -2431,5 +2343,14 @@
   "advancements.modernfoundry.world.slime_collector.title": "Schleimsammler",
   "advancements.modernfoundry.world.slime_collector.description": "Erhalte alle 6 Arten von Schleim",
   "advancements.modernfoundry.world.piggybackpack.title": "Schwein Huckepack",
-  "advancements.modernfoundry.world.piggybackpack.description": "Nimm ein Schwein mit einem Huckepack hoch"
+  "advancements.modernfoundry.world.piggybackpack.description": "Nimm ein Schwein mit einem Huckepack hoch",
+
+  "item.modernfoundry.diamond_ingot": "Diamantbarren",
+  "block.modernfoundry.molten_diamond_alloy_fluid": "Geschmolzene Diamantlegierung",
+  "fluid.modernfoundry.molten_diamond_alloy": "Geschmolzene Diamantlegierung",
+  "fluid.modernfoundry.flowing_molten_diamond_alloy": "Fließende geschmolzene Diamantlegierung",
+  "item.modernfoundry.molten_diamond_alloy_bucket": "Eimer mit geschmolzener Diamantlegierung",
+  "modernfoundry.configgui.onlyShowToolMaterialsInCreativeTab": "Nur Materialien mit Werkzeugköpfen anzeigen",
+  "item.modernfoundry.ingot_iron_cast": "Eisen-Ingotform",
+  "item.modernfoundry.ingot_netherite_cast": "Netherite-Ingotform"
 }

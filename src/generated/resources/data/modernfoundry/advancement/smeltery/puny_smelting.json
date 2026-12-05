@@ -1,5 +1,5 @@
 {
-  "parent": "modernfoundry:tools/materials_and_you",
+  "parent": "minecraft:recipes/root",
   "criteria": {
     "crafted_book": {
       "conditions": {

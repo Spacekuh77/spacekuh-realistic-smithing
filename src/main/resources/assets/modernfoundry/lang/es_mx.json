@@ -671,10 +671,6 @@
   "item.modernfoundry.molten_ender_bucket": "Cubeta de enderslime fundido",
   "fluid.modernfoundry.molten_ender.fluid_effect": "Al colocar bloques, convierte un bastón de slime en una varita de construcción.",
 
-  "block.modernfoundry.molten_porcelain_fluid": "Porcelana fundida",
-  "fluid.modernfoundry.molten_porcelain": "Porcelana fundida",
-  "fluid.modernfoundry.flowing_molten_porcelain": "Porcelana fundida fluyendo",
-  "item.modernfoundry.molten_porcelain_bucket": "Cubeta de porcelana fundida",
 
   "_comment": "Menas",
 
@@ -781,116 +777,26 @@
 
   "_comment": "Menas de Compatibilidad",
 
-  "block.modernfoundry.molten_tin_fluid": "Estaño fundido",
-  "fluid.modernfoundry.molten_tin": "Estaño fundido",
-  "fluid.modernfoundry.flowing_molten_tin": "Estaño fundido fluyendo",
-  "item.modernfoundry.molten_tin_bucket": "Cubeta de estaño fundido",
-  "fluid.modernfoundry.molten_tin.fluid_effect": "Dicen que las zanahorias son buenas para la vista, pero el estaño fundido es mejor.",
 
-  "block.modernfoundry.molten_aluminum_fluid": "Aluminio fundido",
-  "fluid.modernfoundry.molten_aluminum": "Aluminio fundido",
-  "fluid.modernfoundry.flowing_molten_aluminum": "Aluminio fundido fluyendo",
-  "item.modernfoundry.molten_aluminum_bucket": "Cubeta de aluminio fundido",
-  "fluid.modernfoundry.molten_aluminum.fluid_effect": "El aluminio fundido es como la leche, pero agresivo. Ideal para el combate cuando tus oponentes tienen demasiados efectos.",
 
-  "block.modernfoundry.molten_lead_fluid": "Plomo fundido",
-  "fluid.modernfoundry.molten_lead": "Plomo fundido",
-  "fluid.modernfoundry.flowing_molten_lead": "Plomo fundido fluyendo",
-  "item.modernfoundry.molten_lead_bucket": "Cubeta de plomo fundido",
-  "fluid.modernfoundry.molten_lead.fluid_effect": "El plomo fundido le da a tus ataques un pequeño impulso extra, si estás dispuesto a esperar.",
 
-  "block.modernfoundry.molten_silver_fluid": "Plata fundido",
-  "fluid.modernfoundry.molten_silver": "Plata fundido",
-  "fluid.modernfoundry.flowing_molten_silver": "Plata fundido fluyendo",
-  "item.modernfoundry.molten_silver_bucket": "Cubeta de plata fundido",
-  "fluid.modernfoundry.molten_silver.fluid_effect": "La plata fundida elimina las toxinas sin quitar los efectos beneficiosos.",
 
-  "block.modernfoundry.molten_nickel_fluid": "Níquel fundido",
-  "fluid.modernfoundry.molten_nickel": "Níquel fundido",
-  "fluid.modernfoundry.flowing_molten_nickel": "Níquel fundido fluyendo",
-  "item.modernfoundry.molten_nickel_bucket": "Cubeta de níquel fundido",
-  "fluid.modernfoundry.molten_nickel.fluid_effect": "El níquel fundido te permite dañar a tus enemigos y reducir el riesgo de represalias, ¿qué puede no gustarte?",
 
-  "block.modernfoundry.molten_zinc_fluid": "Zinc fundido",
-  "fluid.modernfoundry.molten_zinc": "Zinc fundido",
-  "fluid.modernfoundry.flowing_molten_zinc": "Zinc fundido fluyendo",
-  "item.modernfoundry.molten_zinc_bucket": "Cubeta de zinc fundido",
-  "fluid.modernfoundry.molten_zinc.fluid_effect": "El zinc fundido probablemente no sea la mejor opción para aumentar tu velocidad, tal vez la velocidad despiste a un oponente.",
 
-  "block.modernfoundry.molten_platinum_fluid": "Platino fundido",
-  "fluid.modernfoundry.molten_platinum": "Platino fundido",
-  "fluid.modernfoundry.flowing_molten_platinum": "Platino fundido fluyendo",
-  "item.modernfoundry.molten_platinum_bucket": "Cubeta de platino fundido",
-  "fluid.modernfoundry.molten_platinum.fluid_effect": "No estoy seguro de las aplicaciones del platino fundido ralentizando la velocidad de minado de tus enemigos, pero probablemente puedas idear una.",
 
-  "block.modernfoundry.molten_tungsten_fluid": "Wolframio fundido",
-  "fluid.modernfoundry.molten_tungsten": "Wolframio fundido",
-  "fluid.modernfoundry.flowing_molten_tungsten": "Wolframio fundido fluyendo",
-  "item.modernfoundry.molten_tungsten_bucket": "Cubeta de wolframio fundido",
-  "fluid.modernfoundry.molten_tungsten.fluid_effect": "El wolframio fundido es uno de los metales más pesados; con suerte mantendrá quietos a tus enemigos.",
 
-  "block.modernfoundry.molten_osmium_fluid": "Osmio fundido",
-  "fluid.modernfoundry.molten_osmium": "Osmio fundido",
-  "fluid.modernfoundry.flowing_molten_osmium": "Osmio fundido fluyendo",
-  "item.modernfoundry.molten_osmium_bucket": "Cubeta de osmio fundido",
-  "fluid.modernfoundry.molten_osmium.fluid_effect": "El osmio fundido mantiene quietos a tus enemigos para un futuro golpe.",
 
-  "block.modernfoundry.molten_uranium_fluid": "Uranio fundido",
-  "fluid.modernfoundry.molten_uranium": "Uranio fundido",
-  "fluid.modernfoundry.flowing_molten_uranium": "Uranio fundido fluyendo",
-  "item.modernfoundry.molten_uranium_bucket": "Cubeta de uranio fundido",
-  "fluid.modernfoundry.molten_uranium.fluid_effect": "No es seguro estar cerca de la desintegración radiactiva del uranio fundido, así que arrójalo sobre tus enemigos.",
 
-  "block.modernfoundry.molten_chromium_fluid": "Cromo fundido",
-  "fluid.modernfoundry.molten_chromium": "Cromo fundido",
-  "fluid.modernfoundry.flowing_molten_chromium": "Cromo fundido fluyendo",
-  "item.modernfoundry.molten_chromium_bucket": "Cubeta de cromo fundido",
-  "fluid.modernfoundry.molten_chromium.fluid_effect": "¡Si tan solo la suerte fuera realmente un efecto útil, este fluido sería genial para beber!",
 
-  "block.modernfoundry.molten_cadmium_fluid": "Cadmio fundido",
-  "fluid.modernfoundry.molten_cadmium": "Cadmio fundido",
-  "fluid.modernfoundry.flowing_molten_cadmium": "Cadmio fundido fluyendo",
-  "item.modernfoundry.molten_cadmium_bucket": "Cubeta de cadmio fundido",
-  "fluid.modernfoundry.molten_cadmium.fluid_effect": "Perfecto para peleas submarinas.",
 
 
   "_comment": "Aleaciones de Compatibilidad",
 
-  "block.modernfoundry.molten_bronze_fluid": "Bronce fundido",
-  "fluid.modernfoundry.molten_bronze": "Bronce fundido",
-  "fluid.modernfoundry.flowing_molten_bronze": "Bronce fundido fluyendo",
-  "item.modernfoundry.molten_bronze_bucket": "Cubeta de bronce fundido",
-  "fluid.modernfoundry.molten_bronze.fluid_effect": "El bronce fundido es la bebida de color marrón oscuro perfecta para cuando necesitas mantenerte alejado y evitar a los phantoms.",
 
-  "block.modernfoundry.molten_brass_fluid": "Latón fundido",
-  "fluid.modernfoundry.molten_brass": "Latón fundido",
-  "fluid.modernfoundry.flowing_molten_brass": "Latón fundido fluyendo",
-  "item.modernfoundry.molten_brass_bucket": "Cubeta de latón fundido",
-  "fluid.modernfoundry.molten_brass.fluid_effect": "El latón fundido te ayuda a resistir el calor, y el segundo sorbo es gratis si calculas bien el tiempo.",
 
-  "block.modernfoundry.molten_electrum_fluid": "Electrum fundido",
-  "fluid.modernfoundry.molten_electrum": "Electrum fundido",
-  "fluid.modernfoundry.flowing_molten_electrum": "Electrum fundido fluyendo",
-  "item.modernfoundry.molten_electrum_bucket": "Cubeta de electrum fundido",
-  "fluid.modernfoundry.molten_electrum.fluid_effect": "El electrum fundido es genial para cuando necesitas minar rápido con un presupuesto bajo.",
 
-  "block.modernfoundry.molten_invar_fluid": "Invar fundido",
-  "fluid.modernfoundry.molten_invar": "Invar fundido",
-  "fluid.modernfoundry.flowing_molten_invar": "Invar fundido fluyendo",
-  "item.modernfoundry.molten_invar_bucket": "Cubeta de invar fundido",
-  "fluid.modernfoundry.molten_invar.fluid_effect": "El invar fundido puede ser útil si estás intentando comer ese pastel poderoso, pero por lo demás es un fluido extraño.",
 
-  "block.modernfoundry.molten_constantan_fluid": "Constantán fundido",
-  "fluid.modernfoundry.molten_constantan": "Constantán fundido",
-  "fluid.modernfoundry.flowing_molten_constantan": "Constantán fundido fluyendo",
-  "item.modernfoundry.molten_constantan_bucket": "Cubeta de constantán fundido",
-  "fluid.modernfoundry.molten_constantan.fluid_effect": "El constantán fundido es útil contra oponentes humanos quizás, pero no tanto contra monstruos.",
 
-  "block.modernfoundry.molten_pewter_fluid": "Peltre fundido",
-  "fluid.modernfoundry.molten_pewter": "Peltre fundido",
-  "fluid.modernfoundry.flowing_molten_pewter": "Peltre fundido fluyendo",
-  "item.modernfoundry.molten_pewter_bucket": "Cubeta de peltre fundido",
-  "fluid.modernfoundry.molten_pewter.fluid_effect": "El peltre fundido probablemente tenga menos riesgo que el veneno para aumentar tu fuerza, pero no por mucho.",
 
   "block.modernfoundry.molten_steel_fluid": "Acero fundido",
   "fluid.modernfoundry.molten_steel": "Acero fundido",
@@ -900,70 +806,21 @@
 
   "_comment": "Aleaciones de Thermal",
 
-  "block.modernfoundry.molten_enderium_fluid": "Enderium fundido",
-  "fluid.modernfoundry.molten_enderium": "Enderium fundido",
-  "fluid.modernfoundry.flowing_molten_enderium": "Enderium fundido fluyendo",
-  "item.modernfoundry.molten_enderium_bucket": "Cubeta de enderium fundido",
-  "fluid.modernfoundry.molten_enderium.fluid_effect": "El enderium fundido es ideal como arma, evitando que los enemigos se teletransporten mientras luchas.",
 
-  "block.modernfoundry.molten_lumium_fluid": "Lumium fundido",
-  "fluid.modernfoundry.molten_lumium": "Lumium fundido",
-  "fluid.modernfoundry.flowing_molten_lumium": "Lumium fundido fluyendo",
-  "item.modernfoundry.molten_lumium_bucket": "Cubeta de lumium fundido",
-  "fluid.modernfoundry.molten_lumium.fluid_effect": "El lumium fundido se usa para no perder de vista al objetivo o para realizar un escape rápido pero obvio.",
 
-  "block.modernfoundry.molten_signalum_fluid": "Signalum fundido",
-  "fluid.modernfoundry.molten_signalum": "Signalum fundido",
-  "fluid.modernfoundry.flowing_molten_signalum": "Signalum fundido fluyendo",
-  "item.modernfoundry.molten_signalum_bucket": "Cubeta de signalum fundido",
 
   "_comment": "Aleaciones de Mekanism",
 
-  "block.modernfoundry.molten_refined_glowstone_fluid": "Piedra luminosa refinada fundida",
-  "fluid.modernfoundry.molten_refined_glowstone": "Piedra luminosa refinada fundida",
-  "fluid.modernfoundry.flowing_molten_refined_glowstone": "Piedra luminosa refinada fundida fluyendo",
-  "item.modernfoundry.molten_refined_glowstone_bucket": "Cubeta de piedra luminosa refinada fundida",
-  "fluid.modernfoundry.molten_refined_glowstone.fluid_effect": "La piedra luminosa refinada fundida es genial para rastrear objetivos sin sacrificar mucho daño.",
 
-  "block.modernfoundry.molten_refined_obsidian_fluid": "Obsidiana refinada fundida",
-  "fluid.modernfoundry.molten_refined_obsidian": "Obsidiana refinada fundida",
-  "fluid.modernfoundry.flowing_molten_refined_obsidian": "Obsidiana refinada fundida fluyendo",
-  "item.modernfoundry.molten_refined_obsidian_bucket": "Cubeta de obsidiana refinada fundida",
-  "fluid.modernfoundry.molten_refined_obsidian.fluid_effect": "La obsidiana refinada fundida maximiza el daño contra objetivos con armadura.",
 
   "_comment": "Aleaciones del Cosmere",
 
-  "block.modernfoundry.molten_nicrosil_fluid": "Nicrosil fundido",
-  "fluid.modernfoundry.molten_nicrosil": "Nicrosil fundido",
-  "fluid.modernfoundry.flowing_molten_nicrosil": "Nicrosil fundido fluyendo",
-  "item.modernfoundry.molten_nicrosil_bucket": "Cubeta de nicrosil fundido",
-  "fluid.modernfoundry.molten_nicrosil.fluid_effect": "El nicrosil tiene una atracción innata por la magia; parece un desperdicio usarlo así.",
 
-  "block.modernfoundry.molten_duralumin_fluid": "Duraluminio fundido",
-  "fluid.modernfoundry.molten_duralumin": "Duraluminio fundido",
-  "fluid.modernfoundry.flowing_molten_duralumin": "Duraluminio fundido fluyendo",
-  "item.modernfoundry.molten_duralumin_bucket": "Cubeta de duraluminio fundido",
-  "fluid.modernfoundry.molten_duralumin.fluid_effect": "Te desconecta del mundo.",
 
-  "block.modernfoundry.molten_bendalloy_fluid": "Bendalloy fundido",
-  "fluid.modernfoundry.molten_bendalloy": "Bendalloy fundido",
-  "fluid.modernfoundry.flowing_molten_bendalloy": "Bendalloy fundido fluyendo",
-  "item.modernfoundry.molten_bendalloy_bucket": "Cubeta de bendalloy fundido",
-  "fluid.modernfoundry.molten_bendalloy.fluid_effect": "Un refrigerio perfecto para el medio de una batalla.",
 
   "_comment": "Aleaciones de Twilight Forest",
 
-  "block.modernfoundry.molten_steeleaf": "Hoja de acero fundida",
-  "fluid.modernfoundry.molten_steeleaf": "Hoja de acero fundida",
-  "fluid.modernfoundry.flowing_molten_steeleaf": "Hoja de acero fundida fluyendo",
-  "item.modernfoundry.molten_steeleaf_bucket": "Cubeta de hoja de acero fundida",
-  "fluid.modernfoundry.molten_steeleaf.fluid_effect": "Útil tanto para ti como para tu objetivo para maximizar la experiencia obtenida.",
 
-  "block.modernfoundry.fiery_liquid": "Líquido ígneo",
-  "fluid.modernfoundry.fiery_liquid": "Líquido ígneo",
-  "fluid.modernfoundry.flowing_fiery_liquid": "Líquido ígneo fluyendo",
-  "item.modernfoundry.fiery_liquid_bucket": "Cubeta de líquido ígneo",
-  "fluid.modernfoundry.fiery_liquid.fluid_effect": "Podrías pensar que es un trato fantástico, ¡tantos lingotes extra! Pero recuerda, el material ígneo es muy difícil de conseguir.",
 
 
   "_comment": "Contenidos de efectos de fluidos",

@@ -134,7 +134,6 @@ import modernmods.modernfoundry.smeltery.menu.AlloyerContainerMenu;
 import modernmods.modernfoundry.smeltery.menu.HeatingStructureContainerMenu;
 import modernmods.modernfoundry.smeltery.menu.MelterContainerMenu;
 import modernmods.modernfoundry.smeltery.menu.SingleItemContainerMenu;
-import modernmods.modernfoundry.tools.TinkerToolParts;
 
 import java.util.function.Consumer;
 import java.util.function.Function;
@@ -155,7 +154,6 @@ public final class TinkerSmeltery extends TinkerModule {
     "smeltery", () -> CreativeModeTab.builder().title(TConstruct.makeTranslation("itemGroup", "smeltery"))
                                      .icon(() -> new ItemStack(TinkerSmeltery.smelteryController))
                                      .displayItems(TinkerSmeltery::addTabItems)
-                                     .withTabsBefore(TinkerToolParts.tabToolParts.getId())
                                      .build());
 
   /* Bricks */
@@ -363,46 +361,15 @@ public final class TinkerSmeltery extends TinkerModule {
 
   // casts
   // basic
-  public static final ItemObject<Item> blankSandCast  = ITEMS.register("blank_sand_cast", ITEM_PROPS);
-  public static final ItemObject<Item> blankRedSandCast  = ITEMS.register("blank_red_sand_cast", ITEM_PROPS);
-  public static final CastItemObject ingotCast  = ITEMS.registerCast("ingot", ITEM_PROPS);
-  public static final CastItemObject nuggetCast = ITEMS.registerCast("nugget", ITEM_PROPS);
-  public static final CastItemObject gemCast    = ITEMS.registerCast("gem", ITEM_PROPS);
-  public static final CastItemObject rodCast    = ITEMS.registerCast("rod", ITEM_PROPS);
-  public static final CastItemObject repairKitCast = ITEMS.registerCast(TinkerToolParts.repairKit, ITEM_PROPS);
-  // compatability
-  public static final CastItemObject plateCast  = ITEMS.registerCast("plate", ITEM_PROPS);
-  public static final CastItemObject gearCast   = ITEMS.registerCast("gear", ITEM_PROPS);
-  public static final CastItemObject coinCast   = ITEMS.registerCast("coin", ITEM_PROPS);
-  public static final CastItemObject wireCast   = ITEMS.registerCast("wire", ITEM_PROPS);
-  // small tool heads
-  public static final CastItemObject pickHeadCast = ITEMS.registerCast(TinkerToolParts.pickHead, ITEM_PROPS);
-  public static final CastItemObject smallAxeHeadCast = ITEMS.registerCast(TinkerToolParts.smallAxeHead, ITEM_PROPS);
-  public static final CastItemObject smallBladeCast = ITEMS.registerCast(TinkerToolParts.smallBlade, ITEM_PROPS);
-  public static final CastItemObject adzeHeadCast = ITEMS.registerCast(TinkerToolParts.adzeHead, ITEM_PROPS);
-  // large tool heads
-  public static final CastItemObject hammerHeadCast   = ITEMS.registerCast(TinkerToolParts.hammerHead, ITEM_PROPS);
-  public static final CastItemObject broadBladeCast   = ITEMS.registerCast(TinkerToolParts.broadBlade, ITEM_PROPS);
-  public static final CastItemObject broadAxeHeadCast = ITEMS.registerCast(TinkerToolParts.broadAxeHead, ITEM_PROPS);
-  public static final CastItemObject largePlateCast  = ITEMS.registerCast(TinkerToolParts.largePlate, ITEM_PROPS);
-  // bindings
-  public static final CastItemObject toolBindingCast = ITEMS.registerCast(TinkerToolParts.toolBinding, ITEM_PROPS);
-  public static final CastItemObject toughBindingCast = ITEMS.registerCast(TinkerToolParts.toughBinding, ITEM_PROPS);
-  // tool rods
-  public static final CastItemObject toolHandleCast  = ITEMS.registerCast(TinkerToolParts.toolHandle, ITEM_PROPS);
-  public static final CastItemObject toughHandleCast = ITEMS.registerCast(TinkerToolParts.toughHandle, ITEM_PROPS);
-  // bow
-  public static final CastItemObject bowLimbCast = ITEMS.registerCast(TinkerToolParts.bowLimb, ITEM_PROPS);
-  public static final CastItemObject bowGripCast = ITEMS.registerCast(TinkerToolParts.bowGrip, ITEM_PROPS);
-  public static final ItemObject<Item> arrowCast = ITEMS.register("arrow_cast", TOOLTIP_ITEM);
-  // armor
-  public static final CastItemObject helmetPlatingCast = ITEMS.registerCast("helmet_plating", () -> new PartCastItem(ITEM_PROPS, () -> TinkerToolParts.plating.get(ArmorItem.Type.HELMET)));
-  public static final CastItemObject chestplatePlatingCast = ITEMS.registerCast("chestplate_plating", () -> new PartCastItem(ITEM_PROPS, () -> TinkerToolParts.plating.get(ArmorItem.Type.CHESTPLATE)));
-  public static final CastItemObject leggingsPlatingCast = ITEMS.registerCast("leggings_plating", () -> new PartCastItem(ITEM_PROPS, () -> TinkerToolParts.plating.get(ArmorItem.Type.LEGGINGS)));
-  public static final CastItemObject bootsPlatingCast = ITEMS.registerCast("boots_plating", () -> new PartCastItem(ITEM_PROPS, () -> TinkerToolParts.plating.get(ArmorItem.Type.BOOTS)));
-  public static final CastItemObject mailleCast = ITEMS.registerCast(TinkerToolParts.maille, ITEM_PROPS);
-  // dummy cast creation items
-  public static final EnumObject<ArmorItem.Type,DummyMaterialItem> dummyPlating = ITEMS.registerEnum(ModifiableArmorMaterial.ARMOR_TYPES, "plating_dummy", type -> new DummyMaterialItem(ITEM_PROPS));
+  public static final ItemObject<Item> blankSandCast = ITEMS.register("blank_sand_cast", ITEM_PROPS);
+  public static final ItemObject<Item> blankRedSandCast = ITEMS.register("blank_red_sand_cast", ITEM_PROPS);
+  public static final CastItemObject ingotCast = ITEMS.registerCast("ingot",
+    () -> new Item(new Item.Properties().durability(25)),
+    () -> new Item(new Item.Properties()),
+    () -> new Item(new Item.Properties()));
+  public static final ItemObject<Item> ingotIronCast = ITEMS.register("ingot_iron_cast", () -> new Item(new Item.Properties().durability(10)));
+  public static final ItemObject<Item> ingotNetheriteCast = ITEMS.register("ingot_netherite_cast", () -> new Item(new Item.Properties().durability(100)));
+  public static final ItemObject<Item> diamondIngot = ITEMS.register("diamond_ingot", ITEM_PROPS);
 
 
   /*
@@ -582,11 +549,6 @@ public final class TinkerSmeltery extends TinkerModule {
     output.accept(searedCastingTank);
     output.accept(scorchedProxyTank);
 
-    // cannons
-    output.accept(searedFluidCannon);
-    output.accept(scorchedFluidCannon);
-    output.accept(endFluidCannon);
-
     // seared blocks
     accept(output, searedBricks);
     accept(output, searedStone);
@@ -597,11 +559,6 @@ public final class TinkerSmeltery extends TinkerModule {
     accept(output, searedPaver);
     output.accept(searedLamp);
     output.accept(searedLadder);
-    output.accept(searedGlass);
-    output.accept(searedTintedGlass);
-    output.accept(searedSoulGlass);
-    output.accept(searedGlassPane);
-    output.accept(searedSoulGlassPane);
 
     // scorched blocks
     accept(output, scorchedBricks);
@@ -611,19 +568,16 @@ public final class TinkerSmeltery extends TinkerModule {
     accept(output, scorchedRoad);
     output.accept(scorchedLamp);
     output.accept(scorchedLadder);
-    output.accept(scorchedGlass);
-    output.accept(scorchedTintedGlass);
-    output.accept(scorchedSoulGlass);
-    output.accept(scorchedGlassPane);
-    output.accept(scorchedSoulGlassPane);
 
     // casts
-    addCasts(output, CastItemObject::get);
     output.accept(blankSandCast);
-    addCasts(output, CastItemObject::getSand);
     output.accept(blankRedSandCast);
-    addCasts(output, CastItemObject::getRedSand);
-    // dummy parts are in tool parts creative tab
+    output.accept(ingotCast.get());
+    output.accept(ingotCast.getSand());
+    output.accept(ingotCast.getRedSand());
+    output.accept(ingotIronCast);
+    output.accept(ingotNetheriteCast);
+    output.accept(diamondIngot);
 
     // buckets
     TinkerFluids.addTabItems(itemDisplayParameters, output);
@@ -645,58 +599,6 @@ public final class TinkerSmeltery extends TinkerModule {
     RetexturedHelper.addTagVariants(variant, scorchedDuct, TinkerTags.Items.SCORCHED_BLOCKS);
     RetexturedHelper.addTagVariants(variant, scorchedChute, TinkerTags.Items.SCORCHED_BLOCKS);
   }
-
-  /** Adds adds all casts of the given type to the tab */
-  private static void addCasts(CreativeModeTab.Output output, Function<CastItemObject,ItemLike> getter) {
-    // common casts
-    accept(output, getter, ingotCast);
-    accept(output, getter, nuggetCast);
-    accept(output, getter, gemCast);
-    accept(output, getter, rodCast);
-    accept(output, getter, repairKitCast);
-    // compat casts
-    acceptIfTag(output, getter, plateCast);
-    acceptIfTag(output, getter, gearCast);
-    acceptIfTag(output, getter, coinCast);
-    acceptIfTag(output, getter, wireCast);
-    // small heads
-    accept(output, getter, pickHeadCast);
-    accept(output, getter, smallAxeHeadCast);
-    accept(output, getter, smallBladeCast);
-    accept(output, getter, adzeHeadCast);
-    // large heads
-    accept(output, getter, hammerHeadCast);
-    accept(output, getter, broadAxeHeadCast);
-    accept(output, getter, broadBladeCast);
-    accept(output, getter, largePlateCast);
-    // binding and rods
-    accept(output, getter, toolHandleCast);
-    accept(output, getter, toolBindingCast);
-    accept(output, getter, toughHandleCast);
-    accept(output, getter, toughBindingCast);
-    // ranged
-    accept(output, getter, bowLimbCast);
-    accept(output, getter, bowGripCast);
-    output.accept(arrowCast);
-    // no binding cast
-    // armor
-    accept(output, getter, helmetPlatingCast);
-    accept(output, getter, chestplatePlatingCast);
-    accept(output, getter, leggingsPlatingCast);
-    accept(output, getter, bootsPlatingCast);
-    accept(output, getter, mailleCast);
-  }
-
-  /** Adds a cast to the tab */
-  private static void accept(CreativeModeTab.Output output, Function<CastItemObject,ItemLike> getter, CastItemObject cast) {
-    output.accept(getter.apply(cast));
-  }
-
-  /** Adds a cast to the tab */
-  private static void acceptIfTag(CreativeModeTab.Output output, Function<CastItemObject,ItemLike> getter, CastItemObject cast) {
-    acceptIfTag(output, getter.apply(cast), ItemTags.create(commonResource(cast.getName().getPath() + "s")));
-  }
-
 
   // properties
 

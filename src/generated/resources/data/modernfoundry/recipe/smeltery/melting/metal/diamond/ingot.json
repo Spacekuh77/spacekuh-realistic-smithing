@@ -1,0 +1,13 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "modernfoundry:smeltery/melting/metal/diamond/ingot",
+  "ingredient": {
+    "tag": "c:ingots/diamond"
+  },
+  "result": {
+    "amount": 90,
+    "tag": "c:molten_diamond_alloy"
+  },
+  "temperature": 1538,
+  "time": 60
+}

@@ -1,5 +1,7 @@
 {
   "values": [
-    "modernfoundry:ingot_cast"
+    "modernfoundry:ingot_cast",
+    "modernfoundry:ingot_iron_cast",
+    "modernfoundry:ingot_netherite_cast"
   ]
 }

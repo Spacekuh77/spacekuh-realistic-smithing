@@ -66,6 +66,7 @@ public class FluidTextureProvider extends AbstractFluidTextureProvider {
     alloy(TinkerFluids.moltenAmethystBronze);
     alloy(TinkerFluids.moltenPigIron);
     alloy(TinkerFluids.moltenRoseGold);
+    named(TinkerFluids.moltenDiamondAlloy, "molten/ore/diamond");
     // alloy - nether
     alloy(TinkerFluids.moltenManyullyn);
     alloy(TinkerFluids.moltenHepatizon);

@@ -17,6 +17,7 @@ import net.minecraft.world.level.storage.loot.functions.SetItemCountFunction;
 import net.minecraft.world.level.storage.loot.parameters.LootContextParamSets;
 import net.minecraft.world.level.storage.loot.predicates.LootItemEntityPropertyCondition;
 import net.minecraft.world.level.storage.loot.providers.number.UniformGenerator;
+import net.minecraft.world.level.storage.loot.predicates.LootItemCondition;
 import net.neoforged.neoforge.common.data.GlobalLootModifierProvider;
 import net.neoforged.neoforge.common.loot.LootTableIdCondition;
 import modernmods.hilt.loot.AddEntryLootModifier;
@@ -30,6 +31,7 @@ import modernmods.modernfoundry.TConstruct;
 import modernmods.modernfoundry.common.TinkerTags;
 import modernmods.modernfoundry.common.json.BlockOrEntityCondition;
 import modernmods.modernfoundry.common.json.ConfigEnabledCondition;
+import modernmods.modernfoundry.common.loot.LootPolicyModifier;
 import modernmods.modernfoundry.library.json.loot.HasLootContextSetCondition;
 import modernmods.modernfoundry.shared.TinkerCommons;
 import modernmods.modernfoundry.shared.TinkerMaterials;
@@ -60,6 +62,8 @@ public class GlobalLootModifiersProvider extends GlobalLootModifierProvider {
     // generic modifier hook
     // TODO: look into migrating this fully to loot tables
     add("modifier_hook", ModifierLootModifier.builder().addCondition(BlockOrEntityCondition.INSTANCE).build());
+
+    add("loot_policy", new LootPolicyModifier(new LootItemCondition[0]));
 
     // tasty drops more bacon
     add("tasty_bacon", AddEntryLootModifier.builder(LootItem.lootTableItem(TinkerCommons.bacon))

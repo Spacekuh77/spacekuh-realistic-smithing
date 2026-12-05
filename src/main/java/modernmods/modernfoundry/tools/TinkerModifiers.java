@@ -28,6 +28,7 @@ import modernmods.hilt.registration.object.ItemObject;
 import modernmods.modernfoundry.TConstruct;
 import modernmods.modernfoundry.common.TinkerEffect;
 import modernmods.modernfoundry.common.TinkerModule;
+import modernmods.modernfoundry.common.loot.LootPolicyModifier;
 import modernmods.modernfoundry.library.json.predicate.modifier.ModifierPredicate;
 import modernmods.modernfoundry.library.json.predicate.modifier.SingleModifierPredicate;
 import modernmods.modernfoundry.library.json.predicate.modifier.SlotTypeModifierPredicate;
@@ -774,6 +775,7 @@ public final class TinkerModifiers extends TinkerModule {
    * Loot
    */
   public static final DeferredHolder<? super MapCodec<ModifierLootModifier>, MapCodec<ModifierLootModifier>> modifierLootModifier = GLOBAL_LOOT_MODIFIERS.register("modifier_hook", () -> ModifierLootModifier.CODEC);
+  public static final DeferredHolder<? super MapCodec<LootPolicyModifier>, MapCodec<LootPolicyModifier>> lootPolicyModifier = GLOBAL_LOOT_MODIFIERS.register("loot_policy", () -> LootPolicyModifier.CODEC);
   public static final DeferredHolder<? super LootItemConditionType, LootItemConditionType> hasModifierLootCondition = LOOT_CONDITIONS.register("has_modifier", () -> new LootItemConditionType(HasModifierLootCondition.CODEC));
   public static final DeferredHolder<LootItemFunctionType<?>, ? extends LootItemFunctionType<?>> modifierBonusFunction = LOOT_FUNCTIONS.register("modifier_bonus", () -> new LootItemFunctionType<>(ModifierBonusLootFunction.CODEC));
   public static final DeferredHolder<? super LootItemConditionType, LootItemConditionType> chrysophiliteLootCondition = LOOT_CONDITIONS.register("has_chrysophilite", () -> new LootItemConditionType(ChrysophiliteLootCondition.CODEC));

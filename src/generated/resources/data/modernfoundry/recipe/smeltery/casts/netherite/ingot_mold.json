@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "modernfoundry:ingot_mold",
+  "ingredients": [
+    { "item": "modernfoundry:ingot_cast" },
+    { "tag": "c:ingots/netherite" }
+  ],
+  "result": {
+    "count": 1,
+    "id": "modernfoundry:ingot_netherite_cast"
+  }
+}

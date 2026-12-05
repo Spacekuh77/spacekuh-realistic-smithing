@@ -20,9 +20,14 @@ public class ItemDeferredRegisterExtension extends ItemDeferredRegister {
    * @return  Object containing casts
    */
   public CastItemObject registerCast(String name, Supplier<? extends Item> constructor) {
-    ItemObject<Item> cast = register(name + "_cast", constructor);
-    ItemObject<Item> sandCast = register(name + "_sand_cast", constructor);
-    ItemObject<Item> redSandCast = register(name + "_red_sand_cast", constructor);
+    return registerCast(name, constructor, constructor, constructor);
+  }
+
+  /** Registers a set of three casts with variant-specific item properties. */
+  public CastItemObject registerCast(String name, Supplier<? extends Item> goldConstructor, Supplier<? extends Item> sandConstructor, Supplier<? extends Item> redSandConstructor) {
+    ItemObject<Item> cast = register(name + "_cast", goldConstructor);
+    ItemObject<Item> sandCast = register(name + "_sand_cast", sandConstructor);
+    ItemObject<Item> redSandCast = register(name + "_red_sand_cast", redSandConstructor);
     return new CastItemObject(resource(name), cast, sandCast, redSandCast);
   }
 

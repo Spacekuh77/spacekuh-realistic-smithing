@@ -98,7 +98,6 @@ import java.util.Objects;
 /**
  * Event subscriber for tool events
  */
-@EventBusSubscriber(modid = TConstruct.MOD_ID, bus = Bus.GAME)
 public class ToolEvents {
   /** Replaces Forge's removed item-level block-start-break hook on NeoForge. */
   @SubscribeEvent(priority = EventPriority.LOWEST)

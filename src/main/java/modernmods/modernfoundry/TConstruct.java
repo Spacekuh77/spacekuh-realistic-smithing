@@ -13,7 +13,6 @@ import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.ModContainer;
 import net.neoforged.fml.common.Mod;
-import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.fml.event.lifecycle.FMLCommonSetupEvent;
 import net.neoforged.fml.loading.FMLEnvironment;
 import net.neoforged.neoforge.network.event.RegisterPayloadHandlersEvent;
@@ -56,7 +55,6 @@ import java.util.function.Supplier;
  */
 
 @Mod(TConstruct.MOD_ID)
-@EventBusSubscriber(bus = EventBusSubscriber.Bus.MOD)
 public class TConstruct {
 
   public static final String MOD_ID = "modernfoundry";
@@ -79,17 +77,8 @@ public class TConstruct {
     // base
     bus.register(new TinkerCommons());
     bus.register(new TinkerMaterials());
-    new TinkerEffects();
-    bus.register(new TinkerGadgets());
     bus.register(new TinkerAttributes());
-    // world
-    bus.register(new TinkerWorld());
-    new TinkerStructures();
-    // tools
-    bus.register(new TinkerTables());
-    bus.register(new TinkerModifiers());
-    new TinkerToolParts();
-    bus.register(new TinkerTools());
+    new TinkerEffects();
     // smeltery
     bus.register(new TinkerSmeltery());
     bus.register(new TinkerFluids());
@@ -109,12 +98,6 @@ public class TConstruct {
   /** Gets the mod event bus for classes that still register themselves statically. */
   public static IEventBus getModBus() {
     return modBus;
-  }
-
-  @SubscribeEvent
-  static void commonSetup(final FMLCommonSetupEvent event) {
-    ToolDefinitionLoader.init();
-    StationSlotLayoutLoader.init();
   }
 
   /* Utils */

@@ -57,7 +57,6 @@ import modernmods.modernfoundry.library.client.modifiers.model.ModifierModel;
 import modernmods.modernfoundry.library.client.modifiers.model.NestedModifierModel;
 import modernmods.modernfoundry.library.client.modifiers.model.TankModifierModel;
 import modernmods.modernfoundry.library.client.modifiers.model.TrimModifierModel;
-import modernmods.modernfoundry.tools.client.SlimeskullModifierModel;
 
 import java.util.function.Consumer;
 
@@ -115,8 +114,6 @@ public class TinkerClient {
     ModifierModel.LOADER.register(getResource("fluid"), FluidModifierModel.LOADER);
     ModifierModel.LOADER.register(getResource("tank"), TankModifierModel.LOADER);
     ModifierModel.LOADER.register(getResource("material_has_fallback"), MaterialHasFallbackModifierModel.LOADER);
-    // specialized
-    ModifierModel.LOADER.register(getResource("slimeskull"), SlimeskullModifierModel.LOADER);
   }
 
   @SubscribeEvent

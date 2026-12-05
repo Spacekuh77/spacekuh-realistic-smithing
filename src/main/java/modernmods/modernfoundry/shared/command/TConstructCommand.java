@@ -21,7 +21,6 @@ import modernmods.modernfoundry.shared.command.argument.ModifierTagSource;
 import modernmods.modernfoundry.shared.command.argument.SlotTypeArgument;
 import modernmods.modernfoundry.shared.command.argument.ToolStatArgument;
 import modernmods.modernfoundry.shared.command.subcommand.DurabilityCommand;
-import modernmods.modernfoundry.shared.command.subcommand.GenerateHiddenFluidsCommand;
 import modernmods.modernfoundry.shared.command.subcommand.GenerateMeltingRecipesCommand;
 import modernmods.modernfoundry.shared.command.subcommand.GeneratePartTexturesCommand;
 import modernmods.modernfoundry.shared.command.subcommand.MaterialsCommand;
@@ -80,7 +79,6 @@ public class TConstructCommand {
     register(builder, "generate", b -> {
       register(b, "part_textures", GeneratePartTexturesCommand::register);
       register(b, "melting_recipes", bb -> GenerateMeltingRecipesCommand.register(bb, context));
-      register(b, "hidden_fluids_tag", GenerateHiddenFluidsCommand::register);
     });
 
     // register final command

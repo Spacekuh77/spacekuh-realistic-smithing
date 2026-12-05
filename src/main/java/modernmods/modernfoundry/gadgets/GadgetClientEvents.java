@@ -17,7 +17,6 @@ import modernmods.modernfoundry.gadgets.entity.shuriken.ShurikenEntityBase;
 import modernmods.modernfoundry.tools.client.material.ThrownShurikenRenderer;
 
 @SuppressWarnings("unused")
-@EventBusSubscriber(modid=TConstruct.MOD_ID, value=Dist.CLIENT, bus=Bus.MOD)
 public class GadgetClientEvents extends ClientEventBase {
   @SubscribeEvent
   static void registerModels(RegisterAdditional event) {

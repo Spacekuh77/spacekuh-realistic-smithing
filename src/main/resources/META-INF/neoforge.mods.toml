@@ -1,18 +1,16 @@
 modLoader="javafml"
 loaderVersion="${loader_range}"
-issueTrackerURL="https://github.com/Modern-Mods/ModernFoundry/issues"
 logoFile="logo.png"
 license="MIT"
 
 [[mods]]
     modId="modernfoundry"
     version="${version}"
-    displayName="Modern Foundry"
-    authors="Modern Mods"
+    displayName="Spacekuh realistic Smithing"
+    authors="Spacekuh; AI-assisted with OpenAI Codex; see NOTICE.md for upstream credits"
     description='''
-Build tools, refine materials, and master the Modern Foundry.
+An unofficial NeoForge 1.21.1 fork focused on realistic smelting and casting progression.
     '''
-    displayURL="https://github.com/Modern-Mods/ModernFoundry"
     
 [[dependencies.modernfoundry]]
     modId="neoforge"

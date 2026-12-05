@@ -1,9 +1,3 @@
 {
-  "values": [
-    "modernfoundry:earth_earth_slime_grass",
-    "modernfoundry:earth_sky_slime_grass",
-    "modernfoundry:earth_ichor_slime_grass",
-    "modernfoundry:earth_ender_slime_grass",
-    "modernfoundry:earth_vanilla_slime_grass"
-  ]
+  "values": []
 }

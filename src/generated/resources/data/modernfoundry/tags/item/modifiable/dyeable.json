@@ -1,23 +1,3 @@
 {
-  "values": [
-    "modernfoundry:arrow",
-    "modernfoundry:sky_staff",
-    "modernfoundry:earth_staff",
-    "modernfoundry:ichor_staff",
-    "modernfoundry:ender_staff",
-    "modernfoundry:travelers_helmet",
-    "modernfoundry:travelers_chestplate",
-    "modernfoundry:travelers_leggings",
-    "modernfoundry:travelers_boots",
-    "modernfoundry:plate_helmet",
-    "modernfoundry:plate_chestplate",
-    "modernfoundry:plate_leggings",
-    "modernfoundry:plate_boots",
-    "modernfoundry:slime_helmet",
-    "modernfoundry:slimy_chestplate",
-    "modernfoundry:slime_leggings",
-    "modernfoundry:slime_boots",
-    "modernfoundry:slime_wings",
-    "modernfoundry:travelers_shield"
-  ]
+  "values": []
 }

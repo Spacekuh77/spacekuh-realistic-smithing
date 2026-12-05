@@ -1,9 +1,0 @@
-{
-  "level_display": "modernfoundry:default",
-  "modules": [
-    {
-      "type": "modernfoundry:soulspeed",
-      "flat": 1
-    }
-  ]
-}

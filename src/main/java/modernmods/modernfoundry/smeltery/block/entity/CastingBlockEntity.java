@@ -17,6 +17,7 @@ import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.inventory.AbstractContainerMenu;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
+import net.neoforged.neoforge.common.Tags;
 import net.minecraft.world.item.crafting.RecipeHolder;
 import net.minecraft.world.item.crafting.RecipeType;
 import net.minecraft.world.level.Level;
@@ -305,6 +306,16 @@ public abstract class CastingBlockEntity extends TableBlockEntity implements Wor
         ICastingRecipe recipe = currentRecipe.value();
         boolean consumed = recipe.isConsumed(castingInventory);
         ItemStack output = recipe.assemble(castingInventory, level.registryAccess());
+        ItemStack cast = getItem(INPUT);
+        if (!consumed && cast.is(TinkerSmeltery.ingotCast.getMultiUseTag()) && output.is(Tags.Items.INGOTS)) {
+          int nextDamage = cast.getDamageValue() + 1;
+          if (nextDamage >= cast.getMaxDamage()) {
+            consumed = true;
+          } else {
+            cast.setDamageValue(nextDamage);
+            setItem(INPUT, cast);
+          }
+        }
         if (recipe.switchSlots() != lastRedstone) {
           if (!consumed) {
             setItem(OUTPUT, getItem(INPUT));

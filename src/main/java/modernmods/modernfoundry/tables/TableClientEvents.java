@@ -23,7 +23,6 @@ import modernmods.modernfoundry.tables.client.inventory.TinkerChestScreen;
 import modernmods.modernfoundry.tables.client.inventory.TinkerStationScreen;
 
 @SuppressWarnings("unused")
-@EventBusSubscriber(modid=TConstruct.MOD_ID, value=Dist.CLIENT, bus=Bus.MOD)
 public class TableClientEvents extends ClientEventBase {
   @SubscribeEvent
   static void registerRenderers(EntityRenderersEvent.RegisterRenderers event) {

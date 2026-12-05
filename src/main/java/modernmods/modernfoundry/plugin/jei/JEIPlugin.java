@@ -128,7 +128,6 @@ import modernmods.modernfoundry.smeltery.block.component.SearedTankBlock.TankTyp
 import modernmods.modernfoundry.smeltery.client.screen.AlloyerScreen;
 import modernmods.modernfoundry.smeltery.client.screen.HeatingStructureScreen;
 import modernmods.modernfoundry.smeltery.client.screen.MelterScreen;
-import modernmods.modernfoundry.smeltery.data.SmelteryCompat;
 import modernmods.modernfoundry.smeltery.item.CopperCanItem;
 import modernmods.modernfoundry.smeltery.item.TankItem;
 import modernmods.modernfoundry.tables.TinkerTables;
@@ -549,19 +548,7 @@ public class JEIPlugin implements IModPlugin {
     }
 
     // fluid hiding, buckets are hidden via the creative tab logic
-    // hide compat that is not present
     List<FluidStack> removeFluids = new ArrayList<>();
-    compatLoop:
-    for (SmelteryCompat compat : SmelteryCompat.values()) {
-      // if none of the tags exist, remove the fluid
-      if (!compat.isPresent()) {
-        removeFluid(removeFluids, compat.getFluid().get());
-      }
-    }
-    if (!ModList.get().isLoaded("ceramics")) {
-      removeFluid(removeFluids, TinkerFluids.moltenPorcelain.get());
-    }
-
     // add potion fluids for each potion variant if requested
     if (Config.CLIENT.showPotionFluidInJEI.get()) {
       manager.addIngredientsAtRuntime(NeoForgeTypes.FLUID_STACK,

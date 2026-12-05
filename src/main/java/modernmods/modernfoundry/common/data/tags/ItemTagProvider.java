@@ -162,6 +162,9 @@ public class ItemTagProvider extends ItemTagsProvider {
     this.tag(TinkerTags.Items.SLIMEBALL_AMMO).add(Items.MAGMA_CREAM);
 
     this.tag(Tags.Items.INGOTS).add(TinkerSmeltery.searedBrick.get(), TinkerSmeltery.scorchedBrick.get(), TinkerToolParts.fakeIngot.get()).addTag(TinkerTags.Items.INGOTS_NETHERITE_SCRAP);
+    TagKey<Item> diamondIngots = TagKey.create(Registries.ITEM, ResourceLocation.fromNamespaceAndPath("c", "ingots/diamond"));
+    this.tag(diamondIngots).add(TinkerSmeltery.diamondIngot.get());
+    this.tag(Tags.Items.INGOTS).addTag(diamondIngots);
     this.tag(Tags.Items.NUGGETS).addTags(TinkerTags.Items.NUGGETS_COPPER, TinkerTags.Items.NUGGETS_NETHERITE, TinkerTags.Items.NUGGETS_NETHERITE_SCRAP);
     this.tag(TinkerTags.Items.BONES).add(Items.BONE);
     this.tag(TinkerTags.Items.WITHER_BONES).add(TinkerMaterials.necroticBone.get()).addTag(TinkerTags.Items.WEIRD_WITHER_BONES_TAG);
@@ -614,47 +617,12 @@ public class ItemTagProvider extends ItemTagsProvider {
     this.tag(TinkerTags.Items.BLANK_SINGLE_USE_CASTS).add(TinkerSmeltery.blankSandCast.get(), TinkerSmeltery.blankRedSandCast.get());
     // basic
     addCast.accept(TinkerSmeltery.ingotCast);
-    addCast.accept(TinkerSmeltery.nuggetCast);
-    addCast.accept(TinkerSmeltery.gemCast);
-    addCast.accept(TinkerSmeltery.rodCast);
-    addCast.accept(TinkerSmeltery.repairKitCast);
-    // compatibility
-    addCast.accept(TinkerSmeltery.plateCast);
-    addCast.accept(TinkerSmeltery.gearCast);
-    addCast.accept(TinkerSmeltery.coinCast);
-    addCast.accept(TinkerSmeltery.wireCast);
-    // small heads
-    addCast.accept(TinkerSmeltery.pickHeadCast);
-    addCast.accept(TinkerSmeltery.smallAxeHeadCast);
-    addCast.accept(TinkerSmeltery.smallBladeCast);
-    addCast.accept(TinkerSmeltery.adzeHeadCast);
-    // large heads
-    addCast.accept(TinkerSmeltery.hammerHeadCast);
-    addCast.accept(TinkerSmeltery.broadAxeHeadCast);
-    addCast.accept(TinkerSmeltery.broadBladeCast);
-    addCast.accept(TinkerSmeltery.largePlateCast);
-    // bindings
-    addCast.accept(TinkerSmeltery.toolBindingCast);
-    addCast.accept(TinkerSmeltery.toughBindingCast);
-    // tool rods
-    addCast.accept(TinkerSmeltery.toolHandleCast);
-    addCast.accept(TinkerSmeltery.toughHandleCast);
-    // bow
-    addCast.accept(TinkerSmeltery.bowLimbCast);
-    addCast.accept(TinkerSmeltery.bowGripCast);
-    // armor
-    addCast.accept(TinkerSmeltery.helmetPlatingCast);
-    addCast.accept(TinkerSmeltery.chestplatePlatingCast);
-    addCast.accept(TinkerSmeltery.leggingsPlatingCast);
-    addCast.accept(TinkerSmeltery.bootsPlatingCast);
-    addCast.accept(TinkerSmeltery.mailleCast);
-
-    // arrow patterns are basically a gold cast
-    goldCasts.add(TinkerSmeltery.arrowCast.get());
+    this.tag(TinkerSmeltery.ingotCast.getMultiUseTag()).add(TinkerSmeltery.ingotIronCast.get(), TinkerSmeltery.ingotNetheriteCast.get());
 
     // add all casts to a common tag
     this.tag(TinkerTags.Items.CASTS)
         .addTags(TinkerTags.Items.GOLD_CASTS, TinkerTags.Items.SAND_CASTS, TinkerTags.Items.RED_SAND_CASTS, TinkerTags.Items.TABLE_EMPTY_CASTS, TinkerTags.Items.BASIN_EMPTY_CASTS);
+    this.tag(TinkerTags.Items.CASTS).add(TinkerSmeltery.ingotIronCast.get(), TinkerSmeltery.ingotNetheriteCast.get());
     this.tag(TinkerTags.Items.TABLE_EMPTY_CASTS).add(TinkerCommons.goldBars.asItem());
     this.tag(TinkerTags.Items.BASIN_EMPTY_CASTS).add(TinkerCommons.goldPlatform.asItem());
 

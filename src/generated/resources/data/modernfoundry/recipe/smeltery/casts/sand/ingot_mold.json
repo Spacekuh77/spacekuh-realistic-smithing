@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "modernfoundry:ingot_mold",
+  "ingredients": [
+    { "item": "minecraft:sand" },
+    { "item": "minecraft:clay_ball" }
+  ],
+  "result": {
+    "count": 1,
+    "id": "modernfoundry:ingot_sand_cast"
+  }
+}

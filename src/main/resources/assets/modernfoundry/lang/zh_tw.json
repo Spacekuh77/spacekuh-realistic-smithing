@@ -544,10 +544,6 @@
   "fluid.modernfoundry.flowing_molten_ender": "流動的熔融終界珍珠",
   "item.modernfoundry.molten_ender_bucket": "熔融終界珍珠桶",
 
-  "block.modernfoundry.molten_porcelain_fluid": "熔融陶瓷",
-  "fluid.modernfoundry.molten_porcelain": "熔融陶瓷",
-  "fluid.modernfoundry.flowing_molten_porcelain": "流動的熔融陶瓷",
-  "item.modernfoundry.molten_porcelain_bucket": "熔融陶瓷桶",
 
   "_comment": "Ores",
 
@@ -632,87 +628,23 @@
 
   "_comment": "Compat Ores",
 
-  "block.modernfoundry.molten_tin_fluid": "熔融錫",
-  "fluid.modernfoundry.molten_tin": "熔融錫",
-  "fluid.modernfoundry.flowing_molten_tin": "流動的熔融錫",
-  "item.modernfoundry.molten_tin_bucket": "熔融錫桶",
 
-  "block.modernfoundry.molten_aluminum_fluid": "熔融鋁",
-  "fluid.modernfoundry.molten_aluminum": "熔融鋁",
-  "fluid.modernfoundry.flowing_molten_aluminum": "流動的熔融鋁",
-  "item.modernfoundry.molten_aluminum_bucket": "熔融鋁桶",
 
-  "block.modernfoundry.molten_lead_fluid": "熔融鉛",
-  "fluid.modernfoundry.molten_lead": "熔融鉛",
-  "fluid.modernfoundry.flowing_molten_lead": "流動的熔融鉛",
-  "item.modernfoundry.molten_lead_bucket": "熔融鉛桶",
 
-  "block.modernfoundry.molten_silver_fluid": "熔融銀",
-  "fluid.modernfoundry.molten_silver": "熔融銀",
-  "fluid.modernfoundry.flowing_molten_silver": "流動的熔融銀",
-  "item.modernfoundry.molten_silver_bucket": "熔融銀桶",
 
-  "block.modernfoundry.molten_nickel_fluid": "熔融鎳",
-  "fluid.modernfoundry.molten_nickel": "熔融鎳",
-  "fluid.modernfoundry.flowing_molten_nickel": "流動的熔融鎳",
-  "item.modernfoundry.molten_nickel_bucket": "熔融鎳桶",
 
-  "block.modernfoundry.molten_zinc_fluid": "熔融鋅",
-  "fluid.modernfoundry.molten_zinc": "熔融鋅",
-  "fluid.modernfoundry.flowing_molten_zinc": "流動的熔融鋅",
-  "item.modernfoundry.molten_zinc_bucket": "熔融鋅桶",
 
-  "block.modernfoundry.molten_platinum_fluid": "熔融鉑",
-  "fluid.modernfoundry.molten_platinum": "熔融鉑",
-  "fluid.modernfoundry.flowing_molten_platinum": "流動的熔融鉑",
-  "item.modernfoundry.molten_platinum_bucket": "熔融鉑桶",
 
-  "block.modernfoundry.molten_tungsten_fluid": "熔融鎢",
-  "fluid.modernfoundry.molten_tungsten": "熔融鎢",
-  "fluid.modernfoundry.flowing_molten_tungsten": "流動的熔融鎢",
-  "item.modernfoundry.molten_tungsten_bucket": "熔融鎢桶",
 
-  "block.modernfoundry.molten_osmium_fluid": "熔融鋨",
-  "fluid.modernfoundry.molten_osmium": "熔融鋨",
-  "fluid.modernfoundry.flowing_molten_osmium": "流動的熔融鋨",
-  "item.modernfoundry.molten_osmium_bucket": "熔融鋨桶",
 
-  "block.modernfoundry.molten_uranium_fluid": "熔融鈾",
-  "fluid.modernfoundry.molten_uranium": "熔融鈾",
-  "fluid.modernfoundry.flowing_molten_uranium": "流動的熔融鈾",
-  "item.modernfoundry.molten_uranium_bucket": "熔融鈾桶",
 
   "_comment": "Compat Alloys",
 
-  "block.modernfoundry.molten_bronze_fluid": "熔融青銅",
-  "fluid.modernfoundry.molten_bronze": "熔融青銅",
-  "fluid.modernfoundry.flowing_molten_bronze": "流動的熔融青銅",
-  "item.modernfoundry.molten_bronze_bucket": "熔融青銅桶",
 
-  "block.modernfoundry.molten_brass_fluid": "熔融黃銅",
-  "fluid.modernfoundry.molten_brass": "熔融黃銅",
-  "fluid.modernfoundry.flowing_molten_brass": "流動的熔融黃銅",
-  "item.modernfoundry.molten_brass_bucket": "熔融黃銅桶",
 
-  "block.modernfoundry.molten_electrum_fluid": "熔融琥珀金",
-  "fluid.modernfoundry.molten_electrum": "熔融琥珀金",
-  "fluid.modernfoundry.flowing_molten_electrum": "流動的熔融琥珀金",
-  "item.modernfoundry.molten_electrum_bucket": "熔融琥珀金桶",
 
-  "block.modernfoundry.molten_invar_fluid": "熔融殷鋼",
-  "fluid.modernfoundry.molten_invar": "熔融殷鋼",
-  "fluid.modernfoundry.flowing_molten_invar": "流動的熔融殷鋼",
-  "item.modernfoundry.molten_invar_bucket": "熔融殷鋼桶",
 
-  "block.modernfoundry.molten_constantan_fluid": "熔融康銅",
-  "fluid.modernfoundry.molten_constantan": "熔融康銅",
-  "fluid.modernfoundry.flowing_molten_constantan": "流動的熔融康銅",
-  "item.modernfoundry.molten_constantan_bucket": "熔融康銅桶",
 
-  "block.modernfoundry.molten_pewter_fluid": "熔融錫蠟",
-  "fluid.modernfoundry.molten_pewter": "熔融錫蠟",
-  "fluid.modernfoundry.flowing_molten_pewter": "流動的熔融錫蠟",
-  "item.modernfoundry.molten_pewter_bucket": "熔融錫蠟桶",
 
   "block.modernfoundry.molten_steel_fluid": "熔融鋼",
   "fluid.modernfoundry.molten_steel": "熔融鋼",
@@ -721,32 +653,12 @@
 
   "_comment": "Thermal Alloys",
 
-  "block.modernfoundry.molten_enderium_fluid": "熔融終界",
-  "fluid.modernfoundry.molten_enderium": "熔融終界",
-  "fluid.modernfoundry.flowing_molten_enderium": "流動的熔融終界",
-  "item.modernfoundry.molten_enderium_bucket": "熔融終界桶",
 
-  "block.modernfoundry.molten_lumium_fluid": "熔融流明",
-  "fluid.modernfoundry.molten_lumium": "熔融流明",
-  "fluid.modernfoundry.flowing_molten_lumium": "流動的熔融流明",
-  "item.modernfoundry.molten_lumium_bucket": "熔融流明桶",
 
-  "block.modernfoundry.molten_signalum_fluid": "熔融信素",
-  "fluid.modernfoundry.molten_signalum": "熔融信素",
-  "fluid.modernfoundry.flowing_molten_signalum": "流動的熔融信素",
-  "item.modernfoundry.molten_signalum_bucket": "熔融信素桶",
 
   "_comment": "Mekanism Alloys",
 
-  "block.modernfoundry.molten_refined_glowstone_fluid": "熔融強化螢石",
-  "fluid.modernfoundry.molten_refined_glowstone": "熔融強化螢石",
-  "fluid.modernfoundry.flowing_molten_refined_glowstone": "流動的熔融強化螢石",
-  "item.modernfoundry.molten_refined_glowstone_bucket": "熔融強化螢石桶",
 
-  "block.modernfoundry.molten_refined_obsidian_fluid": "熔融強化黑曜石",
-  "fluid.modernfoundry.molten_refined_obsidian": "熔融強化黑曜石",
-  "fluid.modernfoundry.flowing_molten_refined_obsidian": "流動的熔融強化黑曜石",
-  "item.modernfoundry.molten_refined_obsidian_bucket": "熔融強化黑曜石桶",
 
 
   "_comment": "Modern Foundry Gadgets",

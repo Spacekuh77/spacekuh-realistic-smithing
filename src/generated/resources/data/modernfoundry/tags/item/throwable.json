@@ -8,10 +8,6 @@
     "minecraft:experience_bottle",
     "minecraft:ender_eye",
     "minecraft:firework_rocket",
-    "modernfoundry:efln_ball",
-    "modernfoundry:flint_shuriken",
-    "modernfoundry:quartz_shuriken",
-    "modernfoundry:glow_ball",
     "#modernfoundry:modifiable/ammo/thrown",
     {
       "id": "twilightforest:ice_bomb",

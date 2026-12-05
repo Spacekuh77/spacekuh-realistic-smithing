@@ -14,6 +14,6 @@ import java.util.function.BiConsumer;
 public class AdvancementLootTableProvider implements LootTableSubProvider {
   @Override
   public void generate(BiConsumer<ResourceLocation, LootTable.Builder> consumer) {
-    consumer.accept(TConstruct.getResource("gameplay/starting_book"), LootTable.lootTable().withPool(LootPool.lootPool().setRolls(ConstantValue.exactly(1.0F)).add(LootItem.lootTableItem(TinkerCommons.materialsAndYou))));
+    consumer.accept(TConstruct.getResource("gameplay/starting_book"), LootTable.lootTable().withPool(LootPool.lootPool().setRolls(ConstantValue.exactly(1.0F)).add(LootItem.lootTableItem(TinkerCommons.punySmelting))));
   }
 }

@@ -416,10 +416,6 @@
   "fluid.modernfoundry.flowing_molten_ender": "Płynący stopiony Ender",
   "item.modernfoundry.molten_ender_bucket": "Wiadro stopionego Enderu",
 
-  "block.modernfoundry.molten_porcelain_fluid": "Stopiona porcelana",
-  "fluid.modernfoundry.molten_porcelain": "Stopiona porcelana",
-  "fluid.modernfoundry.flowing_molten_porcelain": "Płynąca stopiona porcelana",
-  "item.modernfoundry.molten_porcelain_bucket": "Wiadro stopionej porcelany",
 
   "_comment": "Ores",
 
@@ -499,87 +495,23 @@
 
   "_comment": "Compat Ores",
 
-  "block.modernfoundry.molten_tin_fluid": "Stopiona cyna",
-  "fluid.modernfoundry.molten_tin": "Stopiona cyna",
-  "fluid.modernfoundry.flowing_molten_tin": "Płynąca stopiona cyna",
-  "item.modernfoundry.molten_tin_bucket": "Wiadro stopionej cyny",
 
-  "block.modernfoundry.molten_aluminum_fluid": "Stopione aluminium",
-  "fluid.modernfoundry.molten_aluminum": "Stopione aluminium",
-  "fluid.modernfoundry.flowing_molten_aluminum": "Płynące stopione aluminium",
-  "item.modernfoundry.molten_aluminum_bucket": "Wiadro stopionego aluminium",
 
-  "block.modernfoundry.molten_lead_fluid": "Stopiony ołów",
-  "fluid.modernfoundry.molten_lead": "Stopiony ołów",
-  "fluid.modernfoundry.flowing_molten_lead": "Płynący stopiony ołów",
-  "item.modernfoundry.molten_lead_bucket": "Wiadro stopionego ołowiu",
 
-  "block.modernfoundry.molten_silver_fluid": "Stopione srebro",
-  "fluid.modernfoundry.molten_silver": "Stopione srebro",
-  "fluid.modernfoundry.flowing_molten_silver": "Płynące stopione srebro",
-  "item.modernfoundry.molten_silver_bucket": "Wiadro stopionego srebra",
 
-  "block.modernfoundry.molten_nickel_fluid": "Stopiony nikiel",
-  "fluid.modernfoundry.molten_nickel": "Stopiony nikiel",
-  "fluid.modernfoundry.flowing_molten_nickel": "Płynący stopiony nikiel",
-  "item.modernfoundry.molten_nickel_bucket": "Wiadro stopionego niklu",
 
-  "block.modernfoundry.molten_zinc_fluid": "Stopiony cynk",
-  "fluid.modernfoundry.molten_zinc": "Stopiony cynk",
-  "fluid.modernfoundry.flowing_molten_zinc": "Płynący stopiony cynk",
-  "item.modernfoundry.molten_zinc_bucket": "Wiadro stopionego cynku",
 
-  "block.modernfoundry.molten_platinum_fluid": "Stopiona platyna",
-  "fluid.modernfoundry.molten_platinum": "Stopiona platyna",
-  "fluid.modernfoundry.flowing_molten_platinum": "Płynąca stopiona platyna",
-  "item.modernfoundry.molten_platinum_bucket": "Wiadro stopionej platyny",
 
-  "block.modernfoundry.molten_tungsten_fluid": "Stopiony wolfram",
-  "fluid.modernfoundry.molten_tungsten": "Stopiony wolfram",
-  "fluid.modernfoundry.flowing_molten_tungsten": "Płynący stopiony wolfram",
-  "item.modernfoundry.molten_tungsten_bucket": "Wiadro stopionego wolframu",
 
-  "block.modernfoundry.molten_osmium_fluid": "Stopiony osm",
-  "fluid.modernfoundry.molten_osmium": "Stopiony osm",
-  "fluid.modernfoundry.flowing_molten_osmium": "Płynący stopiony osm",
-  "item.modernfoundry.molten_osmium_bucket": "Wiadro stopionego osmu",
 
-  "block.modernfoundry.molten_uranium_fluid": "Stopiony uran",
-  "fluid.modernfoundry.molten_uranium": "Stopiony uran",
-  "fluid.modernfoundry.flowing_molten_uranium": "Płynący stopiony uran",
-  "item.modernfoundry.molten_uranium_bucket": "Wiadro stopionego uranu",
 
   "_comment": "Compat Alloys",
 
-  "block.modernfoundry.molten_bronze_fluid": "Stopiony brąz",
-  "fluid.modernfoundry.molten_bronze": "Stopiony brąz",
-  "fluid.modernfoundry.flowing_molten_bronze": "Płynący stopiony brąz",
-  "item.modernfoundry.molten_bronze_bucket": "Wiadro stopionego brązu",
 
-  "block.modernfoundry.molten_brass_fluid": "Stopiony mosiądz",
-  "fluid.modernfoundry.molten_brass": "Stopiony mosiądz",
-  "fluid.modernfoundry.flowing_molten_brass": "Płynący stopiony mosiądz",
-  "item.modernfoundry.molten_brass_bucket": "Wiadro stopionego mosiądzu",
 
-  "block.modernfoundry.molten_electrum_fluid": "Stopione elektrum",
-  "fluid.modernfoundry.molten_electrum": "Stopione elektrum",
-  "fluid.modernfoundry.flowing_molten_electrum": "Płynące stopione elektrum",
-  "item.modernfoundry.molten_electrum_bucket": "Wiadro stopionego elektrum",
 
-  "block.modernfoundry.molten_invar_fluid": "Stopiony inwar",
-  "fluid.modernfoundry.molten_invar": "Stopiony inwar",
-  "fluid.modernfoundry.flowing_molten_invar": "Płynący stopiony inwar",
-  "item.modernfoundry.molten_invar_bucket": "Wiadro stopionego inwaru",
 
-  "block.modernfoundry.molten_constantan_fluid": "Stopiony konstantan",
-  "fluid.modernfoundry.molten_constantan": "Stopiony konstantan",
-  "fluid.modernfoundry.flowing_molten_constantan": "Płynący stopiony konstantan",
-  "item.modernfoundry.molten_constantan_bucket": "Wiadro stopionego konstantanu",
 
-  "block.modernfoundry.molten_pewter_fluid": "Stopiony pewter",
-  "fluid.modernfoundry.molten_pewter": "Stopiony pewter",
-  "fluid.modernfoundry.flowing_molten_pewter": "Płynący stopiony pewter",
-  "item.modernfoundry.molten_pewter_bucket": "Wiadro stopionego pewteru",
 
   "block.modernfoundry.molten_steel_fluid": "Stopiona stal",
   "fluid.modernfoundry.molten_steel": "Stopiona stal",

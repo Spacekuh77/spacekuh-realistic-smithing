@@ -481,10 +481,6 @@
   "fluid.modernfoundry.flowing_molten_ender": "흐르는 녹은 엔더",
   "item.modernfoundry.molten_ender_bucket": "녹은 엔더 양동이",
 
-  "block.modernfoundry.molten_porcelain_fluid": "녹은 도자기",
-  "fluid.modernfoundry.molten_porcelain": "녹은 도자기",
-  "fluid.modernfoundry.flowing_molten_porcelain": "흐르는 녹은 도자기",
-  "item.modernfoundry.molten_porcelain_bucket": "녹은 도자기 양동이",
 
 
   "block.modernfoundry.molten_iron_fluid": "녹은 철",
@@ -565,86 +561,22 @@
   "item.modernfoundry.molten_knightslime_bucket": "녹은 기사슬라임 양동이",
 
 
-  "block.modernfoundry.molten_tin_fluid": "녹은 주석",
-  "fluid.modernfoundry.molten_tin": "녹은 주석",
-  "fluid.modernfoundry.flowing_molten_tin": "흐르는 녹은 주석",
-  "item.modernfoundry.molten_tin_bucket": "녹은 주석 양동이",
-
-  "block.modernfoundry.molten_aluminum_fluid": "녹은 알루미늄",
-  "fluid.modernfoundry.molten_aluminum": "녹은 알루미늄",
-  "fluid.modernfoundry.flowing_molten_aluminum": "흐르는 녹은 알루미늄",
-  "item.modernfoundry.molten_aluminum_bucket": "녹은 알루미늄 양동이",
-
-  "block.modernfoundry.molten_lead_fluid": "녹은 납",
-  "fluid.modernfoundry.molten_lead": "녹은 납",
-  "fluid.modernfoundry.flowing_molten_lead": "흐르는 녹은 납",
-  "item.modernfoundry.molten_lead_bucket": "녹은 납 양동이",
-
-  "block.modernfoundry.molten_silver_fluid": "녹은 은",
-  "fluid.modernfoundry.molten_silver": "녹은 은",
-  "fluid.modernfoundry.flowing_molten_silver": "흐르는 녹은 은",
-  "item.modernfoundry.molten_silver_bucket": "녹은 은 양동이",
-
-  "block.modernfoundry.molten_nickel_fluid": "녹은 니켈",
-  "fluid.modernfoundry.molten_nickel": "녹은 니켈",
-  "fluid.modernfoundry.flowing_molten_nickel": "흐르는 녹은 니켈",
-  "item.modernfoundry.molten_nickel_bucket": "녹은 니켈 양동이",
-
-  "block.modernfoundry.molten_zinc_fluid": "녹은 아연",
-  "fluid.modernfoundry.molten_zinc": "녹은 아연",
-  "fluid.modernfoundry.flowing_molten_zinc": "흐르는 녹은 아연",
-  "item.modernfoundry.molten_zinc_bucket": "녹은 아연 양동이",
-
-  "block.modernfoundry.molten_platinum_fluid": "녹은 백금",
-  "fluid.modernfoundry.molten_platinum": "녹은 백금",
-  "fluid.modernfoundry.flowing_molten_platinum": "흐르는 녹은 백금",
-  "item.modernfoundry.molten_platinum_bucket": "녹은 백금 양동이",
-
-  "block.modernfoundry.molten_tungsten_fluid": "녹은 텅스텐",
-  "fluid.modernfoundry.molten_tungsten": "녹은 텅스텐",
-  "fluid.modernfoundry.flowing_molten_tungsten": "흐르는 녹은 텅스텐",
-  "item.modernfoundry.molten_tungsten_bucket": "녹은 텅스텐 양동이",
-
-  "block.modernfoundry.molten_osmium_fluid": "녹은 오스뮴",
-  "fluid.modernfoundry.molten_osmium": "녹은 오스뮴",
-  "fluid.modernfoundry.flowing_molten_osmium": "흐르는 녹은 오스뮴",
-  "item.modernfoundry.molten_osmium_bucket": "녹은 오스뮴 양동이",
-
-  "block.modernfoundry.molten_uranium_fluid": "녹은 우라늄",
-  "fluid.modernfoundry.molten_uranium": "녹은 우라늄",
-  "fluid.modernfoundry.flowing_molten_uranium": "흐르는 녹은 우라늄",
-  "item.modernfoundry.molten_uranium_bucket": "녹은 우라늄 양동이",
 
 
-  "block.modernfoundry.molten_bronze_fluid": "녹은 청동",
-  "fluid.modernfoundry.molten_bronze": "녹은 청동",
-  "fluid.modernfoundry.flowing_molten_bronze": "흐르는 녹은 청동",
-  "item.modernfoundry.molten_bronze_bucket": "녹은 청동 양동이",
 
-  "block.modernfoundry.molten_brass_fluid": "녹은 황동",
-  "fluid.modernfoundry.molten_brass": "녹은 황동",
-  "fluid.modernfoundry.flowing_molten_brass": "흐르는 녹은 황동",
-  "item.modernfoundry.molten_brass_bucket": "녹은 황동 양동이",
 
-  "block.modernfoundry.molten_electrum_fluid": "녹은 일렉트럼",
-  "fluid.modernfoundry.molten_electrum": "녹은 일렉트럼",
-  "fluid.modernfoundry.flowing_molten_electrum": "흐르는 녹은 일렉트럼",
-  "item.modernfoundry.molten_electrum_bucket": "녹은 일렉트럼 양동이",
 
-  "block.modernfoundry.molten_invar_fluid": "녹은 인바",
-  "fluid.modernfoundry.molten_invar": "녹은 인바",
-  "fluid.modernfoundry.flowing_molten_invar": "흐르는 녹은 인바",
-  "item.modernfoundry.molten_invar_bucket": "녹은 인바 양동이",
 
-  "block.modernfoundry.molten_constantan_fluid": "녹은 콘스탄탄",
-  "fluid.modernfoundry.molten_constantan": "녹은 콘스탄탄",
-  "fluid.modernfoundry.flowing_molten_constantan": "흐르는 녹은 콘스탄탄",
-  "item.modernfoundry.molten_constantan_bucket": "녹은 콘스탄탄 양동이",
 
-  "block.modernfoundry.molten_pewter_fluid": "녹은 백랍",
-  "fluid.modernfoundry.molten_pewter": "녹은 백랍",
-  "fluid.modernfoundry.flowing_molten_pewter": "흐르는 녹은 백랍",
-  "item.modernfoundry.molten_pewter_bucket": "녹은 백랍 양동이",
+
+
+
+
+
+
+
+
+
 
   "block.modernfoundry.molten_steel_fluid": "녹은 강철",
   "fluid.modernfoundry.molten_steel": "녹은 강철",
@@ -652,31 +584,11 @@
   "item.modernfoundry.molten_steel_bucket": "녹은 강철 양동이",
 
 
-  "block.modernfoundry.molten_enderium_fluid": "녹은 엔더륨",
-  "fluid.modernfoundry.molten_enderium": "녹은 엔더륨",
-  "fluid.modernfoundry.flowing_molten_enderium": "흐르는 녹은 엔더륨",
-  "item.modernfoundry.molten_enderium_bucket": "녹은 엔더륨 양동이",
-
-  "block.modernfoundry.molten_lumium_fluid": "녹은 루미움",
-  "fluid.modernfoundry.molten_lumium": "녹은 루미움",
-  "fluid.modernfoundry.flowing_molten_lumium": "흐르는 녹은 루미움",
-  "item.modernfoundry.molten_lumium_bucket": "녹은 루미움 양동이",
-
-  "block.modernfoundry.molten_signalum_fluid": "녹은 시그날룸",
-  "fluid.modernfoundry.molten_signalum": "녹은 시그날룸",
-  "fluid.modernfoundry.flowing_molten_signalum": "흐르는 녹은 시그날룸",
-  "item.modernfoundry.molten_signalum_bucket": "녹은 시그날룸 양동이",
 
 
-  "block.modernfoundry.molten_refined_glowstone_fluid": "녹은 정제된 발광석",
-  "fluid.modernfoundry.molten_refined_glowstone": "녹은 정제된 발광석",
-  "fluid.modernfoundry.flowing_molten_refined_glowstone": "흐르는 녹은 정제된 발광석",
-  "item.modernfoundry.molten_refined_glowstone_bucket": "녹은 정제된 발광석 양동이",
 
-  "block.modernfoundry.molten_refined_obsidian_fluid": "녹은 정제된 흑요석",
-  "fluid.modernfoundry.molten_refined_obsidian": "녹은 정제된 흑요석",
-  "fluid.modernfoundry.flowing_molten_refined_obsidian": "흐르는 녹은 정제된 흑요석",
-  "item.modernfoundry.molten_refined_obsidian_bucket": "녹은 정제된 흑요석 양동이",
+
+
 
 
   "block.modernfoundry.punji": "죽창 함정",

@@ -27,6 +27,7 @@ public class FluidClientEvents extends ClientEventBase {
     setTranslucent(TinkerFluids.enderSlime);
     // molten
     setTranslucent(TinkerFluids.moltenDiamond);
+    setTranslucent(TinkerFluids.moltenDiamondAlloy);
     setTranslucent(TinkerFluids.moltenEmerald);
     setTranslucent(TinkerFluids.moltenGlass);
     setTranslucent(TinkerFluids.moltenGlass);

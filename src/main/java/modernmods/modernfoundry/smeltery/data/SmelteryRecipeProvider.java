@@ -158,15 +158,24 @@ public class SmelteryRecipeProvider extends BaseRecipeProvider implements ISmelt
                         .setMaterial(TinkerTags.Items.RED_SAND_CASTS)
                         .save(consumer, location("smeltery/red_sand_cast_pickup"));
 
-    ShapedRecipeBuilder.shaped(RecipeCategory.REDSTONE, TinkerSmeltery.endFluidCannon)
-      .define('R', Tags.Items.DUSTS_REDSTONE)
-      .define('T', Items.SHULKER_SHELL)
-      .define('C', TinkerMaterials.knightmetal.getIngotTag())
-      .pattern(" R ")
-      .pattern("CTC")
-      .pattern("CCC")
-      .unlockedBy("has_item", has(TinkerMaterials.knightmetal.getIngotTag()))
-      .save(consumer, location("smeltery/end_fluid_cannon"));
+    ShapelessRecipeBuilder.shapeless(RecipeCategory.MISC, TinkerSmeltery.ingotCast.getSand())
+                          .requires(Items.SAND)
+                          .requires(Items.CLAY_BALL)
+                          .unlockedBy("has_item", has(Items.CLAY_BALL))
+                          .save(consumer, location("smeltery/casts/sand/ingot_mold"));
+    ShapelessRecipeBuilder.shapeless(RecipeCategory.MISC, TinkerSmeltery.ingotIronCast)
+                          .requires(TinkerSmeltery.ingotCast.getSand())
+                          .requires(Tags.Items.INGOTS_IRON)
+                          .save(consumer, location("smeltery/casts/iron/ingot_mold"));
+    ShapelessRecipeBuilder.shapeless(RecipeCategory.MISC, TinkerSmeltery.ingotCast.get())
+                          .requires(TinkerSmeltery.ingotIronCast)
+                          .requires(Tags.Items.INGOTS_GOLD)
+                          .save(consumer, location("smeltery/casts/gold/ingot_mold"));
+    ShapelessRecipeBuilder.shapeless(RecipeCategory.MISC, TinkerSmeltery.ingotNetheriteCast)
+                          .requires(TinkerSmeltery.ingotCast.get())
+                          .requires(Tags.Items.INGOTS_NETHERITE)
+                          .save(consumer, location("smeltery/casts/netherite/ingot_mold"));
+
   }
 
   private void addSmelteryRecipes(Consumer<FinishedRecipe> consumer) {
@@ -459,17 +468,6 @@ public class SmelteryRecipeProvider extends BaseRecipeProvider implements ISmelt
                        .pattern("BBB")
                        .unlockedBy("has_item", has(TinkerSmeltery.searedBrick))
                        .save(consumer, location(folder + "heater"));
-    // fluid cannon
-    ShapedRecipeBuilder.shaped(RecipeCategory.REDSTONE, TinkerSmeltery.searedFluidCannon)
-      .define('R', Tags.Items.DUSTS_REDSTONE)
-      .define('T', similarTanks)
-      .define('C', Tags.Items.INGOTS_COPPER)
-      .pattern(" R ")
-      .pattern("CTC")
-      .pattern("CCC")
-      .unlockedBy("has_item", has(Tags.Items.INGOTS_COPPER))
-      .save(consumer, location(folder + "fluid_cannon"));
-
     // casting
     String castingFolder = "smeltery/casting/seared/";
 
@@ -601,10 +599,6 @@ public class SmelteryRecipeProvider extends BaseRecipeProvider implements ISmelt
                         .save(consumer, location(meltingFolder + "melter"));
     MeltingRecipeBuilder.melting(Ingredient.of(TinkerSmeltery.searedHeater), TinkerFluids.searedStone, FluidValues.BRICK * 8, 3f)
                         .save(consumer, location(meltingFolder + "heater"));
-    MeltingRecipeBuilder.melting(Ingredient.of(TinkerSmeltery.searedFluidCannon), TinkerFluids.moltenCopper, FluidValues.INGOT * 5, 2.5f)
-                        .addByproduct(TinkerFluids.searedStone.result(FluidValues.BRICK * 4))
-                        .addByproduct(TinkerFluids.moltenGlass.result(FluidValues.GLASS_PANE * 5))
-                        .save(consumer, location(meltingFolder + "fluid_cannon"));
     MeltingRecipeBuilder.melting(Ingredient.of(TinkerSmeltery.smelteryController), TinkerFluids.moltenCopper, FluidValues.INGOT * 4, 3.5f)
                         .addByproduct(TinkerFluids.searedStone.result(FluidValues.BRICK * 4))
                         .save(consumer, location("smeltery/melting/metal/copper/smeltery_controller"));
@@ -909,17 +903,6 @@ public class SmelteryRecipeProvider extends BaseRecipeProvider implements ISmelt
                        .pattern("BBB")
                        .unlockedBy("has_item", has(TinkerSmeltery.scorchedBrick))
                        .save(consumer, location(folder + "alloyer"));
-    // fluid cannon
-    ShapedRecipeBuilder.shaped(RecipeCategory.REDSTONE, TinkerSmeltery.scorchedFluidCannon)
-      .define('R', Tags.Items.DUSTS_REDSTONE)
-      .define('T', similarTanks)
-      .define('C', TinkerMaterials.cobalt.getIngotTag())
-      .pattern(" R ")
-      .pattern("CTC")
-      .pattern("CCC")
-      .unlockedBy("has_item", has(TinkerMaterials.cobalt.getIngotTag()))
-      .save(consumer, location(folder + "fluid_cannon"));
-
     // casting
     String castingFolder = "smeltery/casting/scorched/";
     ItemCastingRecipeBuilder.basinRecipe(TinkerSmeltery.scorchedStone)
@@ -1038,10 +1021,6 @@ public class SmelteryRecipeProvider extends BaseRecipeProvider implements ISmelt
     MeltingRecipeBuilder.melting(Ingredient.of(TinkerSmeltery.scorchedAlloyer), TinkerFluids.scorchedStone, FluidValues.BRICK * 9, 3.5f)
                         .addByproduct(TinkerFluids.moltenQuartz.result(FluidValues.GEM * 5))
                         .save(consumer, location(meltingFolder + "melter"));
-    MeltingRecipeBuilder.melting(Ingredient.of(TinkerSmeltery.scorchedFluidCannon), TinkerFluids.moltenCobalt, FluidValues.INGOT * 5, 3.5f)
-                        .addByproduct(TinkerFluids.scorchedStone.result(FluidValues.BRICK * 4))
-                        .addByproduct(TinkerFluids.moltenQuartz.result(FluidValues.GEM * 5))
-                        .save(consumer, location(meltingFolder + "fluid_cannon"));
     MeltingRecipeBuilder.melting(Ingredient.of(TinkerSmeltery.foundryController), TinkerFluids.moltenObsidian, FluidValues.GLASS_BLOCK, 3.5f)
                         .addByproduct(TinkerFluids.scorchedStone.result(FluidValues.BRICK * 4))
                         .save(consumer, location("smeltery/melting/obsidian/foundry_controller"));
@@ -1065,30 +1044,6 @@ public class SmelteryRecipeProvider extends BaseRecipeProvider implements ISmelt
                                  .save(consumer, location(folder + "filling/bucket"));
     ContainerFillingRecipeBuilder.tableRecipe(TinkerSmeltery.copperCan, FluidValues.INGOT)
                                  .save(consumer, location(folder + "filling/copper_can"));
-    // potion filling
-    FluidIngredient potionBottle = TinkerFluids.potion.ingredient(FluidValues.BOTTLE);
-    PotionCastingRecipeBuilder.tableRecipe(Items.POTION)
-                              .setBottle(Items.GLASS_BOTTLE)
-                              .setFluid(potionBottle)
-                              .save(consumer, location(folder + "filling/bottle"));
-    PotionCastingRecipeBuilder.tableRecipe(Items.SPLASH_POTION)
-                              .setBottle(TinkerTags.Items.SPLASH_BOTTLE)
-                              .setFluid(potionBottle)
-                              .save(consumer, location(folder + "filling/lingering_bottle"));
-    PotionCastingRecipeBuilder.tableRecipe(Items.LINGERING_POTION)
-                              .setBottle(TinkerTags.Items.LINGERING_BOTTLE)
-                              .setFluid(potionBottle)
-                              .save(consumer, location(folder + "filling/splash_bottle"));
-    PotionCastingRecipeBuilder.tableRecipe(Items.TIPPED_ARROW)
-                              .setBottle(Items.ARROW)
-                              .setFluid(TinkerFluids.potion.ingredient(FluidValues.BOTTLE / 5))
-                              .setCoolingTime(20)
-                              .save(consumer, location(folder + "filling/tipped_arrow"));
-    ItemCastingRecipeBuilder.tableRecipe(Items.ARROW)
-      .setCast(PotionDisplayIngredient.of(Items.TIPPED_ARROW), true)
-      .setFluid(HiltTags.Fluids.WATER, FluidValues.BOTTLE / 5)
-      .setCoolingTime(1)
-      .save(consumer, location(folder + "filling/tipped_arrow_clean"));
     // tank filling - seared
     ContainerFillingRecipeBuilder.basinRecipe(TinkerSmeltery.searedTank.get(TankType.INGOT_TANK), FluidValues.INGOT)
                                  .save(consumer, location(folder + "filling/seared_ingot_tank"));
@@ -1116,319 +1071,10 @@ public class SmelteryRecipeProvider extends BaseRecipeProvider implements ISmelt
     ContainerFillingRecipeBuilder.basinRecipe(TinkerSmeltery.scorchedLantern, FluidValues.LANTERN_CAPACITY)
                                  .save(consumer, location(folder + "filling/scorched_lantern_full"));
 
-    // Slime
-    String slimeFolder = folder + "slime/";
-    this.slimeCasting(consumer, TinkerFluids.earthSlime, SlimeType.EARTH, slimeFolder);
-    this.slimeCasting(consumer, TinkerFluids.skySlime,   SlimeType.SKY,   slimeFolder);
-    this.slimeCasting(consumer, TinkerFluids.enderSlime, SlimeType.ENDER, slimeFolder);
-    this.slimeCasting(consumer, TinkerFluids.ichor,      SlimeType.ICHOR, slimeFolder);
-    // magma cream
-    ItemCastingRecipeBuilder.basinRecipe(Blocks.MAGMA_BLOCK)
-                            .setFluidAndTime(TinkerFluids.magma, FluidValues.SLIME_CONGEALED)
-                            .save(consumer, location(slimeFolder + "magma_block"));
-    ItemCastingRecipeBuilder.tableRecipe(TinkerFluids.magmaBottle)
-                            .setFluid(TinkerFluids.magma.getTag(), FluidValues.SLIMEBALL)
-                            .setCoolingTime(1)
-                            .setCast(Items.GLASS_BOTTLE, true)
-                            .save(consumer, location(slimeFolder + "magma_bottle"));
-
-    // glass
-    ItemCastingRecipeBuilder.basinRecipe(TinkerCommons.clearGlass)
-                            .setFluidAndTime(TinkerFluids.moltenGlass, FluidValues.GLASS_BLOCK)
-                            .save(consumer, location(folder + "glass/block"));
-    ItemCastingRecipeBuilder.tableRecipe(TinkerCommons.clearGlassPane)
-                            .setFluidAndTime(TinkerFluids.moltenGlass, FluidValues.GLASS_PANE)
-                            .save(consumer, location(folder + "glass/pane"));
-    // soul glass
-    ItemCastingRecipeBuilder.basinRecipe(TinkerCommons.soulGlass)
-                            .setFluidAndTime(TinkerFluids.liquidSoul, FluidValues.GLASS_BLOCK)
-                            .save(consumer, location(folder + "soul/glass"));
-    ItemCastingRecipeBuilder.tableRecipe(TinkerCommons.soulGlassPane)
-                            .setFluidAndTime(TinkerFluids.liquidSoul, FluidValues.GLASS_PANE)
-                            .save(consumer, location(folder + "soul/pane"));
-
-    // clay
-    ItemCastingRecipeBuilder.basinRecipe(Blocks.TERRACOTTA)
-                            .setFluidAndTime(TinkerFluids.moltenClay, FluidValues.SLIME_CONGEALED)
-                            .save(consumer, location(folder + "clay/block"));
-    this.ingotCasting(consumer, TinkerFluids.moltenClay, FluidValues.SLIMEBALL, Items.BRICK, folder + "clay/brick");
-    this.tagCasting(consumer, TinkerFluids.moltenClay, FluidValues.SLIMEBALL, TinkerSmeltery.plateCast, "plates/brick", folder + "clay/plate", true);
-
-    // amethyst
-    ItemCastingRecipeBuilder.basinRecipe(TinkerCommons.clearTintedGlass)
-                            .setCast(Tags.Items.GLASS_COLORLESS, true)
-                            .setFluidAndTime(TinkerFluids.moltenAmethyst, FluidValues.GEM * 2)
-                            .save(consumer, location(folder + "amethyst/glass"));
-
-    // diamond
-    ItemCastingRecipeBuilder.tableDuplication()
-                            .setCast(CompoundIngredient.of(Ingredient.of(Items.NETHERITE_UPGRADE_SMITHING_TEMPLATE), Ingredient.of(ItemTags.TRIM_TEMPLATES)), false)
-                            .setFluidAndTime(TinkerFluids.moltenDiamond, FluidValues.GEM * 5)
-                            .save(consumer, location(folder + "diamond/smithing_template"));
-
-    // ender pearls
-    ItemCastingRecipeBuilder.tableRecipe(Items.ENDER_PEARL)
-                            .setFluidAndTime(TinkerFluids.moltenEnder, FluidValues.SLIMEBALL)
-                            .save(consumer, location(folder + "ender/pearl"));
-    ItemCastingRecipeBuilder.tableRecipe(Items.ENDER_EYE)
-                            .setFluidAndTime(TinkerFluids.moltenEnder, FluidValues.SLIMEBALL)
-                            .setCast(Items.BLAZE_POWDER, true)
-                            .save(consumer, location(folder + "ender/eye"));
-
-    // obsidian
-    ItemCastingRecipeBuilder.basinRecipe(Blocks.OBSIDIAN)
-                            .setFluidAndTime(TinkerFluids.moltenObsidian, FluidValues.GLASS_BLOCK)
-                            .save(consumer, location(folder + "obsidian/block"));
-    ItemCastingRecipeBuilder.tableRecipe(TinkerCommons.obsidianPane)
-                            .setFluidAndTime(TinkerFluids.moltenObsidian, FluidValues.GLASS_PANE)
-                            .save(consumer, location(folder + "obsidian/pane"));
-    // Molten objects with Bucket, Block, Ingot, and Nugget forms with standard values
+    // Metal output casting
     String metalFolder = folder + "metal/";
     this.ingotCasting(consumer, TinkerFluids.moltenDebris, Items.NETHERITE_SCRAP, metalFolder + "netherite/scrap");
-    this.tagCasting(consumer, TinkerFluids.moltenDebris, FluidValues.NUGGET, TinkerSmeltery.nuggetCast, TinkerTags.Items.NUGGETS_NETHERITE_SCRAP.location().getPath(), metalFolder + "netherite/debris_nugget", false);
-    // ancient is not castable, outside of repair kits
-    this.castingWithCast(consumer, TinkerFluids.moltenDebris, FluidValues.INGOT * 2, TinkerSmeltery.repairKitCast, ItemOutput.fromStack(TinkerToolParts.repairKit.get().withMaterialForDisplay(MaterialIds.ancient)), metalFolder + "netherite/ancient_repair_kit");
-
-    // water
-    String waterFolder = folder + "water/";
-    ItemCastingRecipeBuilder.basinRecipe(Blocks.MUD)
-                            .setFluidAndTime(new FluidStack(Fluids.WATER, FluidValues.BOTTLE))
-                            .setCast(BlockTagIngredient.of(BlockTags.CONVERTABLE_TO_MUD), true)
-                            .save(consumer, location(waterFolder + "mud"));
-    ItemCastingRecipeBuilder.tableRecipe(ItemOutput.fromStack(PotionUtils.setPotion(new ItemStack(Items.POTION), Potions.WATER)))
-                            .setFluid(HiltTags.Fluids.WATER, FluidValues.BOTTLE * 2)
-                            .setCoolingTime(1)
-                            .setCast(Items.GLASS_BOTTLE, true)
-                            .save(consumer, location(waterFolder + "bottle"));
-    ItemCastingRecipeBuilder.tableRecipe(ItemOutput.fromStack(PotionUtils.setPotion(new ItemStack(Items.SPLASH_POTION), Potions.WATER)))
-                            .setFluid(HiltTags.Fluids.WATER, FluidValues.BOTTLE * 2)
-                            .setCoolingTime(1)
-                            .setCast(TinkerTags.Items.SPLASH_BOTTLE, true)
-                            .save(consumer, location(waterFolder + "splash"));
-    ItemCastingRecipeBuilder.tableRecipe(ItemOutput.fromStack(PotionUtils.setPotion(new ItemStack(Items.LINGERING_POTION), Potions.WATER)))
-                            .setFluid(HiltTags.Fluids.WATER, FluidValues.BOTTLE * 2)
-                            .setCoolingTime(1)
-                            .setCast(TinkerTags.Items.LINGERING_BOTTLE, true)
-                            .save(consumer, location(waterFolder + "lingering"));
-    ItemCastingRecipeBuilder.basinRecipe(Blocks.WET_SPONGE)
-      .setFluid(Fluids.WATER, FluidValues.BOTTLE)
-      .setCoolingTime(1)
-      .setCast(Blocks.SPONGE, true)
-      .save(consumer, location(waterFolder + "wet_sponge"));
-
-    // casting concrete
-    BiConsumer<Block,Block> concreteCasting = (powder, block) ->
-      ItemCastingRecipeBuilder.basinRecipe(block)
-                              .setFluidAndTime(new FluidStack(Fluids.WATER, FluidType.BUCKET_VOLUME / 10))
-                              .setCast(powder, true)
-                              .save(consumer, prefix(id(block), waterFolder));
-    concreteCasting.accept(Blocks.WHITE_CONCRETE_POWDER,      Blocks.WHITE_CONCRETE);
-    concreteCasting.accept(Blocks.ORANGE_CONCRETE_POWDER,     Blocks.ORANGE_CONCRETE);
-    concreteCasting.accept(Blocks.MAGENTA_CONCRETE_POWDER,    Blocks.MAGENTA_CONCRETE);
-    concreteCasting.accept(Blocks.LIGHT_BLUE_CONCRETE_POWDER, Blocks.LIGHT_BLUE_CONCRETE);
-    concreteCasting.accept(Blocks.YELLOW_CONCRETE_POWDER,     Blocks.YELLOW_CONCRETE);
-    concreteCasting.accept(Blocks.LIME_CONCRETE_POWDER,       Blocks.LIME_CONCRETE);
-    concreteCasting.accept(Blocks.PINK_CONCRETE_POWDER,       Blocks.PINK_CONCRETE);
-    concreteCasting.accept(Blocks.GRAY_CONCRETE_POWDER,       Blocks.GRAY_CONCRETE);
-    concreteCasting.accept(Blocks.LIGHT_GRAY_CONCRETE_POWDER, Blocks.LIGHT_GRAY_CONCRETE);
-    concreteCasting.accept(Blocks.CYAN_CONCRETE_POWDER,       Blocks.CYAN_CONCRETE);
-    concreteCasting.accept(Blocks.PURPLE_CONCRETE_POWDER,     Blocks.PURPLE_CONCRETE);
-    concreteCasting.accept(Blocks.BLUE_CONCRETE_POWDER,       Blocks.BLUE_CONCRETE);
-    concreteCasting.accept(Blocks.BROWN_CONCRETE_POWDER,      Blocks.BROWN_CONCRETE);
-    concreteCasting.accept(Blocks.GREEN_CONCRETE_POWDER,      Blocks.GREEN_CONCRETE);
-    concreteCasting.accept(Blocks.RED_CONCRETE_POWDER,        Blocks.RED_CONCRETE);
-    concreteCasting.accept(Blocks.BLACK_CONCRETE_POWDER,      Blocks.BLACK_CONCRETE);
-
-    // blazewood
-    ItemCastingRecipeBuilder.basinRecipe(TinkerMaterials.blazewood)
-                            .setFluidAndTime(TinkerFluids.blazingBlood, FluidType.BUCKET_VOLUME / 5)
-                            .setCast(TinkerWorld.bloodshroom, true)
-                            .save(consumer, prefix(TinkerMaterials.blazewood, folder));
-    ItemCastingRecipeBuilder.basinRecipe(TinkerMaterials.blazewood.getSlab())
-                            .setFluidAndTime(TinkerFluids.blazingBlood, FluidType.BUCKET_VOLUME / 10)
-                            .setCast(TinkerWorld.bloodshroom.getSlab(), true)
-                            .save(consumer, wrap(TinkerMaterials.blazewood, folder, "_slab"));
-    ItemCastingRecipeBuilder.basinRecipe(TinkerMaterials.blazewood.getStairs())
-                            .setFluidAndTime(TinkerFluids.blazingBlood, FluidType.BUCKET_VOLUME / 5)
-                            .setCast(TinkerWorld.bloodshroom.getStairs(), true)
-                            .save(consumer, wrap(TinkerMaterials.blazewood, folder, "_stairs"));
-    ItemCastingRecipeBuilder.basinRecipe(TinkerMaterials.blazewood.getFence())
-                            .setFluidAndTime(TinkerFluids.blazingBlood, FluidType.BUCKET_VOLUME / 5)
-                            .setCast(TinkerWorld.bloodshroom.getFence(), true)
-                            .save(consumer, wrap(TinkerMaterials.blazewood, folder, "_fence"));
-
-    // cast molten blaze into blazing stuff
-    castingWithCast(consumer, TinkerFluids.blazingBlood, FluidType.BUCKET_VOLUME / 10, TinkerSmeltery.rodCast, Items.BLAZE_ROD, folder + "blaze/rod");
-    ItemCastingRecipeBuilder.tableRecipe(Items.MAGMA_CREAM)
-                            .setFluidAndTime(TinkerFluids.blazingBlood, FluidType.BUCKET_VOLUME / 20)
-                            .setCast(SlimeType.EARTH.getSlimeballTag(), true)
-                            .save(consumer, location(folder + "blaze/cream"));
-    ItemCastingRecipeBuilder.basinRecipe(Blocks.MAGMA_BLOCK)
-                            .setFluidAndTime(TinkerFluids.blazingBlood, FluidType.BUCKET_VOLUME / 5)
-                            .setCast(TinkerTags.Items.CONGEALED_SLIME, true)
-                            .save(consumer, location(folder + "blaze/congealed"));
-    ItemCastingRecipeBuilder.tableRecipe(TinkerMaterials.blazingBone)
-                            .setFluidAndTime(TinkerFluids.blazingBlood, FluidType.BUCKET_VOLUME / 5)
-                            .setCast(TinkerTags.Items.WITHER_BONES, true)
-                            .save(consumer, location(folder + "blaze/bone"));
-    ItemCastingRecipeBuilder.basinRecipe(TinkerWorld.headItems.get(TinkerHeadType.BLAZING_BONE))
-      .setFluidAndTime(TinkerFluids.blazingBlood, FluidType.BUCKET_VOLUME / 2)
-      .setCast(Items.WITHER_SKELETON_SKULL, true)
-      .save(consumer, location(folder + "blaze/skull"));
-
-    // honey
-    ItemCastingRecipeBuilder.tableRecipe(Items.HONEY_BOTTLE)
-                            .setFluid(TinkerFluids.honey.getTag(), FluidValues.BOTTLE)
-                            .setCoolingTime(1)
-                            .setCast(Items.GLASS_BOTTLE, true)
-                            .save(consumer, location(folder + "honey/bottle"));
-    ItemCastingRecipeBuilder.basinRecipe(Items.HONEY_BLOCK)
-                            .setFluidAndTime(TinkerFluids.honey, FluidValues.BOTTLE * 4)
-                            .save(consumer, location(folder + "honey/block"));
-    // soup
-    ItemCastingRecipeBuilder.tableRecipe(Items.BEETROOT_SOUP)
-                            .setFluid(TinkerFluids.beetrootSoup.getTag(), FluidValues.BOWL)
-                            .setCast(Items.BOWL, true)
-                            .setCoolingTime(1)
-                            .save(consumer, location(folder + "soup/beetroot"));
-    ItemCastingRecipeBuilder.tableRecipe(Items.MUSHROOM_STEW)
-                            .setFluid(TinkerFluids.mushroomStew.getTag(), FluidValues.BOWL)
-                            .setCast(Items.BOWL, true)
-                            .setCoolingTime(1)
-                            .save(consumer, location(folder + "soup/mushroom"));
-    ItemCastingRecipeBuilder.tableRecipe(Items.RABBIT_STEW)
-                            .setFluid(TinkerFluids.rabbitStew.getTag(), FluidValues.BOWL)
-                            .setCast(Items.BOWL, true)
-                            .setCoolingTime(1)
-                            .save(consumer, location(folder + "soup/rabbit"));
-    ItemCastingRecipeBuilder.tableRecipe(TinkerFluids.meatSoupBowl)
-                            .setFluid(TinkerFluids.meatSoup.getTag(), FluidValues.BOWL)
-                            .setCast(Items.BOWL, true)
-                            .setCoolingTime(1)
-                            .save(consumer, location(folder + "soup/meat"));
-    // venom
-    ItemCastingRecipeBuilder.tableRecipe(TinkerFluids.venomBottle)
-                            .setFluid(TinkerFluids.venom.getTag(), FluidValues.BOTTLE)
-                            .setCoolingTime(1)
-                            .setCast(Items.GLASS_BOTTLE, true)
-                            .save(consumer, location(slimeFolder + "venom/bottle"));
-    ItemCastingRecipeBuilder.tableRecipe(TinkerMaterials.venombone)
-                            .setFluidAndTime(TinkerFluids.venom, FluidValues.SLIMEBALL)
-                            .setCast(Tags.Items.BONES, true)
-                            .save(consumer, location(slimeFolder + "venom/bone"));
-    ItemCastingRecipeBuilder.basinRecipe(TinkerWorld.headItems.get(TinkerHeadType.VENOMBONE))
-      .setFluidAndTime(TinkerFluids.venom, FluidValues.SLIMEBALL * 4)
-      .setCast(Items.SKELETON_SKULL, true)
-      .save(consumer, location(slimeFolder + "venom/skull"));
-
-    // cheese
-    ItemCastingRecipeBuilder.tableRecipe(TinkerCommons.cheeseIngot)
-                            .setFluid(Tags.Fluids.MILK, FluidValues.BOTTLE)
-                            .setCast(TinkerSmeltery.ingotCast.getMultiUseTag(), false)
-                            .setCoolingTime(20*60*2)
-                            .save(consumer, location(folder + "cheese_ingot_gold_cast"));
-    ItemCastingRecipeBuilder.tableRecipe(TinkerCommons.cheeseIngot)
-                            .setFluid(Tags.Fluids.MILK, FluidValues.BOTTLE)
-                            .setCast(TinkerSmeltery.ingotCast.getSingleUseTag(), true)
-                            .setCoolingTime(20*60*2)
-                            .save(consumer, location(folder + "cheese_ingot_sand_cast"));
-    ItemCastingRecipeBuilder.basinRecipe(TinkerCommons.cheeseBlock)
-                            .setFluid(Tags.Fluids.MILK, FluidType.BUCKET_VOLUME)
-                            .setCoolingTime(20*60*5)
-                            .save(consumer, location(folder + "cheese_block"));
-    ItemCastingRecipeBuilder.tableRecipe(Items.BONE)
-      .setFluid(Tags.Fluids.MILK, FluidType.BUCKET_VOLUME / 5)
-      .setCoolingTime(50)
-      .setCast(TinkerTags.Items.WITHER_BONES, true)
-      .save(consumer, location(folder + "bone_purifying"));
-
-
-    String castFolder = "smeltery/casts/";
-    this.castCreation(consumer, CompoundIngredient.of(
-      // fake ingots are in the ingot tag, but you get the default "missing" ingot from that
-      // so subtract it out and replace with the material version for nicer display
-      DifferenceIngredient.of(Ingredient.of(Tags.Items.INGOTS), Ingredient.of(TinkerToolParts.fakeIngot)),
-      MaterialIngredient.of(TinkerToolParts.fakeIngot)
-    ), TinkerSmeltery.ingotCast, castFolder, "ingots");
-    this.castCreation(consumer, Tags.Items.NUGGETS, TinkerSmeltery.nuggetCast, castFolder);
-    this.castCreation(consumer, Tags.Items.GEMS, TinkerSmeltery.gemCast, castFolder);
-    this.castCreation(consumer, Tags.Items.RODS, TinkerSmeltery.rodCast, castFolder);
-    // other casts are added if needed
-    this.castCreation(withCondition(consumer, tagCondition("plates")), getItemTag(COMMON, "plates"), TinkerSmeltery.plateCast, castFolder);
-    this.castCreation(withCondition(consumer, tagCondition("gears")),  getItemTag(COMMON, "gears"), TinkerSmeltery.gearCast, castFolder);
-    this.castCreation(withCondition(consumer, tagCondition("coins")),  getItemTag(COMMON, "coins"), TinkerSmeltery.coinCast, castFolder);
-    this.castCreation(withCondition(consumer, tagCondition("wires")),  getItemTag(COMMON, "wires"), TinkerSmeltery.wireCast, castFolder);
-
-    // misc casting - gold
-    ItemCastingRecipeBuilder.tableRecipe(TinkerCommons.goldBars)
-                            .setFluidAndTime(TinkerFluids.moltenGold, FluidValues.NUGGET * 3)
-                            .save(consumer, location(metalFolder + "gold/bars"));
-    ItemCastingRecipeBuilder.tableRecipe(Items.GOLDEN_APPLE)
-                            .setFluidAndTime(TinkerFluids.moltenGold, FluidValues.INGOT * 8)
-                            .setCast(Items.APPLE, true)
-                            .save(consumer, location(metalFolder + "gold/apple"));
-    ItemCastingRecipeBuilder.tableRecipe(Items.GLISTERING_MELON_SLICE)
-                            .setFluidAndTime(TinkerFluids.moltenGold, FluidValues.NUGGET * 8)
-                            .setCast(Items.MELON_SLICE, true)
-                            .save(consumer, location(metalFolder + "gold/melon"));
-    ItemCastingRecipeBuilder.tableRecipe(Items.GOLDEN_CARROT)
-                            .setFluidAndTime(TinkerFluids.moltenGold, FluidValues.NUGGET * 8)
-                            .setCast(Items.CARROT, true)
-                            .save(consumer, location(metalFolder + "gold/carrot"));
-    ItemCastingRecipeBuilder.tableRecipe(Items.CLOCK)
-                            .setFluidAndTime(TinkerFluids.moltenGold, FluidValues.INGOT * 4)
-                            .setCast(Items.REDSTONE, true)
-                            .save(consumer, location(metalFolder + "gold/clock"));
-    // misc casting - iron
-    ItemCastingRecipeBuilder.tableRecipe(Blocks.IRON_BARS)  // cheaper by 6mb, not a duplication as the melting recipe was adjusted too (like panes)
-                            .setFluidAndTime(TinkerFluids.moltenIron, FluidValues.NUGGET * 3)
-                            .save(consumer, location(metalFolder + "iron/bars"));
-    ItemCastingRecipeBuilder.tableRecipe(Items.LANTERN)
-                            .setFluidAndTime(TinkerFluids.moltenIron, FluidValues.NUGGET * 8)
-                            .setCast(Blocks.TORCH, true)
-                            .save(consumer, location(metalFolder + "iron/lantern"));
-    ItemCastingRecipeBuilder.tableRecipe(Items.SOUL_LANTERN)
-                            .setFluidAndTime(TinkerFluids.moltenIron, FluidValues.NUGGET * 8)
-                            .setCast(Blocks.SOUL_TORCH, true)
-                            .save(consumer, location(metalFolder + "iron/soul_lantern"));
-    ItemCastingRecipeBuilder.tableRecipe(Items.COMPASS)
-                            .setFluidAndTime(TinkerFluids.moltenIron, FluidValues.INGOT * 4)
-                            .setCast(Items.REDSTONE, true)
-                            .save(consumer, location(metalFolder + "iron/compass"));
-    // ender chest
-    ItemCastingRecipeBuilder.basinRecipe(Blocks.ENDER_CHEST)
-                            .setFluidAndTime(TinkerFluids.moltenObsidian, FluidValues.GLASS_BLOCK * 8)
-                            .setCast(Items.ENDER_EYE, true)
-                            .save(consumer, location(folder + "obsidian/chest"));
-    ItemCastingRecipeBuilder.basinRecipe(TinkerMaterials.nahuatl)
-                            .setFluidAndTime(TinkerFluids.moltenObsidian, FluidValues.GLASS_PANE)
-                            .setCast(ItemTags.PLANKS, true)
-                            .save(consumer, location(folder + "obsidian/nahuatl"));
-    ItemCastingRecipeBuilder.basinRecipe(TinkerMaterials.nahuatl.getSlab())
-                            .setFluidAndTime(TinkerFluids.moltenObsidian, FluidValues.GLASS_PANE / 2)
-                            .setCast(ItemTags.WOODEN_SLABS, true)
-                            .save(consumer, location(folder + "obsidian/nahuatl_slab"));
-    ItemCastingRecipeBuilder.basinRecipe(TinkerMaterials.nahuatl.getStairs())
-                            .setFluidAndTime(TinkerFluids.moltenObsidian, FluidValues.GLASS_PANE)
-                            .setCast(ItemTags.WOODEN_STAIRS, true)
-                            .save(consumer, location(folder + "obsidian/nahuatl_stairs"));
-    ItemCastingRecipeBuilder.basinRecipe(TinkerMaterials.nahuatl.getFence())
-                            .setFluidAndTime(TinkerFluids.moltenObsidian, FluidValues.GLASS_PANE)
-                            .setCast(ItemTags.WOODEN_FENCES, true)
-                            .save(consumer, location(folder + "obsidian/nahuatl_fence"));
-    // overworld stones from quartz
-    ItemCastingRecipeBuilder.basinRecipe(Blocks.ANDESITE)
-                            .setFluidAndTime(TinkerFluids.moltenQuartz, FluidValues.GEM / 2)
-                            .setCast(Tags.Items.COBBLESTONE, true)
-                            .save(consumer, prefix(id(Blocks.ANDESITE), folder + "quartz/"));
-    ItemCastingRecipeBuilder.basinRecipe(Blocks.DIORITE)
-                            .setFluidAndTime(TinkerFluids.moltenQuartz, FluidValues.GEM / 2)
-                            .setCast(Blocks.ANDESITE, true)
-                            .save(consumer, prefix(id(Blocks.DIORITE), folder + "quartz/"));
-    ItemCastingRecipeBuilder.basinRecipe(Blocks.GRANITE)
-                            .setFluidAndTime(TinkerFluids.moltenQuartz, FluidValues.GEM)
-                            .setCast(Blocks.DIORITE, true)
-                            .save(consumer, prefix(id(Blocks.GRANITE), folder + "quartz/"));
+    this.ingotCasting(consumer, TinkerFluids.moltenDiamondAlloy, TinkerSmeltery.diamondIngot, metalFolder + "diamond/ingot");
   }
 
   private void addMeltingRecipes(Consumer<FinishedRecipe> consumer) {
@@ -1560,6 +1206,8 @@ public class SmelteryRecipeProvider extends BaseRecipeProvider implements ISmelt
     MeltingRecipeBuilder.melting(Ingredient.of(TinkerModifiers.emeraldReinforcement), TinkerFluids.moltenEmerald, FluidValues.GEM_SHARD)
                         .addByproduct(TinkerFluids.moltenObsidian.result(FluidValues.GLASS_PANE))
                         .save(consumer, location(metalFolder + "emerald/reinforcement"));
+    MeltingRecipeBuilder.melting(Ingredient.of(TinkerSmeltery.diamondIngot), TinkerFluids.moltenDiamondAlloy, FluidValues.INGOT)
+                        .save(consumer, location(folder + "metal/diamond/ingot"));
 
     // quartz
     MeltingRecipeBuilder.melting(Ingredient.of(Blocks.SMOOTH_QUARTZ, Blocks.QUARTZ_PILLAR, Blocks.QUARTZ_BRICKS, Blocks.CHISELED_QUARTZ_BLOCK, Blocks.QUARTZ_STAIRS, Blocks.SMOOTH_QUARTZ_STAIRS),
@@ -1786,10 +1434,6 @@ public class SmelteryRecipeProvider extends BaseRecipeProvider implements ISmelt
                         .addByproduct(TinkerFluids.moltenGlass.result(FluidValues.GLASS_BLOCK * 5))
                         .save(consumer, location(folder + "obsidian/beacon"));
 
-    // knightmetal recycling
-    MeltingRecipeBuilder.melting(Ingredient.of(TinkerSmeltery.endFluidCannon), TinkerFluids.moltenKnightmetal, FluidValues.INGOT * 5, 2.5f)
-      .save(consumer, location(folder + "metal/knightmetal/fluid_cannon"));
-
     // ender
     MeltingRecipeBuilder.melting(Ingredient.of(Items.END_CRYSTAL), TinkerFluids.moltenEnder, FluidValues.SLIMEBALL)
                         .addByproduct(TinkerFluids.moltenGlass.result(FluidValues.GLASS_BLOCK * 7))
@@ -1867,6 +1511,11 @@ public class SmelteryRecipeProvider extends BaseRecipeProvider implements ISmelt
     String folder = "smeltery/alloys/";
 
     // alloy recipes are in terms of ingots
+
+    AlloyRecipeBuilder.alloy(TinkerFluids.moltenDiamondAlloy, FluidValues.INGOT)
+                      .addInput(TinkerFluids.moltenIron.ingredient(FluidValues.INGOT))
+                      .addInput(TinkerFluids.moltenDiamond.ingredient(FluidValues.GEM))
+                      .save(consumer, prefix(TinkerFluids.moltenDiamondAlloy, folder));
 
     // tier 3
 

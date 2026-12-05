@@ -30,7 +30,6 @@ import modernmods.modernfoundry.world.TinkerWorld;
 public class CommonsEvents {
 
   // Slimy block jump stuff
-  @SubscribeEvent
   static void onLivingJump(LivingEvent.LivingJumpEvent event) {
     if (event.getEntity() == null) {
       return;

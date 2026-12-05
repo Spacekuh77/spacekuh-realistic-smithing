@@ -639,10 +639,6 @@
 "item.modernfoundry.molten_ender_bucket": "Balde de Ender Derretido",
 "fluid.modernfoundry.molten_ender.fluid_effect": "Colocar blocos transforma um cajado de slime em uma varinha de construção.",
 
-"block.modernfoundry.molten_porcelain_fluid": "Porcelana Derretida",
-"fluid.modernfoundry.molten_porcelain": "Porcelana Derretida",
-"fluid.modernfoundry.flowing_molten_porcelain": "Fluido de Porcelana Derretida",
-"item.modernfoundry.molten_porcelain_bucket": "Balde de Porcelana Derretida",
 
 "_comment": "Ores",
 
@@ -743,103 +739,23 @@
 
 "_comment": "Compat Ores",
 
-"block.modernfoundry.molten_tin_fluid": "Estanho Derretido",
-"fluid.modernfoundry.molten_tin": "Estanho Derretido",
-"fluid.modernfoundry.flowing_molten_tin": "Fluido de Estanho Derretido",
-"item.modernfoundry.molten_tin_bucket": "Balde de Estanho Derretido",
-"fluid.modernfoundry.molten_tin.fluid_effect": "Dizem que cenouras são boas para os olhos, mas estanho derretido é melhor.",
 
-"block.modernfoundry.molten_aluminum_fluid": "Alumínio Derretido",
-"fluid.modernfoundry.molten_aluminum": "Alumínio Derretido",
-"fluid.modernfoundry.flowing_molten_aluminum": "Fluido de Alumínio Derretido",
-"item.modernfoundry.molten_aluminum_bucket": "Balde de Alumínio Derretido",
-"fluid.modernfoundry.molten_aluminum.fluid_effect": "Alumínio derretido é como leite, mas agressivo. Ideal para combate quando seus oponentes têm muitos efeitos.",
 
-"block.modernfoundry.molten_lead_fluid": "Chumbo Derretido",
-"fluid.modernfoundry.molten_lead": "Chumbo Derretido",
-"fluid.modernfoundry.flowing_molten_lead": "Fluido de Chumbo Derretido",
-"item.modernfoundry.molten_lead_bucket": "Balde de Chumbo Derretido",
-"fluid.modernfoundry.molten_lead.fluid_effect": "Chumbo derretido dá um pequeno impulso extra aos seus ataques, se você estiver disposto a esperar.",
 
-"block.modernfoundry.molten_silver_fluid": "Prata Derretida",
-"fluid.modernfoundry.molten_silver": "Prata Derretida",
-"fluid.modernfoundry.flowing_molten_silver": "Fluido de Prata Derretida",
-"item.modernfoundry.molten_silver_bucket": "Balde de Prata Derretida",
-"fluid.modernfoundry.molten_silver.fluid_effect": "Prata derretida remove toxinas sem remover efeitos úteis.",
 
-"block.modernfoundry.molten_nickel_fluid": "Níquel Derretido",
-"fluid.modernfoundry.molten_nickel": "Níquel Derretido",
-"fluid.modernfoundry.flowing_molten_nickel": "Fluido de Níquel Derretido",
-"item.modernfoundry.molten_nickel_bucket": "Balde de Níquel Derretido",
-"fluid.modernfoundry.molten_nickel.fluid_effect": "Níquel derretido permite que você machuque seus inimigos e reduza o risco de retaliação, o que não amar?",
 
-"block.modernfoundry.molten_zinc_fluid": "Zinco Derretido",
-"fluid.modernfoundry.molten_zinc": "Zinco Derretido",
-"fluid.modernfoundry.flowing_molten_zinc": "Fluido de Zinco Derretido",
-"item.modernfoundry.molten_zinc_bucket": "Balde de Zinco Derretido",
-"fluid.modernfoundry.molten_zinc.fluid_effect": "Zinco derretido provavelmente não é a melhor escolha para aumentar sua velocidade, talvez a velocidade confunda um oponente.",
 
-"block.modernfoundry.molten_platinum_fluid": "Platina Derretida",
-"fluid.modernfoundry.molten_platinum": "Platina Derretida",
-"fluid.modernfoundry.flowing_molten_platinum": "Fluido de Platina Derretida",
-"item.modernfoundry.molten_platinum_bucket": "Balde de Platina Derretida",
-"fluid.modernfoundry.molten_platinum.fluid_effect": "Não sei as aplicações de platina derretida desacelerando a velocidade de mineração dos seus inimigos, mas você provavelmente pode descobrir uma.",
 
-"block.modernfoundry.molten_tungsten_fluid": "Tungstênio Derretido",
-"fluid.modernfoundry.molten_tungsten": "Tungstênio Derretido",
-"fluid.modernfoundry.flowing_molten_tungsten": "Fluido de Tungstênio Derretido",
-"item.modernfoundry.molten_tungsten_bucket": "Balde de Tungstênio Derretido",
-"fluid.modernfoundry.molten_tungsten.fluid_effect": "Tungstênio derretido é um dos metais mais pesados, espero que mantenha seus inimigos parados.",
 
-"block.modernfoundry.molten_osmium_fluid": "Ósmio Derretido",
-"fluid.modernfoundry.molten_osmium": "Ósmio Derretido",
-"fluid.modernfoundry.flowing_molten_osmium": "Fluido de Ósmio Derretido",
-"item.modernfoundry.molten_osmium_bucket": "Balde de Ósmio Derretido",
-"fluid.modernfoundry.molten_osmium.fluid_effect": "Ósmio derretido mantém seus inimigos parados para um golpe futuro.",
 
-"block.modernfoundry.molten_uranium_fluid": "Urânio Derretido",
-"fluid.modernfoundry.molten_uranium": "Urânio Derretido",
-"fluid.modernfoundry.flowing_molten_uranium": "Fluido de Urânio Derretido",
-"item.modernfoundry.molten_uranium_bucket": "Balde de Urânio Derretido",
-"fluid.modernfoundry.molten_uranium.fluid_effect": "O decaimento radioativo do urânio derretido não é seguro para estar por perto, então jogue-o nos seus inimigos.",
 
 "_comment": "Compat Alloys",
 
-"block.modernfoundry.molten_bronze_fluid": "Bronze Derretido",
-"fluid.modernfoundry.molten_bronze": "Bronze Derretido",
-"fluid.modernfoundry.flowing_molten_bronze": "Fluido de Bronze Derretido",
-"item.modernfoundry.molten_bronze_bucket": "Fluido de Balde de Bronze Derretido",
-"fluid.modernfoundry.molten_bronze.fluid_effect": "Bronze derretido é a bebida marrom escura perfeita para quando você precisa ficar acordado e afastar fantasmas.",
 
-"block.modernfoundry.molten_brass_fluid": "Latão Derretido",
-"fluid.modernfoundry.molten_brass": "Latão Derretido",
-"fluid.modernfoundry.flowing_molten_brass": "Fluido de Latão Derretido",
-"item.modernfoundry.molten_brass_bucket": "Balde de Latão Derretido",
-"fluid.modernfoundry.molten_brass.fluid_effect": "Latão derretido ajuda você a resistir ao calor, e o segundo gole é grátis se você acertar o tempo.",
 
-"block.modernfoundry.molten_electrum_fluid": "Electrum Derretido",
-"fluid.modernfoundry.molten_electrum": "Electrum Derretido",
-"fluid.modernfoundry.flowing_molten_electrum": "Fluido de Electrum Derretido",
-"item.modernfoundry.molten_electrum_bucket": "Balde de Electrum Derretido",
-"fluid.modernfoundry.molten_electrum.fluid_effect": "Electrum derretido é ótimo para quando você precisa minerar rápido com orçamento limitado.",
 
-"block.modernfoundry.molten_invar_fluid": "Invar Derretido",
-"fluid.modernfoundry.molten_invar": "Invar Derretido",
-"fluid.modernfoundry.flowing_molten_invar": "Fluido de Invar Derretido",
-"item.modernfoundry.molten_invar_bucket": "Balde de Invar Derretido",
-"fluid.modernfoundry.molten_invar.fluid_effect": "Invar derretido pode ser útil se você está tentando comer aquele bolo poderoso, mas fora isso é um fluido estranho.",
 
-"block.modernfoundry.molten_constantan_fluid": "Constantan Derretido",
-"fluid.modernfoundry.molten_constantan": "Constantan Derretido",
-"fluid.modernfoundry.flowing_molten_constantan": "Fluido de Constantan Derretido",
-"item.modernfoundry.molten_constantan_bucket": "Balde de Constantan Derretido",
-"fluid.modernfoundry.molten_constantan.fluid_effect": "Constantan derretido é útil contra oponentes humanos talvez, mas não tanto contra monstros.",
 
-"block.modernfoundry.molten_pewter_fluid": "Peltre Derretido",
-"fluid.modernfoundry.molten_pewter": "Peltre Derretido",
-"fluid.modernfoundry.flowing_molten_pewter": "Fluido de Peltre Derretido",
-"item.modernfoundry.molten_pewter_bucket": "Balde de Peltre Derretido",
-"fluid.modernfoundry.molten_pewter.fluid_effect": "Peltre derretido é provavelmente menos arriscado que veneno para aumentar sua força, mas não por muito.",
 
 "block.modernfoundry.molten_steel_fluid": "Aço Derretido",
 "fluid.modernfoundry.molten_steel": "Aço Derretido",
@@ -849,36 +765,12 @@
 
 "_comment": "Thermal Alloys",
 
-"block.modernfoundry.molten_enderium_fluid": "Endério Derretido",
-"fluid.modernfoundry.molten_enderium": "Endério Derretido",
-"fluid.modernfoundry.flowing_molten_enderium": "Fluido de Endério Derretido",
-"item.modernfoundry.molten_enderium_bucket": "Balde de Endério Derretido",
-"fluid.modernfoundry.molten_enderium.fluid_effect": "Endério derretido é ideal como arma, impedindo que os inimigos se teletransportem enquanto você luta.",
 
-"block.modernfoundry.molten_lumium_fluid": "Lúmio Derretido",
-"fluid.modernfoundry.molten_lumium": "Lúmio Derretido",
-"fluid.modernfoundry.flowing_molten_lumium": "Fluido de Lúmio Derretido",
-"item.modernfoundry.molten_lumium_bucket": "Balde de Lúmio Derretido",
-"fluid.modernfoundry.molten_lumium.fluid_effect": "Lúmio derretido é usado tanto para manter seu olho no alvo quanto para fazer uma fuga rápida, porém óbvia.",
 
-"block.modernfoundry.molten_signalum_fluid": "Sinálio Derretido",
-"fluid.modernfoundry.molten_signalum": "Sinálio Derretido",
-"fluid.modernfoundry.flowing_molten_signalum": "Fluido de Sinálio Derretido",
-"item.modernfoundry.molten_signalum_bucket": "Balde de Sinálio Derretido",
 
 "_comment": "Mekanism Alloys",
 
-"block.modernfoundry.molten_refined_glowstone_fluid": "Pedra Luminosa Refinada Derretida",
-"fluid.modernfoundry.molten_refined_glowstone": "Pedra Luminosa Refinada Derretida",
-"fluid.modernfoundry.flowing_molten_refined_glowstone": "Fluido de Pedra Luminosa Refinada Derretida",
-"item.modernfoundry.molten_refined_glowstone_bucket": "Balde de Pedra Luminosa Refinada Derretida",
-"fluid.modernfoundry.molten_refined_glowstone.fluid_effect": "Pedra luminosa refinada derretida é ótima para rastrear alvos sem sacrificar muito dano.",
 
-"block.modernfoundry.molten_refined_obsidian_fluid": "Obsidiana Refinada Derretida",
-"fluid.modernfoundry.molten_refined_obsidian": "Obsidiana Refinada Derretida",
-"fluid.modernfoundry.flowing_molten_refined_obsidian": "Fluido de Obsidiana Refinada Derretida",
-"item.modernfoundry.molten_refined_obsidian_bucket": "Balde de Obsidiana Refinada Derretida",
-"fluid.modernfoundry.molten_refined_obsidian.fluid_effect": "Obsidiana refinada derretida maximiza o dano contra alvos blindados.",
 
 
 "_comment": "Fluid effect contents",

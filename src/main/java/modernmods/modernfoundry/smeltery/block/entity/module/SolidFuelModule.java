@@ -4,6 +4,9 @@ import net.minecraft.core.BlockPos;
 import net.minecraft.world.entity.item.ItemEntity;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.Level;
+import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.level.block.CampfireBlock;
+import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.entity.BlockEntity;
 import net.neoforged.neoforge.capabilities.Capabilities;
 import modernmods.modernfoundry.compat.neoforged.neoforge.common.ForgeHooks;
@@ -106,6 +109,35 @@ public class SolidFuelModule extends FuelModule {
     return 0;
   }
 
+  private int tryBlockFuel(boolean consume) {
+    BlockState source = getLevel().getBlockState(fuelPos);
+    int temperature = 0;
+    int rate = 8;
+    if (source.is(Blocks.FIRE)) {
+      temperature = 650;
+      rate = 4;
+    } else if (source.is(Blocks.CAMPFIRE) && source.getValue(CampfireBlock.LIT)) {
+      temperature = 800;
+    } else if (source.is(Blocks.LAVA)) {
+      temperature = 1200;
+      rate = 12;
+    } else if (source.is(Blocks.SOUL_FIRE)) {
+      temperature = 1400;
+      rate = 14;
+    } else if (source.is(Blocks.SOUL_CAMPFIRE) && source.getValue(CampfireBlock.LIT)) {
+      temperature = 1500;
+      rate = 16;
+    }
+    if (temperature > 0 && consume) {
+      fuel += 20;
+      fuelQuality = 20;
+      this.temperature = temperature;
+      this.rate = rate;
+      parent.setChangedFast();
+    }
+    return temperature;
+  }
+
   /** Fetches any relevant fuel handlers from the target position */
   private void fetchHandlers() {
     // if we have handlers, nothing to do
@@ -146,6 +178,9 @@ public class SolidFuelModule extends FuelModule {
     // next, try solid fuel
     if (temperature == 0 && itemHandler.isPresent()) {
       temperature = trySolidFuel(itemHandler.orElse(EmptyItemHandler.INSTANCE), consume);
+    }
+    if (temperature == 0) {
+      temperature = tryBlockFuel(consume);
     }
     // no handler found, tell client of the lack of fuel
     if (temperature == 0 && consume) {

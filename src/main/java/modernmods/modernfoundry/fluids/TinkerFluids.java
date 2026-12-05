@@ -8,7 +8,6 @@ import net.minecraft.core.dispenser.DispenseItemBehavior;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.network.syncher.EntityDataSerializer;
 import net.minecraft.sounds.SoundEvents;
-import net.minecraft.tags.ItemTags;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.item.CreativeModeTab;
@@ -21,7 +20,6 @@ import net.minecraft.world.item.Items;
 import net.minecraft.world.item.alchemy.Potion;
 import net.minecraft.world.item.alchemy.Potions;
 import net.minecraft.world.item.crafting.Ingredient;
-import net.minecraft.world.level.ItemLike;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.DispenserBlock;
@@ -37,7 +35,6 @@ import net.neoforged.neoforge.event.brewing.RegisterBrewingRecipesEvent;
 import net.neoforged.neoforge.fluids.FluidStack;
 import net.neoforged.neoforge.fluids.FluidType;
 import net.neoforged.neoforge.fluids.BaseFlowingFluid;
-import net.neoforged.fml.ModList;
 import net.neoforged.fml.event.lifecycle.FMLCommonSetupEvent;
 import net.neoforged.neoforge.registries.DeferredHolder;
 import modernmods.hilt.fluid.InvertedFluid;
@@ -65,17 +62,14 @@ import modernmods.modernfoundry.library.materials.definition.MaterialId;
 import modernmods.modernfoundry.library.recipe.FluidValues;
 import modernmods.modernfoundry.shared.TinkerEffects;
 import modernmods.modernfoundry.shared.TinkerFood;
+import modernmods.modernfoundry.shared.TinkerMaterials;
 import modernmods.modernfoundry.shared.block.SlimeType;
 import modernmods.modernfoundry.smeltery.TinkerSmeltery;
 import modernmods.modernfoundry.smeltery.block.component.SearedTankBlock.TankType;
 import modernmods.modernfoundry.smeltery.item.CopperCanItem;
 import modernmods.modernfoundry.smeltery.item.TankItem;
-import modernmods.modernfoundry.tables.TinkerTables;
-import modernmods.modernfoundry.tools.data.material.MaterialIds;
 import modernmods.modernfoundry.tools.network.FluidDataSerializer;
-import modernmods.modernfoundry.world.TinkerWorld;
 
-import static modernmods.hilt.Hilt.commonResource;
 import static modernmods.modernfoundry.fluids.block.BurningLiquidBlock.createBurning;
 import static modernmods.modernfoundry.fluids.block.MobEffectLiquidBlock.createEffect;
 
@@ -95,7 +89,7 @@ public final class TinkerFluids extends TinkerModule {
     "fluids", () -> CreativeModeTab.builder().title(TConstruct.makeTranslation("itemGroup", "fluids"))
                                    .icon(() -> TankItem.fillTank(TinkerSmeltery.searedTank, TankType.FUEL_GAUGE, TinkerFluids.moltenCobalt.get()))
                                    .displayItems(TinkerFluids::addFilledContainers)
-                                   .withTabsBefore(TinkerTables.tabTables.getId())
+                                   .withTabsBefore(TinkerSmeltery.tabSmeltery.getId())
                                    .withSearchBar()
                                    .build());
 
@@ -135,8 +129,6 @@ public final class TinkerFluids extends TinkerModule {
   public static final FlowingFluidObject<BaseFlowingFluid> moltenClay    = FLUIDS.registerStone("molten_clay").type(hot("molten_clay").temperature(750).lightLevel(3)).block(createBurning(MapColor.COLOR_ORANGE, 3, 5, 2f)).bucket().flowing();
   public static final FlowingFluidObject<BaseFlowingFluid> moltenGlass   = FLUIDS.registerGlass("molten_glass").type(hot("molten_glass").temperature(1050).lightLevel(1)).block(createBurning(MapColor.ICE, 1, 5, 2f)).bucket().flowing();
   public static final FlowingFluidObject<BaseFlowingFluid> liquidSoul    = FLUIDS.registerGlass("liquid_soul").type(hot("liquid_soul").temperature(700).lightLevel(2)).block(createEffect(MapColor.COLOR_BROWN, 2, () -> new MobEffectInstance(MobEffects.BLINDNESS, 5 * 20))).bucket().flowing();
-  // ceramics compat
-  public static final FlowingFluidObject<BaseFlowingFluid> moltenPorcelain = FLUIDS.registerStone("molten_porcelain").type(hot("molten_porcelain").temperature(1000).lightLevel(2)).block(createBurning(MapColor.QUARTZ, 2, 5, 2f)).bucket().flowing();
   // fancy molten fluids
   public static final FlowingFluidObject<BaseFlowingFluid> moltenObsidian = FLUIDS.registerStone("molten_obsidian").type(hot("molten_obsidian").temperature(1300).lightLevel(3)).block(createBurning(MapColor.COLOR_BLACK, 3, 12, 4f)).bucket().flowing();
   public static final FlowingFluidObject<BaseFlowingFluid> moltenEnder    = FLUIDS.registerStone("molten_ender").type(hot("molten_ender").temperature(777).lightLevel(5)).block(createEffect(MapColor.PLANT, 5, () -> new MobEffectInstance(BuiltInRegistries.MOB_EFFECT.wrapAsHolder(TinkerEffects.enderference.get()), 5 * 20))).bucket().commonTag("ender").flowing();
@@ -146,12 +138,13 @@ public final class TinkerFluids extends TinkerModule {
   public static final FlowingFluidObject<BaseFlowingFluid> moltenEmerald  = FLUIDS.registerGem("molten_emerald").type(hot("molten_emerald").temperature(1234).lightLevel(9)).block(createBurning(MapColor.EMERALD, 9, 10, 6f)).bucket().flowing();
   public static final FlowingFluidObject<BaseFlowingFluid> moltenQuartz   = FLUIDS.registerGem("molten_quartz").type(hot("molten_quartz").temperature(937).lightLevel(6)).block(createBurning(MapColor.QUARTZ, 6, 10, 5f)).bucket().flowing();
   public static final FlowingFluidObject<BaseFlowingFluid> moltenAmethyst = FLUIDS.registerGem("molten_amethyst").type(hot("molten_amethyst").temperature(1250).lightLevel(11)).block(createBurning(MapColor.COLOR_PURPLE, 11, 10, 5f)).bucket().flowing();
-  public static final FlowingFluidObject<BaseFlowingFluid> moltenDiamond  = FLUIDS.registerGem("molten_diamond").type(hot("molten_diamond").temperature(1750).lightLevel(13)).block(createBurning(MapColor.DIAMOND, 13, 10, 7f)).bucket().flowing();
+  public static final FlowingFluidObject<BaseFlowingFluid> moltenDiamond  = FLUIDS.registerGem("molten_diamond").type(hot("molten_diamond").temperature(3550).lightLevel(13)).block(createBurning(MapColor.DIAMOND, 13, 10, 7f)).bucket().flowing();
   public static final FlowingFluidObject<BaseFlowingFluid> moltenDebris   = FLUIDS.registerGem("molten_debris").type(hot("molten_debris").temperature(1475).lightLevel(14)).block(createBurning(MapColor.COLOR_BLACK, 14, 10, 8f)).bucket().flowing();
+  public static final FlowingFluidObject<BaseFlowingFluid> moltenDiamondAlloy = FLUIDS.registerMetal("molten_diamond_alloy").type(hot("molten_diamond_alloy").temperature(1538).lightLevel(13)).block(createBurning(MapColor.DIAMOND, 13, 10, 7f)).bucket().commonTag().flowing();
   // metal ores
-  public static final FlowingFluidObject<BaseFlowingFluid> moltenIron   = FLUIDS.registerMetal("molten_iron").type(hot("molten_iron").temperature(1100).lightLevel(12)).block(createBurning(MapColor.RAW_IRON, 12, 10, 5f)).bucket().commonTag().flowing();
-  public static final FlowingFluidObject<BaseFlowingFluid> moltenGold   = FLUIDS.registerMetal("molten_gold").type(hot("molten_gold").temperature(1000).lightLevel(12)).block(createBurning(MapColor.GOLD, 12, 10, 5f)).bucket().commonTag().flowing();
-  public static final FlowingFluidObject<BaseFlowingFluid> moltenCopper = FLUIDS.registerMetal("molten_copper").type(hot("molten_copper").temperature(800).lightLevel(12)).block(createBurning(MapColor.COLOR_ORANGE, 12, 10, 5f)).bucket().commonTag().flowing();
+  public static final FlowingFluidObject<BaseFlowingFluid> moltenIron   = FLUIDS.registerMetal("molten_iron").type(hot("molten_iron").temperature(1538).lightLevel(12)).block(createBurning(MapColor.RAW_IRON, 12, 10, 5f)).bucket().commonTag().flowing();
+  public static final FlowingFluidObject<BaseFlowingFluid> moltenGold   = FLUIDS.registerMetal("molten_gold").type(hot("molten_gold").temperature(1064).lightLevel(12)).block(createBurning(MapColor.GOLD, 12, 10, 5f)).bucket().commonTag().flowing();
+  public static final FlowingFluidObject<BaseFlowingFluid> moltenCopper = FLUIDS.registerMetal("molten_copper").type(hot("molten_copper").temperature(1085).lightLevel(12)).block(createBurning(MapColor.COLOR_ORANGE, 12, 10, 5f)).bucket().commonTag().flowing();
   public static final FlowingFluidObject<BaseFlowingFluid> moltenCobalt = FLUIDS.registerMetal("molten_cobalt").type(hot("molten_cobalt").temperature(1250).lightLevel(8)).block(createBurning(MapColor.WATER, 8, 10, 6f)).bucket().commonTag().flowing();
   public static final FlowingFluidObject<BaseFlowingFluid> moltenSteel  = FLUIDS.registerMetal("molten_steel").type(hot("molten_steel").temperature(1250).lightLevel(13)).block(createBurning(MapColor.STONE, 13, 10, 6f)).bucket().commonTag().flowing();
   public static final FlowingFluidObject<BaseFlowingFluid> moltenKnightmetal = FLUIDS.registerMetal("molten_knightmetal").type(hot("molten_knightmetal").temperature(1600).lightLevel(10)).block(createBurning(MapColor.GRASS, 10, 10, 8f)).bucket().flowing();
@@ -168,54 +161,6 @@ public final class TinkerFluids extends TinkerModule {
   public static final FlowingFluidObject<BaseFlowingFluid> moltenSoulsteel   = FLUIDS.registerMetal("molten_soulsteel").type(hot("molten_soulsteel").temperature(1500).lightLevel(6)).block(createBurning(MapColor.COLOR_BROWN, 6, 10, 7f)).bucket().flowing();
   public static final FlowingFluidObject<BaseFlowingFluid> moltenNetherite   = FLUIDS.registerMetal("molten_netherite").type(hot("molten_netherite").temperature(1550).lightLevel(14)).block(createBurning(MapColor.COLOR_BLACK, 14, 10, 10f)).bucket().commonTag().flowing();
   public static final FlowingFluidObject<BaseFlowingFluid> moltenKnightslime = FLUIDS.registerMetal("molten_knightslime").type(hot("molten_knightslime").temperature(1425).lightLevel(12)).block(createBurning(MapColor.COLOR_MAGENTA, 12, 10, 8f)).bucket().flowing();
-
-  // compat ores
-  public static final FlowingFluidObject<BaseFlowingFluid> moltenTin      = FLUIDS.registerMetal("molten_tin").type(hot("molten_tin").temperature(525).lightLevel(12)).block(createBurning(MapColor.COLOR_CYAN, 12, 10, 5f)).bucket().commonTag().flowing();
-  public static final FlowingFluidObject<BaseFlowingFluid> moltenAluminum = FLUIDS.registerMetal("molten_aluminum").type(hot("molten_aluminum").temperature(725).lightLevel(12)).block(createBurning(MapColor.METAL, 12, 10, 5f)).bucket().commonTag().flowing();
-  public static final FlowingFluidObject<BaseFlowingFluid> moltenLead     = FLUIDS.registerMetal("molten_lead").type(hot("molten_lead").temperature(630).lightLevel(12)).block(createBurning(MapColor.TERRACOTTA_BLUE, 12, 10, 5f)).bucket().commonTag().flowing();
-  public static final FlowingFluidObject<BaseFlowingFluid> moltenSilver   = FLUIDS.registerMetal("molten_silver").type(hot("molten_silver").temperature(1090).lightLevel(12)).block(createBurning(MapColor.METAL, 12, 10, 5f)).bucket().commonTag().flowing();
-  public static final FlowingFluidObject<BaseFlowingFluid> moltenNickel   = FLUIDS.registerMetal("molten_nickel").type(hot("molten_nickel").temperature(1250).lightLevel(12)).block(createBurning(MapColor.WOOD, 12, 10, 5f)).bucket().commonTag().flowing();
-  public static final FlowingFluidObject<BaseFlowingFluid> moltenZinc     = FLUIDS.registerMetal("molten_zinc").type(hot("molten_zinc").temperature(720).lightLevel(12)).block(createBurning(MapColor.TERRACOTTA_CYAN, 12, 10, 5f)).bucket().commonTag().flowing();
-  public static final FlowingFluidObject<BaseFlowingFluid> moltenPlatinum = FLUIDS.registerMetal("molten_platinum").type(hot("molten_platinum").temperature(1270).lightLevel(12)).block(createBurning(MapColor.DIAMOND, 12, 10, 5f)).bucket().commonTag().flowing();
-  public static final FlowingFluidObject<BaseFlowingFluid> moltenTungsten = FLUIDS.registerMetal("molten_tungsten").type(hot("molten_tungsten").temperature(1250).lightLevel(12)).block(createBurning(MapColor.TERRACOTTA_BLACK, 12, 10, 5f)).bucket().commonTag().flowing();
-  public static final FlowingFluidObject<BaseFlowingFluid> moltenOsmium   = FLUIDS.registerMetal("molten_osmium").type(hot("molten_osmium").temperature(1275).lightLevel(4)).block(createBurning(MapColor.CLAY, 4, 10, 5f)).bucket().commonTag().flowing();
-  public static final FlowingFluidObject<BaseFlowingFluid> moltenUranium  = FLUIDS.registerMetal("molten_uranium").type(hot("molten_uranium").temperature(1130).lightLevel(15)).block(createBurning(MapColor.TERRACOTTA_GREEN, 15, 10, 5f)).bucket().commonTag().flowing();
-  public static final FlowingFluidObject<BaseFlowingFluid> moltenChromium = FLUIDS.registerMetal("molten_chromium").type(hot("molten_chromium").temperature(1200).lightLevel(13)).block(createBurning(MapColor.COLOR_CYAN, 13, 10, 5f)).bucket().commonTag().flowing();
-  public static final FlowingFluidObject<BaseFlowingFluid> moltenCadmium  = FLUIDS.registerMetal("molten_cadmium").type(hot("molten_cadmium").temperature(594).lightLevel(10)).block(createBurning(MapColor.COLOR_BROWN, 10, 10, 5f)).bucket().commonTag().flowing();
-
-  // compat alloys
-  public static final FlowingFluidObject<BaseFlowingFluid> moltenBronze     = FLUIDS.registerMetal("molten_bronze").type(hot("molten_bronze").temperature(1000).lightLevel(10)).block(createBurning(MapColor.TERRACOTTA_ORANGE, 10, 10, 6f)).bucket().commonTag().flowing();
-  public static final FlowingFluidObject<BaseFlowingFluid> moltenBrass      = FLUIDS.registerMetal("molten_brass").type(hot("molten_brass").temperature(905).lightLevel(10)).block(createBurning(MapColor.TERRACOTTA_YELLOW, 10, 10, 6f)).bucket().commonTag().flowing();
-  public static final FlowingFluidObject<BaseFlowingFluid> moltenElectrum   = FLUIDS.registerMetal("molten_electrum").type(hot("molten_electrum").temperature(1060).lightLevel(10)).block(createBurning(MapColor.GOLD, 10, 10, 6f)).bucket().commonTag().flowing();
-  public static final FlowingFluidObject<BaseFlowingFluid> moltenInvar      = FLUIDS.registerMetal("molten_invar").type(hot("molten_invar").temperature(1200).lightLevel(10)).block(createBurning(MapColor.GLOW_LICHEN, 10, 10, 6f)).bucket().commonTag().flowing();
-  public static final FlowingFluidObject<BaseFlowingFluid> moltenConstantan = FLUIDS.registerMetal("molten_constantan").type(hot("molten_constantan").temperature(1220).lightLevel(10)).block(createBurning(MapColor.TERRACOTTA_RED, 10, 10, 6f)).bucket().commonTag().flowing();
-  public static final FlowingFluidObject<BaseFlowingFluid> moltenPewter     = FLUIDS.registerMetal("molten_pewter").type(hot("molten_pewter").temperature(700).lightLevel(10)).block(createBurning(MapColor.COLOR_GRAY, 10, 10, 6f)).bucket().commonTag().flowing();
-
-  public static final FlowingFluidObject<BaseFlowingFluid> moltenFireDragonsteel      = FLUIDS.registerMetal("molten_fire_dragonsteel").type(hot("molten_fire_dragonsteel").temperature(2000).lightLevel(15)).block(createBurning(MapColor.COLOR_RED, 15, 15, 8f)).bucket().flowing();
-  public static final FlowingFluidObject<BaseFlowingFluid> moltenIceDragonsteel       = FLUIDS.registerMetal("molten_ice_dragonsteel").type(hot("molten_ice_dragonsteel").temperature(2000).lightLevel(12)).block(createBurning(MapColor.ICE, 12, 15, 8f)).bucket().flowing();
-  public static final FlowingFluidObject<BaseFlowingFluid> moltenLightningDragonsteel = FLUIDS.registerMetal("molten_lightning_dragonsteel").type(hot("molten_lightning_dragonsteel").temperature(2000).lightLevel(15)).block(createBurning(MapColor.COLOR_PURPLE, 15, 15, 8f)).bucket().flowing();
-  public static final FlowingFluidObject<BaseFlowingFluid> fireDragonBlood      = FLUIDS.register("fire_dragon_blood").type(hot("fire_dragon_blood").temperature(2500).lightLevel(15).density(3500)).block(createBurning(MapColor.COLOR_RED, 15, 15, 6f)).bucket().flowing();
-  public static final FlowingFluidObject<BaseFlowingFluid> iceDragonBlood       = FLUIDS.register("ice_dragon_blood").type(hot("ice_dragon_blood").temperature(2500).lightLevel(10).density(3500)).block(createBurning(MapColor.COLOR_LIGHT_BLUE, 10, 15, 6f)).bucket().flowing();
-  public static final FlowingFluidObject<BaseFlowingFluid> lightningDragonBlood = FLUIDS.register("lightning_dragon_blood").type(hot("lightning_dragon_blood").temperature(2500).lightLevel(15).density(3500)).block(createBurning(MapColor.COLOR_PURPLE, 15, 15, 6f)).bucket().flowing();
-  public static final FlowingFluidObject<BaseFlowingFluid> moltenCertusQuartz = FLUIDS.registerGem("molten_certus_quartz").type(hot("molten_certus_quartz").temperature(950).lightLevel(8)).block(createBurning(MapColor.COLOR_LIGHT_BLUE, 8, 10, 5f)).bucket().flowing();
-  public static final FlowingFluidObject<BaseFlowingFluid> moltenFluix        = FLUIDS.registerGem("molten_fluix").type(hot("molten_fluix").temperature(1100).lightLevel(10)).block(createBurning(MapColor.COLOR_PURPLE, 10, 10, 5f)).bucket().flowing();
-
-  // mod-specific compat
-  // thermal
-  public static final FlowingFluidObject<BaseFlowingFluid> moltenEnderium = FLUIDS.registerMetal("molten_enderium").type(hot("molten_enderium").temperature(1650).lightLevel(12)).block(createBurning(MapColor.COLOR_CYAN, 12, 10, 7f)).bucket().commonTag().flowing();
-  public static final FlowingFluidObject<BaseFlowingFluid> moltenLumium   = FLUIDS.registerMetal("molten_lumium").type(hot("molten_lumium").temperature(1350).lightLevel(15)).block(createBurning(MapColor.GOLD, 15, 10, 7f)).bucket().commonTag().flowing();
-  public static final FlowingFluidObject<BaseFlowingFluid> moltenSignalum = FLUIDS.registerMetal("molten_signalum").type(hot("molten_signalum").temperature(1299).lightLevel(13)).block(createBurning(MapColor.FIRE, 13, 10, 7f)).bucket().commonTag().flowing();
-  // mekanism
-  public static final FlowingFluidObject<BaseFlowingFluid> moltenRefinedGlowstone = FLUIDS.registerMetal("molten_refined_glowstone").type(hot("molten_refined_glowstone").temperature(1125).lightLevel(15)).block(createBurning(MapColor.COLOR_YELLOW, 15, 10, 7f)).bucket().commonTag().flowing();
-  public static final FlowingFluidObject<BaseFlowingFluid> moltenRefinedObsidian  = FLUIDS.registerMetal("molten_refined_obsidian").type(hot("molten_refined_obsidian").temperature(1775).lightLevel(7)).block(createBurning(MapColor.TERRACOTTA_BLUE, 7, 10, 7f)).bucket().commonTag().flowing();
-  // cosmere metals
-  public static final FlowingFluidObject<BaseFlowingFluid> moltenNicrosil = FLUIDS.registerMetal("molten_nicrosil").type(hot("molten_nicrosil").temperature(1400).lightLevel(14)).block(createBurning(MapColor.SNOW, 12, 10, 6f)).bucket().commonTag().flowing();
-  public static final FlowingFluidObject<BaseFlowingFluid> moltenDuralumin = FLUIDS.registerMetal("molten_duralumin").type(hot("molten_duralumin").temperature(925).lightLevel(10)).block(createBurning(MapColor.COLOR_LIGHT_GREEN, 10, 10, 6f)).bucket().commonTag().flowing();
-  public static final FlowingFluidObject<BaseFlowingFluid> moltenBendalloy = FLUIDS.registerMetal("molten_bendalloy").type(hot("molten_bendalloy").temperature(400).lightLevel(9)).block(createBurning(MapColor.SNOW, 9, 10, 6f)).bucket().commonTag().flowing();
-  // twilight
-  public static final FlowingFluidObject<BaseFlowingFluid> moltenSteeleaf = FLUIDS.registerMetal("molten_steeleaf").type(hot("molten_steeleaf").temperature(1234).lightLevel(10)).block(createBurning(MapColor.COLOR_GREEN, 10, 10, 6f)).bucket().flowing();
-  public static final FlowingFluidObject<BaseFlowingFluid> fieryLiquid = FLUIDS.register("fiery_liquid").type(hot("fiery_liquid").temperature(1800).lightLevel(15)).block(createBurning(MapColor.CRIMSON_HYPHAE, 15, 20, 6f)).tickRate(30).bucket().flowing();
-
   // fluid data serializer
   public static final FluidDataSerializer FLUID_DATA_SERIALIZER = new FluidDataSerializer();
   public static final DeferredHolder<? super EntityDataSerializer<?>, EntityDataSerializer<?>> FLUID_DATA_SERIALIZER_REGISTRY = DATA_SERIALIZERS.register("fluid", () -> FLUID_DATA_SERIALIZER);
@@ -309,7 +254,6 @@ public final class TinkerFluids extends TinkerModule {
       DispenserBlock.registerBehavior(moltenClay, dispenseBucket);
       DispenserBlock.registerBehavior(moltenGlass, dispenseBucket);
       DispenserBlock.registerBehavior(liquidSoul, dispenseBucket);
-      DispenserBlock.registerBehavior(moltenPorcelain, dispenseBucket);
       DispenserBlock.registerBehavior(moltenObsidian, dispenseBucket);
       DispenserBlock.registerBehavior(moltenEnder, dispenseBucket);
       DispenserBlock.registerBehavior(blazingBlood, dispenseBucket);
@@ -319,6 +263,7 @@ public final class TinkerFluids extends TinkerModule {
       DispenserBlock.registerBehavior(moltenAmethyst, dispenseBucket);
       DispenserBlock.registerBehavior(moltenDiamond, dispenseBucket);
       DispenserBlock.registerBehavior(moltenDebris, dispenseBucket);
+      DispenserBlock.registerBehavior(moltenDiamondAlloy, dispenseBucket);
       // metal ores
       DispenserBlock.registerBehavior(moltenIron, dispenseBucket);
       DispenserBlock.registerBehavior(moltenGold, dispenseBucket);
@@ -335,46 +280,8 @@ public final class TinkerFluids extends TinkerModule {
       DispenserBlock.registerBehavior(moltenSoulsteel, dispenseBucket);
       DispenserBlock.registerBehavior(moltenNetherite, dispenseBucket);
       DispenserBlock.registerBehavior(moltenKnightslime, dispenseBucket);
-      // compat ores
-      DispenserBlock.registerBehavior(moltenTin, dispenseBucket);
-      DispenserBlock.registerBehavior(moltenAluminum, dispenseBucket);
-      DispenserBlock.registerBehavior(moltenLead, dispenseBucket);
-      DispenserBlock.registerBehavior(moltenSilver, dispenseBucket);
-      DispenserBlock.registerBehavior(moltenNickel, dispenseBucket);
-      DispenserBlock.registerBehavior(moltenZinc, dispenseBucket);
-      DispenserBlock.registerBehavior(moltenPlatinum, dispenseBucket);
-      DispenserBlock.registerBehavior(moltenTungsten, dispenseBucket);
-      DispenserBlock.registerBehavior(moltenOsmium, dispenseBucket);
-      DispenserBlock.registerBehavior(moltenUranium, dispenseBucket);
-      DispenserBlock.registerBehavior(moltenChromium, dispenseBucket);
-      DispenserBlock.registerBehavior(moltenCadmium, dispenseBucket);
-      // compat alloys
-      DispenserBlock.registerBehavior(moltenBronze, dispenseBucket);
-      DispenserBlock.registerBehavior(moltenBrass, dispenseBucket);
-      DispenserBlock.registerBehavior(moltenElectrum, dispenseBucket);
-      DispenserBlock.registerBehavior(moltenInvar, dispenseBucket);
-      DispenserBlock.registerBehavior(moltenConstantan, dispenseBucket);
-      DispenserBlock.registerBehavior(moltenPewter, dispenseBucket);
-      DispenserBlock.registerBehavior(moltenFireDragonsteel, dispenseBucket);
-      DispenserBlock.registerBehavior(moltenIceDragonsteel, dispenseBucket);
-      DispenserBlock.registerBehavior(moltenLightningDragonsteel, dispenseBucket);
-      DispenserBlock.registerBehavior(fireDragonBlood, dispenseBucket);
-      DispenserBlock.registerBehavior(iceDragonBlood, dispenseBucket);
-      DispenserBlock.registerBehavior(lightningDragonBlood, dispenseBucket);
-      DispenserBlock.registerBehavior(moltenCertusQuartz, dispenseBucket);
-      DispenserBlock.registerBehavior(moltenFluix, dispenseBucket);
       DispenserBlock.registerBehavior(moltenSteel, dispenseBucket);
       // mod-specific compat alloys
-      DispenserBlock.registerBehavior(moltenEnderium, dispenseBucket);
-      DispenserBlock.registerBehavior(moltenLumium, dispenseBucket);
-      DispenserBlock.registerBehavior(moltenSignalum, dispenseBucket);
-      DispenserBlock.registerBehavior(moltenRefinedGlowstone, dispenseBucket);
-      DispenserBlock.registerBehavior(moltenRefinedObsidian, dispenseBucket);
-      DispenserBlock.registerBehavior(moltenNicrosil, dispenseBucket);
-      DispenserBlock.registerBehavior(moltenDuralumin, dispenseBucket);
-      DispenserBlock.registerBehavior(moltenBendalloy, dispenseBucket);
-      DispenserBlock.registerBehavior(moltenSteeleaf, dispenseBucket);
-      DispenserBlock.registerBehavior(fieryLiquid, dispenseBucket);
     });
   }
 
@@ -382,28 +289,19 @@ public final class TinkerFluids extends TinkerModule {
   void registerBrewingRecipes(RegisterBrewingRecipesEvent event) {
     event.getBuilder().addRecipe(new BottleBrewingRecipe(Ingredient.of(Items.GLASS_BOTTLE), Items.POTION, Items.SPLASH_POTION, new ItemStack(splashBottle)));
     event.getBuilder().addRecipe(new BottleBrewingRecipe(Ingredient.of(TinkerTags.Items.SPLASH_BOTTLE), Items.SPLASH_POTION, Items.LINGERING_POTION, new ItemStack(lingeringBottle)));
-    for (SlimeType slime : SlimeType.values()) {
-      event.getBuilder().addRecipe(new BrewingRecipe(Ingredient.of(Items.GLASS_BOTTLE), Ingredient.of(TinkerWorld.congealedSlime.get(slime)), new ItemStack(TinkerFluids.slimeBottle.get(slime))));
-    }
     event.getBuilder().addRecipe(new BrewingRecipe(Ingredient.of(Items.GLASS_BOTTLE), Ingredient.of(Blocks.MAGMA_BLOCK), new ItemStack(TinkerFluids.magmaBottle)));
   }
 
   /** Adds all relevant items to the creative tab, called by smeltery */
   @SuppressWarnings("deprecation")
   public static void addTabItems(ItemDisplayParameters itemDisplayParameters, CreativeModeTab.Output output) {
-    // containers
-    output.accept(splashBottle);
-    output.accept(lingeringBottle);
     // slime
     output.accept(earthSlime);
     output.accept(skySlime);
     output.accept(ichor);
     output.accept(enderSlime);
-    accept(output, slimeBottle);
     output.accept(magma);
-    output.accept(magmaBottle);
     output.accept(venom);
-    output.accept(venomBottle);
 
     // food
     output.accept(honey);
@@ -417,85 +315,38 @@ public final class TinkerFluids extends TinkerModule {
     output.accept(searedStone);
     output.accept(scorchedStone);
     output.accept(moltenClay);
-    if (ModList.get().isLoaded("ceramics")) {
-      output.accept(moltenPorcelain);
-    }
-    output.accept(moltenGlass);
     output.accept(moltenObsidian);
-    output.accept(liquidSoul);
     output.accept(moltenEnder);
     output.accept(blazingBlood);
 
     // ores
-    output.accept(moltenEmerald);
-    output.accept(moltenQuartz);
-    output.accept(moltenAmethyst);
+    acceptToolFluid(output, moltenEmerald);
+    acceptToolFluid(output, moltenQuartz);
+    acceptToolFluid(output, moltenAmethyst);
     output.accept(moltenDiamond);
+    output.accept(moltenDiamondAlloy);
     output.accept(moltenDebris);
     // metal ores
-    output.accept(moltenCopper);
-    output.accept(moltenIron);
-    output.accept(moltenGold);
-    output.accept(moltenCobalt);
-    output.accept(moltenSteel);
+    acceptToolFluid(output, moltenCopper);
+    acceptToolFluid(output, moltenIron);
+    acceptToolFluid(output, moltenGold);
+    acceptToolFluid(output, moltenCobalt);
+    acceptToolFluid(output, moltenSteel);
 
     // overworld alloys
-    output.accept(moltenSlimesteel);
-    output.accept(moltenAmethystBronze);
-    output.accept(moltenRoseGold);
-    output.accept(moltenPigIron);
+    acceptToolFluid(output, moltenSlimesteel);
+    acceptToolFluid(output, moltenAmethystBronze);
+    acceptToolFluid(output, moltenRoseGold);
+    acceptToolFluid(output, moltenPigIron);
     // nether alloys
-    output.accept(moltenCinderslime);
-    output.accept(moltenQueensSlime);
-    output.accept(moltenManyullyn);
-    output.accept(moltenHepatizon);
+    acceptToolFluid(output, moltenCinderslime);
+    acceptToolFluid(output, moltenQueensSlime);
+    acceptToolFluid(output, moltenManyullyn);
+    acceptToolFluid(output, moltenHepatizon);
     output.accept(moltenNetherite);
-    output.accept(moltenKnightmetal);
-    output.accept(moltenKnightslime);
+    acceptToolFluid(output, moltenKnightmetal);
+    acceptToolFluid(output, moltenKnightslime);
     // future: soulsteel
-
-    // compat ores
-    acceptMolten(output, moltenTin);
-    acceptCompat(output, moltenAluminum, MaterialIds.aluminum);
-    acceptCompat(output, moltenLead, MaterialIds.lead);
-    acceptCompat(output, moltenSilver, MaterialIds.silver);
-    acceptMolten(output, moltenNickel);
-    acceptMolten(output, moltenZinc);
-    acceptMolten(output, moltenPlatinum);
-    acceptMolten(output, moltenTungsten);
-    acceptCompat(output, moltenOsmium, MaterialIds.osmium);
-    acceptMolten(output, moltenUranium, MaterialIds.necronium);
-    acceptMolten(output, moltenChromium);
-    acceptMolten(output, moltenCadmium);
-    // compat alloys
-    acceptCompat(output, moltenBronze, MaterialIds.bronze);
-    acceptMolten(output, moltenBrass, MaterialIds.platedSlimewood);
-    acceptCompat(output, moltenElectrum, MaterialIds.electrum);
-    acceptCompat(output, moltenInvar, MaterialIds.invar);
-    acceptCompat(output, moltenConstantan, MaterialIds.constantan);
-    acceptCompat(output, moltenPewter, MaterialIds.pewter);
-    if (ModList.get().isLoaded("iceandfire")) {
-      acceptCompat(output, moltenFireDragonsteel, MaterialIds.fireDragonsteel);
-      acceptCompat(output, moltenIceDragonsteel, MaterialIds.iceDragonsteel);
-      acceptCompat(output, moltenLightningDragonsteel, MaterialIds.lightningDragonsteel);
-      output.accept(fireDragonBlood);
-      output.accept(iceDragonBlood);
-      output.accept(lightningDragonBlood);
-    }
-    if (ModList.get().isLoaded("ae2")) {
-      output.accept(moltenCertusQuartz);
-      output.accept(moltenFluix);
-    }
-    acceptMolten(output, moltenNicrosil, MaterialIds.nicrosil);
-    acceptMolten(output, moltenEnderium);
-    acceptMolten(output, moltenLumium);
-    acceptMolten(output, moltenSignalum);
-    acceptMolten(output, moltenRefinedGlowstone);
-    acceptMolten(output, moltenRefinedObsidian);
-    acceptMolten(output, moltenDuralumin);
-    acceptMolten(output, moltenBendalloy);
-    acceptCompat(output, moltenSteeleaf, MaterialIds.steeleaf);
-    acceptCompat(output, fieryLiquid, "fiery", MaterialIds.fiery);
     BuiltInRegistries.POTION.holders().filter(holder -> !holder.is(Potions.WATER)).forEachOrdered(holder ->
       output.accept(PotionFluidType.potionBucket(holder.key())));
   }
@@ -507,33 +358,10 @@ public final class TinkerFluids extends TinkerModule {
     TankItem.addFilledVariants(output::accept);
   }
 
-  /**
-   * Accepts the given item if the passed ingot is present
-   */
-  private static void acceptCompat(Output output, ItemLike item, String ingot) {
-    acceptIfTag(output, item, ItemTags.create(commonResource("ingots/" + ingot)));
-  }
-
-  /** Accepts the given item if the passed ingot or material is present */
-  private static void acceptCompat(CreativeModeTab.Output output, ItemLike item, String ingot, MaterialId material) {
-    if (!acceptIfMaterial(output, item, material)) {
-      acceptCompat(output, item, ingot);
+  private static void acceptToolFluid(CreativeModeTab.Output output, FluidObject<?> fluid) {
+    if (TinkerMaterials.shouldShowToolMaterial(new MaterialId(TConstruct.getResource(withoutMolten(fluid))))) {
+      output.accept(fluid);
     }
-  }
-
-  /** Accepts the given item if the passed material or same named ingot is present */
-  private static void acceptCompat(CreativeModeTab.Output output, ItemLike item, MaterialId material) {
-    acceptCompat(output, item, material.getPath(), material);
-  }
-
-  /** Accepts the given item if the ingot named after the fluid is present */
-  private static void acceptMolten(CreativeModeTab.Output output, FluidObject<?> fluid) {
-    acceptCompat(output, fluid, withoutMolten(fluid));
-  }
-
-  /** Accepts the given item if the ingot named after the fluid or the material is present */
-  private static void acceptMolten(CreativeModeTab.Output output, FluidObject<?> fluid, MaterialId material) {
-    acceptCompat(output, fluid, withoutMolten(fluid), material);
   }
 
   /** Length of the molten prefix */

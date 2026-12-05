@@ -81,43 +81,9 @@ public class TinkerItemModelProvider extends ItemModelProvider {
     basicItem(TinkerSmeltery.blankSandCast, "sand_cast/blank");
     basicItem(TinkerSmeltery.blankRedSandCast, "red_sand_cast/blank");
     cast(TinkerSmeltery.ingotCast);
-    cast(TinkerSmeltery.nuggetCast);
-    cast(TinkerSmeltery.gemCast);
-    cast(TinkerSmeltery.rodCast);
-    cast(TinkerSmeltery.repairKitCast);
-    // compat
-    cast(TinkerSmeltery.plateCast);
-    cast(TinkerSmeltery.gearCast);
-    cast(TinkerSmeltery.coinCast);
-    cast(TinkerSmeltery.wireCast);
-    // small heads
-    cast(TinkerSmeltery.pickHeadCast);
-    cast(TinkerSmeltery.smallAxeHeadCast);
-    cast(TinkerSmeltery.smallBladeCast);
-    cast(TinkerSmeltery.adzeHeadCast);
-    // large heads
-    cast(TinkerSmeltery.hammerHeadCast);
-    cast(TinkerSmeltery.broadBladeCast);
-    cast(TinkerSmeltery.broadAxeHeadCast);
-    cast(TinkerSmeltery.largePlateCast);
-    // bindings
-    cast(TinkerSmeltery.toolBindingCast);
-    cast(TinkerSmeltery.toughBindingCast);
-    // tool rods
-    cast(TinkerSmeltery.toolHandleCast);
-    cast(TinkerSmeltery.toughHandleCast);
-    // bow
-    cast(TinkerSmeltery.bowLimbCast);
-    cast(TinkerSmeltery.bowGripCast);
-    basicItem(TinkerSmeltery.arrowCast.getId(), "cast/arrow");
-    // armor
-    cast(TinkerSmeltery.helmetPlatingCast);
-    cast(TinkerSmeltery.chestplatePlatingCast);
-    cast(TinkerSmeltery.leggingsPlatingCast);
-    cast(TinkerSmeltery.bootsPlatingCast);
-    cast(TinkerSmeltery.mailleCast);
-    // dummy parts
-    TinkerSmeltery.dummyPlating.forEach((type, item) -> basicItem(item, "tool/parts/plating_" + type.getName()));
+    basicItem(TinkerSmeltery.ingotIronCast, "cast/ingot_iron");
+    basicItem(TinkerSmeltery.ingotNetheriteCast, "cast/ingot_netherite");
+    basicItem(TinkerSmeltery.diamondIngot, "materials/diamond_ingot");
 
     // world //
     // shards

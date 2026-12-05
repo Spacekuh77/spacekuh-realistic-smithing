@@ -5,11 +5,11 @@ import modernmods.hilt.recipe.data.FinishedRecipe;
 import net.minecraft.data.recipes.RecipeCategory;
 import net.minecraft.data.recipes.ShapedRecipeBuilder;
 import net.minecraft.data.recipes.ShapelessRecipeBuilder;
-import net.minecraft.data.recipes.SimpleCookingRecipeBuilder;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.tags.ItemTags;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.item.crafting.Ingredient;
+import net.minecraft.world.level.ItemLike;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.WeatheringCopper.WeatherState;
@@ -25,9 +25,7 @@ import modernmods.modernfoundry.library.recipe.casting.ItemCastingRecipeBuilder;
 import modernmods.modernfoundry.shared.TinkerCommons;
 import modernmods.modernfoundry.shared.TinkerMaterials;
 import modernmods.modernfoundry.shared.block.ClearStainedGlassBlock.GlassColor;
-import modernmods.modernfoundry.shared.block.SlimeType;
 import modernmods.modernfoundry.smeltery.TinkerSmeltery;
-import modernmods.modernfoundry.tables.TinkerTables;
 import modernmods.modernfoundry.world.TinkerWorld;
 
 import java.util.Locale;
@@ -50,6 +48,7 @@ public class CommonRecipeProvider extends BaseRecipeProvider implements ICommonR
   }
 
   private void addCommonRecipes(Consumer<FinishedRecipe> consumer) {
+    this.addDiamondEquipmentRecipes(consumer);
     // firewood and lavawood
     String folder = "common/firewood/";
     slabStairsCrafting(consumer, TinkerMaterials.blazewood, folder, false);
@@ -119,16 +118,6 @@ public class CommonRecipeProvider extends BaseRecipeProvider implements ICommonR
 
 
     // book
-    ShapelessRecipeBuilder.shapeless(RecipeCategory.MISC, TinkerCommons.materialsAndYou)
-                          .requires(Items.BOOK)
-                          .requires(TinkerTables.pattern)
-                          .unlockedBy("has_item", has(TinkerTables.pattern))
-                          .save(consumer, prefix(TinkerCommons.materialsAndYou, "common/"));
-    ShapelessRecipeBuilder.shapeless(RecipeCategory.MISC, TinkerCommons.tinkersGadgetry)
-                          .requires(Items.BOOK)
-                          .requires(SlimeType.SKY.getSlimeballTag())
-                          .unlockedBy("has_item", has(SlimeType.SKY.getSlimeballTag()))
-                          .save(consumer, prefix(TinkerCommons.tinkersGadgetry, "common/"));
     ShapelessRecipeBuilder.shapeless(RecipeCategory.MISC, TinkerCommons.punySmelting)
                           .requires(Items.BOOK)
                           .requires(TinkerSmeltery.grout)
@@ -143,10 +132,6 @@ public class CommonRecipeProvider extends BaseRecipeProvider implements ICommonR
                           .requires(TinkerSmeltery.netherGrout)
                           .unlockedBy("has_item", has(TinkerSmeltery.netherGrout))
                           .save(consumer, prefix(TinkerCommons.fantasticFoundry, "common/"));
-    ItemCastingRecipeBuilder.tableRecipe(TinkerCommons.encyclopedia)
-                            .setFluidAndTime(TinkerFluids.moltenGold, FluidValues.INGOT)
-                            .setCast(Items.BOOK, true)
-                            .save(consumer, prefix(TinkerCommons.encyclopedia, "common/"));
 
     // glass
     folder = "common/glass/";
@@ -247,16 +232,31 @@ public class CommonRecipeProvider extends BaseRecipeProvider implements ICommonR
                        .unlockedBy("has_smooth_stone", has(Blocks.SMOOTH_BASALT))
                        .save(consumer, location("common/basalt_blast_furnace"));
 
-    // cheese
-    ShapedRecipeBuilder.shaped(RecipeCategory.FOOD, TinkerCommons.cheeseBlock)
-                       .define('#', TinkerCommons.cheeseIngot)
-                       .pattern("##").pattern("##")
-                       .unlockedBy("has_cheese", has(TinkerCommons.cheeseIngot))
-                       .save(consumer, location("common/cheese_block_from_ingot"));
-    ShapelessRecipeBuilder.shapeless(RecipeCategory.FOOD, TinkerCommons.cheeseIngot, 4)
-                          .requires(TinkerCommons.cheeseBlock)
-                          .unlockedBy("has_cheese", has(TinkerCommons.cheeseBlock))
-                          .save(consumer, location("common/cheese_ingot_from_block"));
+  }
+
+  private void addDiamondEquipmentRecipes(Consumer<FinishedRecipe> consumer) {
+    diamondEquipment(consumer, Items.DIAMOND_SWORD, "sword", "D", "D", "S");
+    diamondEquipment(consumer, Items.DIAMOND_PICKAXE, "pickaxe", "DDD", " S ", " S ");
+    diamondEquipment(consumer, Items.DIAMOND_AXE, "axe", "DD", "DS", " S");
+    diamondEquipment(consumer, Items.DIAMOND_SHOVEL, "shovel", "D", "S", "S");
+    diamondEquipment(consumer, Items.DIAMOND_HOE, "hoe", "DD", " S", " S");
+    diamondEquipment(consumer, Items.DIAMOND_HELMET, "helmet", "DDD", "D D");
+    diamondEquipment(consumer, Items.DIAMOND_CHESTPLATE, "chestplate", "D D", "DDD", "DDD");
+    diamondEquipment(consumer, Items.DIAMOND_LEGGINGS, "leggings", "DDD", "D D", "D D");
+    diamondEquipment(consumer, Items.DIAMOND_BOOTS, "boots", "D D", "D D");
+  }
+
+  private void diamondEquipment(Consumer<FinishedRecipe> consumer, ItemLike result, String name, String... pattern) {
+    ShapedRecipeBuilder recipe = ShapedRecipeBuilder.shaped(RecipeCategory.COMBAT, result)
+                                                       .define('D', TinkerSmeltery.diamondIngot);
+    if (String.join("", pattern).contains("S")) {
+      recipe.define('S', Items.STICK);
+    }
+    for (String row : pattern) {
+      recipe.pattern(row);
+    }
+    recipe.unlockedBy("has_diamond_ingot", has(TinkerSmeltery.diamondIngot))
+          .save(consumer, location("equipment/diamond/" + name));
   }
 
   private void addMaterialRecipes(Consumer<FinishedRecipe> consumer) {
@@ -281,28 +281,6 @@ public class CommonRecipeProvider extends BaseRecipeProvider implements ICommonR
     packingRecipe(consumer, RecipeCategory.MISC, "ingot", Items.COPPER_INGOT,    "nugget", TinkerMaterials.copperNugget,    TinkerTags.Items.NUGGETS_COPPER, folder);
     packingRecipe(consumer, RecipeCategory.MISC, "ingot", Items.NETHERITE_SCRAP, "nugget", TinkerMaterials.debrisNugget,    TinkerTags.Items.NUGGETS_NETHERITE_SCRAP, folder);
     packingRecipe(consumer, RecipeCategory.MISC, "ingot", Items.NETHERITE_INGOT, "nugget", TinkerMaterials.netheriteNugget, TinkerTags.Items.NUGGETS_NETHERITE, folder);
-
-    // smelt ore into ingots, must use a blast furnace for nether ores
-    SimpleCookingRecipeBuilder.blasting(Ingredient.of(TinkerWorld.rawCobalt, TinkerWorld.cobaltOre), RecipeCategory.MISC, TinkerMaterials.cobalt.getIngot(), 1.5f, 200)
-      .unlockedBy("has_item", has(TinkerWorld.rawCobalt))
-      .save(consumer, location(folder + "cobalt_ingot_blasting"));
-    SimpleCookingRecipeBuilder.blasting(Ingredient.of(TinkerWorld.cobaltShard), RecipeCategory.MISC, TinkerMaterials.cobalt.getNugget(), 0.2f, 50)
-      .unlockedBy("has_item", has(TinkerWorld.cobaltShard))
-      .save(consumer, location(folder + "cobalt_nugget_blasting"));
-    // steel can use either furnace
-    SimpleCookingRecipeBuilder.smelting(Ingredient.of(TinkerWorld.steelShard), RecipeCategory.MISC, TinkerMaterials.steel.getNugget(), 0.2f, 50)
-      .unlockedBy("has_item", has(TinkerWorld.steelShard))
-      .save(consumer, location(folder + "steel_nugget_smelting"));
-    SimpleCookingRecipeBuilder.blasting(Ingredient.of(TinkerWorld.steelShard), RecipeCategory.MISC, TinkerMaterials.steel.getNugget(), 0.2f, 25)
-      .unlockedBy("has_item", has(TinkerWorld.steelShard))
-      .save(consumer, location(folder + "steel_nugget_blasting"));
-    // knightmetal - normally would not use the tag, but we know TF does not provide nuggets for armor shards
-    SimpleCookingRecipeBuilder.smelting(Ingredient.of(TinkerTags.Items.KNIGHTMETAL_SHARD), RecipeCategory.MISC, TinkerMaterials.knightmetal.getNugget(), 0.2f, 50)
-      .unlockedBy("has_item", has(TinkerWorld.knightmetalShard))
-      .save(consumer, location(folder + "knightmetal_nugget_smelting"));
-    SimpleCookingRecipeBuilder.blasting(Ingredient.of(TinkerTags.Items.KNIGHTMETAL_SHARD), RecipeCategory.MISC, TinkerMaterials.knightmetal.getNugget(), 0.2f, 25)
-      .unlockedBy("has_item", has(TinkerWorld.knightmetalShard))
-      .save(consumer, location(folder + "knightmetal_nugget_blasting"));
 
     // pack raw cobalt
     packingRecipe(consumer, RecipeCategory.MISC, "raw_block", TinkerWorld.rawCobaltBlock, "raw", TinkerWorld.rawCobalt, TinkerTags.Items.RAW_COBALT, folder);

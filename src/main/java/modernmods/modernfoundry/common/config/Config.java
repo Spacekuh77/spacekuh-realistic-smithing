@@ -224,6 +224,7 @@ public class Config {
    */
   public static class Client {
     //public final ModConfigSpec.BooleanValue temperatureInCelsius;
+    public final BooleanValue onlyShowToolMaterialsInCreativeTab;
     public final ModConfigSpec.BooleanValue tankFluidModel;
     public final ModConfigSpec.BooleanValue logMissingMaterialTextures;
     public final ModConfigSpec.BooleanValue logMissingModifierTextures;
@@ -258,6 +259,11 @@ public class Config {
 
     Client(ModConfigSpec.Builder builder) {
       builder.comment("Client only settings").push("client");
+
+      this.onlyShowToolMaterialsInCreativeTab = builder
+        .comment("If true, the materials and smeltery tabs only list metals and ores with a tool head. If false, all materials are listed.")
+        .translation("modernfoundry.configgui.onlyShowToolMaterialsInCreativeTab")
+        .define("onlyShowToolMaterialsInCreativeTab", true);
 
 //      this.temperatureInCelsius = builder
 //        .comment("If true, temperatures in the smeltery and in JEI will display in celsius. If false they will use the internal units of Kelvin, which may be better for developers")

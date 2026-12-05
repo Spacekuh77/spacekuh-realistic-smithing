@@ -138,7 +138,6 @@ public final class TinkerToolParts extends TinkerModule {
     accept(output, fletching);
     // plating, pair each one with the dummy plating item
     for (ArmorItem.Type type : ModifiableArmorMaterial.ARMOR_TYPES) {
-      tab.accept(TinkerSmeltery.dummyPlating.get(type));
       plating.get(type).addVariants(output, "");
     }
     accept(output, maille);

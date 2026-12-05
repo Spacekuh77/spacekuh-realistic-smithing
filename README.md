@@ -1,37 +1,30 @@
-# Tinkers Construct (Unofficial port)
+# Spacekuh realistic Smithing
 
-**This is an unofficial port of Tinkers' Construct. It is not developed, approved, or supported by SlimeKnights.**
+An unofficial NeoForge fork for Minecraft 1.21.1, focused on smelting metals and casting ingots before crafting familiar equipment. Development was assisted by AI (OpenAI Codex); the project icon was assembled manually as pixel art.
 
-Tinkers Construct (Unofficial port) brings the Tinkers' Construct experience to **Minecraft 1.21.1 on NeoForge**.
-
-## Features and New Features
-
-- Modular tools, weapons, shields, **~~and armor~~ (only with coarm, still in development)**
-- Smelting, alloying, casting, and molten metals
-- Custom materials, traits, and modifiers
-- Optional Create integration for ores, fluids, pipes, and tanks and others things under development
-- Additional compatibility with Sable and Create Aeronautics
-
-![Tinkers' X Create](https://cdn.modrinth.com/data/3xgZFdrY/images/b71e9b23012af037d092f87059324ef34bc11a2d.png)
+**Status:** early test build, version 0.1.5. It has not been released on Modrinth.
 
 ## Requirements
 
-- Minecraft 1.21.1
-- NeoForge 21.1.x
-- Java 21
+- Minecraft 1.21.1 and NeoForge 21.1.x
+- Hilt 1.13 or newer (required)
+- JEI is optional
 
-Please report issues to this port only, not to the official Tinkers' Construct team.
+## Gameplay
 
-## Credits
+- Melt ores and metal items in the melter or foundry. Direct vanilla furnace and blast-furnace recipes that produce castable ingots or nuggets are removed.
+- Cast ingots with the sand Ingot Mold or reusable metal casts, then use classic crafting recipes for equipment.
+- Vanilla diamond mining still requires an iron-tier pickaxe.
+- Heat sources have separate levels: ordinary fire 650°C, campfire and solid fuels 800°C, lava 1,200°C, soul fire 1,400°C, soul campfire 1,500°C, and blazing blood 1,800°C. Copper, gold, iron, and tungsten recipes use approximate melting points.
 
-**We used content from Modern Foundry by MajorBonghits.**
+## Scope
 
+This fork keeps the Tinkers' metallurgy machinery: the melter, smeltery, foundry, alloyer, casting blocks, molten fluids, fuels, and fluid transfer. The alloyer and foundry are optional branches; neither is required for the basic ore-to-ingot route.
 
-- [Modern Foundry by MajorBonghits](https://www.curseforge.com/minecraft/mc-mods/modern-foundry)
-- [Tinkers' Construct and SlimeKnights](https://github.com/SlimeKnights/TinkersConstruct "Official Tinkers' Construct repository")
-- [Official Tinkers' Construct page](https://www.curseforge.com/minecraft/mc-mods/tinkers-construct "Official CurseForge page")
-- [Original contributors](https://github.com/SlimeKnights/TinkersConstruct/graphs/contributors "Tinkers' Construct contributors")
-- [Create](https://github.com/Creators-of-Create/Create "Official Create repository")
-- [Sable](https://github.com/ryanhcode/sable "Official Sable repository")
+The casting path is limited to metal outputs, ingot casts, machine containers, and structural smeltery/foundry parts. Food, potion, slime, bone, tool-part casts, and general decoration recipes are excluded. Tool, weapon, armor, modifier, gadget, and Tinker world-generation gameplay is not registered, though some inactive source classes and book assets remain in the source snapshot.
 
-All rights and credit for the original Tinkers' Construct belong to its creators and contributors.
+The official Tinkers' Construct documentation describes the 1.20.1 version. This 1.21.1 NeoForge fork is unofficial and based on a separate port snapshot, so details may differ.
+
+## Credits and licensing
+
+See [NOTICE.md](NOTICE.md) for upstream credits and source details. The upstream MIT license is retained in [LICENSE](LICENSE). This project is an unofficial derivative and is not affiliated with or endorsed by the original authors or port maintainer.

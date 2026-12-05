@@ -72,7 +72,6 @@ public class TinkerEffects extends TinkerModule {
   @SuppressWarnings("removal")
   public TinkerEffects() {
     POTIONS.register(modernmods.modernfoundry.TConstruct.getModBus());
-    NeoForge.EVENT_BUS.addListener(this::registerBrewingRecipes);
   }
 
   void registerBrewingRecipes(RegisterBrewingRecipesEvent event) {
